@@ -1,9 +1,9 @@
 # Using Missions
 
-This page walks through the day-to-day workflow for Missions (Data Sync) — creating one, joining one, adding content, and managing it. The steps below use ATAK terminology since it has the most complete Data Sync interface, but the same concepts apply on TAK Aware, WinTAK, and CloudTAK.
+This page walks through the day-to-day workflow for Missions (Data Sync) — creating one, joining one, adding content, and managing it. The steps below use ATAK terminology since it has the most complete Data Sync interface, but the same concepts apply on the TAK.NZ app, CloudTAK, and TAK Aware.
 
 !!! tip "Full reference guide"
-    For the complete, illustrated walkthrough of every Data Sync screen and option, download the :material-file-pdf-box: [ATAK Data Sync User Guide (PDF)](../assets/downloads/atak-data-sync-user-guide-5.8.0.pdf).
+    For the complete, illustrated walkthrough of every Data Sync screen and option, download the :material-file-pdf-box: [ATAK Data Sync User Guide (PDF)](../assets/downloads/atak-data-sync-user-guide-5.9.0.pdf).
 
 ## Finding available Missions
 

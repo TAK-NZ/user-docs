@@ -51,7 +51,7 @@ Personnel who hold roles in more than one organisation use the colour and [calls
 
 ## Roles: the other half of your map symbol
 
-Colour is only half of what your dot conveys. ATAK, WinTAK and TAK Aware also show a **role**, rendered as a letter or symbol inside the dot — for example **TL** for Team Lead, **HQ** for Headquarters, or **+** for Medic.
+Colour is only half of what your dot conveys. ATAK and TAK Aware also show a **role**, rendered as a letter or symbol inside the dot — for example **TL** for Team Lead, **HQ** for Headquarters, or **+** for Medic.
 
 The two carry deliberately different information:
 

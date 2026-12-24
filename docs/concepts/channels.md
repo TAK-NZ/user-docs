@@ -9,30 +9,30 @@ TAK.NZ uses a structured channel hierarchy to balance shared situational awarene
 
 The structure has two layers:
 
-1. **Response and Support channels** — the primary coordination layer for emergency events within a geographic area, split by who needs access (see below)
+1. **Response and Coordination channels** — the primary coordination layer for emergency events within a geographic area, split by who needs access (see below)
 2. **Organisation and sub-team channels** — for internal coordination within a single agency
 
-## Response and Support channels
+## Response and Coordination channels
 
-Regional coordination is split into two parallel channel families, one channel per NZ region plus Chatham Islands, so that day-to-day multi-agency response and wider disaster coordination each get the right audience:
+Regional coordination is split into two parallel channel families, one channel per NZ region plus Chatham Islands (Coordination also has nationwide and island-wide channels), so that day-to-day multi-agency response and wider disaster coordination each get the right audience:
 
 - **Response channels** (`Response - [Region]`) — restricted to **Emergency Services** agencies. This is where typical multi-agency incident response is coordinated, keeping traffic on a need-to-know basis and respecting each agency's operational privacy. There is no nationwide `Response` channel — Response coordination is always regional.
-- **Support channels** (`Support - [Region]`, plus `Support - All of New Zealand`) — open to **all agencies**, including lifeline utilities and welfare organisations that aren't Emergency Services. When an incident escalates into a declared disaster and needs broader participation beyond Emergency Services, coordination moves from the relevant Response channel(s) to the matching Support channel(s).
+- **Coordination channels** (`Coordination - [Region]`, plus `Coordination - All of New Zealand`, `Coordination - All of North Island` and `Coordination - All of South Island`) — open to **all agencies**, including lifeline utilities and welfare organisations that aren't Emergency Services. When an incident escalates into a declared disaster and needs broader participation beyond Emergency Services, coordination moves from the relevant Response channel(s) to the matching Coordination channel(s).
 
 | Channel family | Access | Nationwide channel? |
 |---|---|---|
 | `Response - [Region]` | Emergency Services only | No — regional only |
-| `Support - [Region]` | All agencies | Yes — `Support - All of New Zealand` |
+| `Coordination - [Region]` | All agencies | Yes — `Coordination - All of New Zealand`, `All of North Island` and `All of South Island` |
 
-One pair of Response/Support channels exists per NZ region, aligned to ISO 3166-2:NZ subdivision boundaries, plus Chatham Islands:
+One pair of Response/Coordination channels exists per NZ region, aligned to ISO 3166-2:NZ subdivision boundaries, plus Chatham Islands. Coordination also has three wider channels: `All of New Zealand`, `All of North Island` and `All of South Island`.
 
 `Northland` · `Auckland` · `Waikato` · `Bay of Plenty` · `Gisborne` · `Hawkes Bay` · `Taranaki` · `Manawatu-Whanganui` · `Wellington` · `Tasman` · `Nelson` · `Marlborough` · `West Coast` · `Canterbury` · `Otago` · `Southland` · `Chatham Islands`
 
-For example, Canterbury has both `Response - Canterbury` and `Support - Canterbury`.
+For example, Canterbury has both `Response - Canterbury` and `Coordination - Canterbury`.
 
 ### Who counts as Emergency Services
 
-| Emergency Services (Response + Support) | Support only |
+| Emergency Services (Response + Coordination) | Coordination only |
 |---|---|
 | Fire and Emergency New Zealand (FENZ) | National Emergency Management Agency (NEMA) |
 | New Zealand Police (NZP) | CDEM Groups |
@@ -43,9 +43,9 @@ For example, Canterbury has both `Response - Canterbury` and `Support - Canterbu
 | Surf Life Saving New Zealand | Road network operators (NZTA and partners) |
 | Health New Zealand (Te Whatu Ora) | Vendor / technical support |
 
-NEMA and CDEM Groups coordinate *declared* emergencies and wider disaster response rather than routine incidents, so they sit in Support alongside lifeline utilities and welfare organisations — this is the clearest example of the Response-to-Support escalation described above. See [Callsigns](callsigns.md) for the full organisation prefix list.
+NEMA and CDEM Groups coordinate *declared* emergencies and wider disaster response rather than routine incidents, so they sit in Coordination alongside lifeline utilities and welfare organisations — this is the clearest example of the Response-to-Coordination escalation described above. See [Callsigns](callsigns.md) for the full organisation prefix list.
 
-Regional Response and Support channels are the **primary coordination layer** for any incident. Within their tier, all responding agencies can see each other's tracks and share situational awareness on the relevant regional channel(s) without any additional configuration.
+Regional Response and Coordination channels are the **primary coordination layer** for any incident. Within their tier, all responding agencies can see each other's tracks and share situational awareness on the relevant regional channel(s) without any additional configuration.
 
 ## Organisation channels
 
@@ -70,15 +70,11 @@ Not every organisation needs regional sub-team channels — these are only creat
 
 ## Foreign partner channels
 
-Foreign partner personnel (e.g. Australian fire crews supporting FENZ during a wildfire) join the relevant **Response** or **Support** channel for the incident, rather than getting a dedicated country or organisation channel. Which tier depends on their [function code](callsigns.md): Emergency Services functions (`FIRE`, `POL`, `MED`, `LSAR`, `MSAR`) get both Response and Support access, the same as their domestic counterparts; non-Emergency-Services functions (`MIL`, `MAR`, `CDEM`, `UTIL`, `LOG`) get Support access only. Their [callsign](callsigns.md) prefix (e.g. `AUS-FIRE-NSWRFS-Unit1`) already provides nationality and functional identification on the map. For large or sustained deployments, a temporary mission-scoped channel may be created on demand (e.g. `AUS-FIRE-STL-2026`) and deactivated once the deployment ends.
-
-## Vendor channels
-
-Vendors and technical support personnel are assigned to the `VND` channel only, without default access to Response, Support, or organisation channels. Temporary access to a specific channel is granted by a TAK Team Manager administrator and revoked once complete.
+Foreign partner personnel (e.g. Australian fire crews supporting FENZ during a wildfire) join the relevant **Response** or **Coordination** channel for the incident, rather than getting a dedicated country or organisation channel. Which tier depends on their [function code](callsigns.md): Emergency Services functions (`FIRE`, `POL`, `MED`, `LSAR`, `MSAR`) get both Response and Coordination access, the same as their domestic counterparts; non-Emergency-Services functions (`MIL`, `MAR`, `CDEM`, `UTIL`, `LOG`) get Coordination access only. Their [callsign](callsigns.md) prefix (e.g. `AUS-FIRE-NSWRFS-Unit1`) already provides nationality and functional identification on the map. For large or sustained deployments, a temporary mission-scoped channel may be created on demand (e.g. `AUS-FIRE-STL-2026`) and deactivated once the deployment ends.
 
 ## Overseas deployment channels
 
-When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ serves as the operational Common Operating Picture where no local TAK instance exists. These channels use an `Overseas -` prefix (e.g. `Overseas - Tonga`) to distinguish them from domestic `Response -`/`Support -` channels, with one channel per country.
+When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ serves as the operational Common Operating Picture where no local TAK instance exists. These channels use an `Overseas -` prefix (e.g. `Overseas - Tonga`) to distinguish them from domestic `Response -`/`Coordination -` channels, with one channel per country.
 
 **Standing Pacific channels** are maintained permanently, reflecting NZ's ongoing regional leadership role: `Overseas - Cook Islands` · `Overseas - Fiji` · `Overseas - Kiribati` · `Overseas - Niue` · `Overseas - Papua New Guinea` · `Overseas - Samoa` · `Overseas - Solomon Islands` · `Overseas - Tokelau` · `Overseas - Tonga` · `Overseas - Tuvalu` · `Overseas - Vanuatu`.
 
@@ -88,11 +84,11 @@ NZ personnel use their standard domestic callsign prefix while deployed (no sche
 
 ## Why this structure
 
-The hierarchy is intentionally limited in depth: **regional Response/Support channels** are the natural coordination unit during an emergency (a Southland flood involves every agency's Southland team, not their national HQs), **organisation** channels let agencies coordinate internally without broadcasting to every other responder, and a further level (e.g. `FENZ-STL-Station12`) would fragment awareness rather than support it. Splitting regional coordination into Response and Support tiers lets Emergency Services coordinate on a need-to-know basis for routine incidents, while still giving a clear escalation path to bring in lifeline utilities, welfare organisations, and other non-Emergency-Services agencies once an incident becomes a declared disaster. Foreign partners join the regional channel(s) matching their function rather than a country-specific one, since geography — not nationality — is the right coordination boundary; their callsign prefix already handles identity.
+The hierarchy is intentionally limited in depth: **regional Response/Coordination channels** are the natural coordination unit during an emergency (a Southland flood involves every agency's Southland team, not their national HQs), **organisation** channels let agencies coordinate internally without broadcasting to every other responder, and a further level (e.g. `FENZ-STL-Station12`) would fragment awareness rather than support it. Splitting regional coordination into Response and Coordination tiers lets Emergency Services coordinate on a need-to-know basis for routine incidents, while still giving a clear escalation path to bring in lifeline utilities, welfare organisations, and other non-Emergency-Services agencies once an incident becomes a declared disaster. Foreign partners join the regional channel(s) matching their function rather than a country-specific one, since geography — not nationality — is the right coordination boundary; their callsign prefix already handles identity.
 
 ## Known limitation
 
-All channels are currently activated by default for new users, since TAK.NZ doesn't yet enforce per-operator channel profiles at enrolment. With the Response/Support split, an Emergency Services operator may see 35+ active regional channels initially (17 Response + 18 Support) and needs to manually deactivate irrelevant ones; non-Emergency-Services operators see the 18 Support channels only. A planned TAK Team Manager enhancement will auto-configure each operator's active channels based on home region and organisation at enrolment.
+All channels are currently activated by default for new users, since TAK.NZ doesn't yet enforce per-operator channel profiles at enrolment. With the Response/Coordination split, an Emergency Services operator may see 37 active channels initially (17 Response + 20 Coordination) and needs to manually deactivate irrelevant ones; non-Emergency-Services operators see the 20 Coordination channels only. A planned TAK Team Manager enhancement will auto-configure each operator's active channels based on home region and organisation at enrolment.
 
 ## Related
 

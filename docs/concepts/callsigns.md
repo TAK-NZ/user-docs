@@ -47,7 +47,6 @@ The hyphen (`-`) is the only permitted separator between all components — no u
 | New Zealand Defence Force (NZDF) | `NZDF` |
 | Department of Conservation (DOC) | `DOC` |
 | Road network operators (NZTA and partners) | `NZTA` |
-| Vendor / technical support | `VND` |
 
 Organisations not yet listed — including Maritime New Zealand, lifeline utility operators and welfare providers other than Red Cross — are assigned a prefix when they are onboarded.
 
@@ -91,7 +90,6 @@ Regions use the official ISO 3166-2:NZ subdivision codes, with the `NZ-` country
 | `FENZ-AUK-01` | FENZ, Auckland, unit 01 |
 | `NZP-WGN-Badge4521` | NZ Police, Wellington, badge number 4521 |
 | `LSAR-CAN-TeamA` | LandSAR, Canterbury, Team A |
-| `VND-AcmeCorp-Tech1` | Vendor, Acme Corp, technician 1 |
 | `AUS-FIRE-NSWRFS-Unit1` | Australian, fire function, NSW Rural Fire Service, Unit 1 |
 | `AUS-MIL-Jones` | Australian military, Jones |
 | `GBR-MED-Medic1` | British medical personnel, Medic 1 |
@@ -103,7 +101,6 @@ Regions use the official ISO 3166-2:NZ subdivision codes, with the `NZ-` country
 - **Mandatory prefix, hyphen-separated.** Every callsign must start with the organisation prefix (domestic) or country code (foreign), using `-` as the only separator. Tracks without a recognised prefix should be flagged as misconfigured.
 - **Suffix format is organisation-specific** — a surname (`JSmith`), initials (`JS`), a radio/badge ID (`Badge4521`), or a unit number (`01`, `Alpha1`).
 - **Keep it short.** TAK truncates long callsigns on smaller screens — aim for 20 characters or fewer.
-- **Special cases use a sub-identifier after the primary prefix** — for example, personnel embedded with or operating under another organisation's command (`NZDF-INT-[suffix]`), or a vendor supporting a specific agency (`VND-FENZ-[suffix]`). Personnel holding roles in more than one organisation use the prefix for whichever role they're performing during the current incident.
 - **Some prefixes cover a whole sector, not one employer.** `NZTA` covers all road network operators, not just Waka Kotahi staff — contracted maintenance and alliance partners use it too. Lifeline utility operators (electricity, water, gas, fuel, telecommunications) follow the same pattern and identify their employer in the suffix rather than taking a prefix each.
 - **Everyone is coloured by function, not organisation — foreign partners included.** An `AUS-FIRE-` track appears Red alongside FENZ; `AUS-MIL-` appears Brown alongside NZDF. The callsign identifies nationality, the colour identifies function, and foreign partners operate under the supporting NZ agency's incident command — they're never assigned the White (vendor) colour. See [Colour Coding](colour-coding.md) for the full function mapping.
 - **Country codes** follow ISO 3166-1 alpha-3 (`AUS`, `USA`, `GBR`, `FJI`, etc.).
