@@ -264,9 +264,3 @@ body,
   display: block;
   font-size: 0.75rem;
 }
-
-/* Home page hero picture */
-.md-typeset img.tak-hero {
-  border-radius: 1.2rem;
-  box-shadow: var(--md-shadow-z2);
-}
