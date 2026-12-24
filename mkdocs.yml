@@ -90,8 +90,10 @@ nav:
       - Callsigns: concepts/callsigns.md
       - Channel Structure: concepts/channels.md
       - Colour Coding: concepts/colour-coding.md
+      - Glossary: concepts/glossary.md
   - Getting Started:
       - Create Your Account: getting-started/index.md
+      - Your first 10 minutes: getting-started/first-10-minutes.md
       - Account Management: getting-started/account-management.md
       - Team Administration: getting-started/team-administration.md
       - Choosing a Client: getting-started/choosing-a-client.md

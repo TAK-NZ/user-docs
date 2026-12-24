@@ -4,6 +4,9 @@
 
 ATAK (Android Team Awareness Kit) is the most feature-complete TAK client. It runs on Android phones and tablets and has a large plugin ecosystem.
 
+!!! abstract "In short"
+    Install ATAK from TAK.gov, enrol it by scanning a QR code from Team Manager, then install the **Data Sync** plugin. Most people can use the [TAK.NZ app](tak-nz-app.md) instead, which needs no enrolment.
+
 ATAK is an [advanced client](index.md#advanced-clients). The [TAK.NZ app](tak-nz-app.md) covers the day-to-day tools and signs in with your TAK.NZ account, with no enrolment. Choose ATAK when you need its plugins or its fuller toolset.
 
 ## Installing ATAK
@@ -58,8 +61,10 @@ When the install finishes, Data Sync shows **Status: Loaded**.
 
 ### Your Self-Marker
 
-![The ATAK map screen, with your Self-Marker in its accuracy circle, other users, the menu at top right and the toolbar along the top](../assets/images/atak/atak-map-overview.webp){ width=260 }
-*The map screen: your Self-Marker (the blue arrowhead, inside its accuracy circle), other users as coloured circles, the menu at top right and the toolbar along the top. Your screen may differ with your ATAK version, plugins and toolbar layout.*
+![The ATAK map screen with six numbered areas: toolbar, menu, Self-Marker, accuracy circle, another user and your position readout](../assets/images/atak/atak-map-overview.webp){ width=260 }
+*The map screen. Your screen may differ with your ATAK version, plugins and toolbar layout.*
+
+In the screenshot: **(1)** the toolbar, **(2)** the menu, **(3)** your Self-Marker (the blue arrowhead), **(4)** its accuracy circle, **(5)** another user, shown as a coloured circle with a role letter inside, and **(6)** your callsign, position and speed.
 
 
 By default, your position is shown as a blue arrowhead with a white outline. Other users appear as colour-coded circles based on their organisation (see [Colour Coding](../concepts/colour-coding.md)), with a letter inside indicating their role — for example, **TL** for Team Lead, **HQ** for Headquarters, **+** for Medic.
@@ -121,10 +126,10 @@ To create a feed, give it a name and choose the server. The optional fields let 
 
 ATAK has a large feature set beyond the basics above — including routes and navigation (Bloodhound), drawing tools, CASEVAC, video feeds, and elevation tools. For the full picture, download the official reference guides:
 
-- :material-file-pdf-box: [ATAK Software User Manual (PDF)](../assets/downloads/atak-user-guide-5.9.pdf) — the complete ATAK manual, covering every tool in detail
-- :material-file-pdf-box: [ATAK Data Sync User Guide (PDF)](../assets/downloads/atak-data-sync-user-guide-5.9.0.pdf) — a focused guide to the Data Sync plugin covered in [Data Sync & Missions](../data-sync/index.md)
+- :material-file-pdf-box: [ATAK Software User Manual (PDF)](../assets/downloads/atak-user-guide-5.9.pdf): the complete ATAK manual, covering every tool in detail
+- :material-file-pdf-box: [ATAK Data Sync User Guide (PDF)](../assets/downloads/atak-data-sync-user-guide-5.9.0.pdf): a focused guide to the Data Sync plugin covered in [Data Sync & Missions](../data-sync/index.md)
 
 ## Next steps
 
-- [Data Sync & Missions](../data-sync/index.md) — sharing map items with your team
+- [Data Sync & Missions](../data-sync/index.md): sharing map items with your team
 - [Callsigns](../concepts/callsigns.md) and [Colour Coding](../concepts/colour-coding.md) — understanding what you see on the map

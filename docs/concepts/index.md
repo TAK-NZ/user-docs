@@ -18,6 +18,8 @@ TAK addresses this by giving every responder — regardless of agency — a live
 
 ## Core concepts
 
+New to a term? The [Glossary](glossary.md) has short definitions.
+
 ### :material-map-outline: Common Operating Picture (COP)
 
 The Common Operating Picture is the shared map itself: everyone's position, plus any markers, shapes, hazard overlays, or data feeds that have been added to the channels you're subscribed to. Everyone looking at the same channel sees the same COP, updated in real time.

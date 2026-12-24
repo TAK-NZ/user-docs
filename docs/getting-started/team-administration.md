@@ -18,8 +18,8 @@ The **Orgs & Teams** page (`/teams`) lists every organisation and team you belon
 
 From your team's page, click **Add Member**. You have two options:
 
-- **Create New User** — for someone brand new. Fill in their email, first and last name, and (depending on your organisation's settings) a callsign suffix. Their account and TAK credentials are created right away.
-- **Add Existing User** — for someone who already has an account elsewhere and needs to join your team. You'll also get a chance to review and correct their name and callsign suffix before adding them.
+- **Create New User**: for someone brand new. Fill in their email, first and last name, and (depending on your organisation's settings) a callsign suffix. Their account and TAK credentials are created right away.
+- **Add Existing User**: for someone who already has an account elsewhere and needs to join your team. You'll also get a chance to review and correct their name and callsign suffix before adding them.
 
 ## Managing members
 
@@ -27,11 +27,11 @@ Your team's **Members** tab lists everyone on the team. Each row has a set of ac
 
 ![A team's Members tab, with one row per person and a set of actions on each row](../assets/images/team-manager/team-members.webp)
 
-- **Edit** — correct their name, TAK role, or callsign suffix.
-- **Resend welcome email** — if someone missed or lost their original welcome email, this sends it again. You'll be asked to confirm before it sends.
-- **Transfer** — move this member to a different team.
-- **View Devices** — see the TAK devices this member has enrolled, and revoke one on their behalf if needed.
-- **Delete** — the one genuinely irreversible action here: it permanently removes their account everywhere, including from Authentik. You'll need to type their email address to confirm before it happens. Use this only when someone is truly leaving for good, not as a way to remove them from just your team — use **Transfer** for that.
+- **Edit**: correct their name, TAK role, or callsign suffix.
+- **Resend welcome email**: if someone missed or lost their original welcome email, this sends it again. You'll be asked to confirm before it sends.
+- **Transfer**: move this member to a different team.
+- **View Devices**: see the TAK devices this member has enrolled, and revoke one on their behalf if needed.
+- **Delete**: the one genuinely irreversible action here: it permanently removes their account everywhere, including from Authentik. You'll need to type their email address to confirm before it happens. Use this only when someone is truly leaving for good, not as a way to remove them from just your team — use **Transfer** for that.
 
 ## Managing team admins
 
@@ -63,12 +63,12 @@ If people have requested to join your team, the **Tasks** page (`/tasks`, visibl
 
 ## Notifications your members might receive
 
-- **Email verification** — when they first request access, confirming their email address.
-- **Welcome/approval email** — sent once their access request is approved, with their account details.
-- **Denial email** — sent if their request is denied, including your stated reason.
-- **Resend welcome email** — you can trigger this again if they missed the original.
+- **Email verification**: when they first request access, confirming their email address.
+- **Welcome/approval email**: sent once their access request is approved, with their account details.
+- **Denial email**: sent if their request is denied, including your stated reason.
+- **Resend welcome email**: you can trigger this again if they missed the original.
 
 ## Related
 
-- [Account Management](account-management.md) — general account features available to every member
-- [Channel Structure](../concepts/channels.md) — how channels are structured across TAK.NZ
+- [Account Management](account-management.md): general account features available to every member
+- [Channel Structure](../concepts/channels.md): how channels are structured across TAK.NZ

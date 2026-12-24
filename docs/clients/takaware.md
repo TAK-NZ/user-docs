@@ -58,9 +58,9 @@ TAK Aware supports Data Sync / Missions, letting you join a shared mission to re
 
 For the full official reference, see the developer's guide:
 
-- :material-file-pdf-box: [TAK Aware User Guide (PDF)](https://www.flighttactics.com/files/TAKAwareUserGuide.pdf) — published by Flight Tactics, the developer of TAK Aware
+- :material-file-pdf-box: [TAK Aware User Guide (PDF)](https://www.flighttactics.com/files/TAKAwareUserGuide.pdf): published by Flight Tactics, the developer of TAK Aware
 
 ## Next steps
 
-- [Data Sync & Missions](../data-sync/index.md) — sharing map items with your team
-- [ATAK](atak.md) — if you need a feature not yet available in TAK Aware, note that ATAK on Android currently has the broader feature set
+- [Data Sync & Missions](../data-sync/index.md): sharing map items with your team
+- [ATAK](atak.md): if you need a feature not yet available in TAK Aware, note that ATAK on Android currently has the broader feature set

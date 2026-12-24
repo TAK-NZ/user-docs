@@ -56,8 +56,8 @@ TAKX also supports plugins. If you change your active channels on ATAK, TAKX fol
 
 TAKX has a large feature set. For the full picture, download the official manual:
 
-- :material-file-pdf-box: [TAKX User Manual (PDF)](../assets/downloads/takx-user-manual-5.9.0.pdf) — the complete TAKX manual, from installation to every tool
-- :material-open-in-new: [TAKX on TAK.gov](https://tak.gov/products/takx-civ) — the latest TAKX release and manual, published by the TAK Product Center
+- :material-file-pdf-box: [TAKX User Manual (PDF)](../assets/downloads/takx-user-manual-5.9.0.pdf): the complete TAKX manual, from installation to every tool
+- :material-open-in-new: [TAKX on TAK.gov](https://tak.gov/products/takx-civ): the latest TAKX release and manual, published by the TAK Product Center
 
 ## Next steps
 

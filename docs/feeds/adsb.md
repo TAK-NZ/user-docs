@@ -21,8 +21,8 @@ TAK.NZ's ADS-B feed automatically detects and classifies firefighting aircraft b
 
 Aircraft transmitting this code are automatically shown with a distinct icon:
 
-- **Fixed-wing firefighting aircraft** — shown with a dedicated multi-use fire aircraft icon
-- **Firefighting helicopters** — shown with a dedicated fire rotor icon
+- **Fixed-wing firefighting aircraft**: shown with a dedicated multi-use fire aircraft icon
+- **Firefighting helicopters**: shown with a dedicated fire rotor icon
 
 This override happens automatically — you don't need to do anything to see firefighting aircraft distinguished from general air traffic once the feed is enabled.
 
@@ -36,5 +36,5 @@ The ADS-B feed is enabled per-deployment by your TAK.NZ administrator, typically
 
 ## Related
 
-- [AIS (Vessels)](ais.md) — the equivalent feed for maritime traffic
-- [Colour Coding](../concepts/colour-coding.md) — how other map items are colour-coded by organisation
+- [AIS (Vessels)](ais.md): the equivalent feed for maritime traffic
+- [Colour Coding](../concepts/colour-coding.md): how other map items are colour-coded by organisation

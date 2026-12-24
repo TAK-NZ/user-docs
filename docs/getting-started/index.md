@@ -2,7 +2,17 @@
 
 Before you can use any TAK.NZ client, you need an account. Your account, your team membership, and your device enrolments are all managed through **TAK Team Manager**, TAK.NZ's account portal.
 
-## Step 1 — Request access
+!!! abstract "In short"
+    Request access, wait for your team admin to approve you, set up your sign-in, then use the TAK.NZ app or CloudTAK. Once you are in, follow [Your first 10 minutes](first-10-minutes.md).
+
+```mermaid
+flowchart LR
+    A["1. Request access<br/>on team.tak.nz"] --> B["2. Your team admin<br/>approves you"]
+    B --> C["3. Set up your sign-in<br/>password and passkey"]
+    C --> D["4. Choose a client<br/>App, browser or<br/>advanced client"]
+```
+
+## Step 1: Request access
 
 If you don't already have an account, go to [https://team.tak.nz/request-access](https://team.tak.nz/request-access) in your browser. This page, along with the rest of Team Manager and CloudTAK, works fine in a mobile browser — you don't need a desktop or laptop for any of these steps.
 
@@ -18,7 +28,7 @@ If you don't already have an account, go to [https://team.tak.nz/request-access]
 
 If you already have an account, just go to [https://team.tak.nz/](https://team.tak.nz/) and log in directly — see [Signing in later](#signing-in-later) below.
 
-## Step 2 — Sign in
+## Step 2: Sign in
 
 ### Your first sign-in
 
@@ -39,7 +49,7 @@ If you already have an account and are approved for another team, you get a shor
 
 Go to [https://team.tak.nz/](https://team.tak.nz/) and click the login button. You're redirected to **Authentik** (TAK.NZ's identity provider) to sign in, then brought back to your Team Manager Dashboard automatically. A Team Manager sign-in lasts up to 16 hours, then you sign in again. To add or change a passkey, see [Account Management](account-management.md).
 
-## Step 3 — Choose your client
+## Step 3: Choose your client
 
 Once you're logged in, your Team Manager **Dashboard** is home base. Most people only need one of the two recommended clients. Both sign in with your TAK.NZ account, so there is nothing to enrol.
 
