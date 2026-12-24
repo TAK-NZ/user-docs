@@ -2,6 +2,20 @@
 
 TAK.NZ works across several clients, all connected to the same TAK Server and showing the same Common Operating Picture. Most people only need one of the first two below.
 
+!!! abstract "In short"
+    Most people need the **TAK.NZ app** on a phone or **CloudTAK** in a browser. Both sign in with your TAK.NZ account. Use ATAK, TAK Aware or TAKX only when you need what they add.
+
+```mermaid
+flowchart TD
+    S("What do you use?") -->|"Phone or tablet"| Q("Need ATAK plugins<br/>or the full toolset?")
+    S -->|"Computer"| R("Command post or<br/>vehicle display?")
+    Q -->|"No"| A1["TAK.NZ app"]
+    Q -->|"Yes, Android"| A2["ATAK"]
+    Q -->|"Yes, iPhone or iPad"| A3["TAK Aware"]
+    R -->|"No"| B1["CloudTAK in a browser"]
+    R -->|"Yes"| B2["TAKX"]
+```
+
 ## Recommended: no enrolment needed
 
 Both of these sign in with your TAK.NZ account. There is no certificate to enrol or renew.
@@ -33,14 +47,21 @@ The TAK.NZ app and CloudTAK skip this section. ATAK, TAK Aware and TAKX are enro
 
 ![The Enrollment page, showing the server, username, callsign, colour and role that will be enrolled](../assets/images/team-manager/enroll-review.webp)
 
+In the screenshot: **(1)** a reminder that the TAK.NZ app and CloudTAK need no enrolment, **(2)** the details that will be enrolled, and **(3)** the button that creates the one-time code.
+
 Click **Generate Enrollment Data** to create a one-time enrollment code, valid for **30 minutes**, shown on separate tabs:
 
-- **ATAK** (Android) and **TAK Aware** (iOS) support **QR code enrolment**, which connects a device without typing a server address or credentials. If you're viewing the Enrollment page on the device itself, you'll see a direct "Enroll this device now" link instead. The QR code is only needed when you generate the enrolment on a *different* device, because you can't scan your own screen.
-- **TAKX / Manual** (Windows and Linux) gives you everything to type in by hand: name, server address, port, username, and a password you can copy to your clipboard (it's never shown as plain text).
+=== "ATAK and TAK Aware"
 
-![The ATAK tab of the Enrollment page, with a QR code to scan from another device](../assets/images/team-manager/enroll-atak.webp)
+    ATAK (Android) and TAK Aware (iOS) support **QR code enrolment**, which connects a device without typing a server address or credentials. If you're viewing the Enrollment page on the device itself, you'll see a direct "Enroll this device now" link instead. The QR code is only needed when you generate the enrolment on a *different* device, because you can't scan your own screen.
 
-![The TAKX / Manual tab, listing the details to type into the client](../assets/images/team-manager/enroll-manual.webp)
+    ![The ATAK tab of the Enrollment page, with a QR code to scan from another device](../assets/images/team-manager/enroll-atak.webp)
+
+=== "TAKX (manual)"
+
+    **TAKX / Manual** (Windows and Linux) gives you everything to type in by hand: name, server address, port, username, and a password you can copy to your clipboard (it's never shown as plain text).
+
+    ![The TAKX / Manual tab, listing the details to type into the client](../assets/images/team-manager/enroll-manual.webp)
 
 Your enrolled device's certificate is valid for about a year. Team Manager emails you as it gets close to expiring, and you generate a new one on the same page. Full steps for each client are on its own page:
 

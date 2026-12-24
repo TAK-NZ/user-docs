@@ -8,9 +8,9 @@ The map is the core of the Common Operating Picture (COP) — everything else in
 
 Every TAK.NZ client ships with a choice of basemap layers, typically including:
 
-- **Street/topographic maps** — good general-purpose reference, showing roads, contours, and place names
-- **Satellite imagery** — useful for identifying terrain features, vegetation, and structures not shown on a standard map
-- **Hybrid views** — imagery with road and label overlays combined
+- **Street/topographic maps**: good general-purpose reference, showing roads, contours, and place names
+- **Satellite imagery**: useful for identifying terrain features, vegetation, and structures not shown on a standard map
+- **Hybrid views**: imagery with road and label overlays combined
 
 You can switch basemaps at any time from the map layers menu in your client. Which basemaps are available, and how far you can zoom in, depends on your client and your internet connectivity at the time.
 

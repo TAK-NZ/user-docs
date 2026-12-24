@@ -21,21 +21,21 @@ Open the **Data Sync** tool (in ATAK, this is a plugin available from the toolba
 2. Give it a **Name** — this identifies the Mission to everyone browsing the feed list.
 3. Choose the **Server** the Mission will be accessible on (usually your organisation's TAK Server).
 4. Configure the optional settings:
-    - **Default Role** — the role automatically assigned to anyone who joins (Read-Only, Subscriber, or Owner)
-    - **Password** — restrict access to only those who know the password or have been directly invited
-    - **Description** — short text shown alongside the Mission name in the feed list
-    - **Chatroom** — attach an XMPP chatroom if the TAK Chat plugin is installed
-    - **Hashtags** — tags applied to the Mission and everything added to it, making search easier later
+    - **Default Role**: the role automatically assigned to anyone who joins (Read-Only, Subscriber, or Owner)
+    - **Password**: restrict access to only those who know the password or have been directly invited
+    - **Description**: short text shown alongside the Mission name in the feed list
+    - **Chatroom**: attach an XMPP chatroom if the TAK Chat plugin is installed
+    - **Hashtags**: tags applied to the Mission and everything added to it, making search easier later
 5. Select **Done**. The Mission now appears in the feed list for others to find and join.
 
 ## Joining an existing Mission
 
 There are two ways to join:
 
-- **From the feed list** — tap the Mission's entry, review its details (creator, last update, subscriber count, default role), then choose:
-    - **Download Once** — get the current contents, but don't receive future updates automatically
-    - **Download & Sync** — get the current contents and receive live updates as they happen (recommended for active coordination)
-- **From a QR code** — select **Add from QR Code** and scan a code from another device already subscribed to the Mission. This is the fastest way to bring a new team member into an active Mission in the field.
+- **From the feed list**: tap the Mission's entry, review its details (creator, last update, subscriber count, default role), then choose:
+    - **Download Once**: get the current contents, but don't receive future updates automatically
+    - **Download & Sync**: get the current contents and receive live updates as they happen (recommended for active coordination)
+- **From a QR code**: select **Add from QR Code** and scan a code from another device already subscribed to the Mission. This is the fastest way to bring a new team member into an active Mission in the field.
 
 If the Mission is password-protected, you'll be prompted to enter the password before you're granted access.
 
@@ -43,15 +43,15 @@ If the Mission is password-protected, you'll be prompted to enter the password b
 
 Once you've joined a Mission, open its dashboard and select **Add Items**. You can add:
 
-- **Map Select** — tap existing items on the map to add them
-- **Overlays** — select items or categories from the Overlay Manager
-- **File Select** — attach files or folders from your device
-- **User Log** — create a timestamped log entry with text, hashtags, attachments, and linked map items
-- **Gallery** — attach a photo from your device
-- **Video Alias** — attach a configured video stream
-- **Geofence** — attach a shape with a geofence; anyone whose position crosses the boundary can be automatically invited to the Mission
-- **Lasso** — draw a lasso around a group of map items to add them all at once
-- **Invite** — invite specific users to the Mission directly, even while they're offline (they'll receive the invite next time they connect)
+- **Map Select**: tap existing items on the map to add them
+- **Overlays**: select items or categories from the Overlay Manager
+- **File Select**: attach files or folders from your device
+- **User Log**: create a timestamped log entry with text, hashtags, attachments, and linked map items
+- **Gallery**: attach a photo from your device
+- **Video Alias**: attach a configured video stream
+- **Geofence**: attach a shape with a geofence; anyone whose position crosses the boundary can be automatically invited to the Mission
+- **Lasso**: draw a lasso around a group of map items to add them all at once
+- **Invite**: invite specific users to the Mission directly, even while they're offline (they'll receive the invite next time they connect)
 
 Anything you add while online becomes immediately available to other online Mission members. Anything added while offline syncs automatically once you reconnect.
 
@@ -76,9 +76,9 @@ Downloaded Missions show a status colour on the sync icon:
 
 When a Mission is no longer needed, select **Delete** on its feed list entry. Depending on your role, you'll see up to three options:
 
-- **Unsubscribe** — leave the Mission; stop receiving updates, but keep the content already on your device
-- **Delete local content** — leave the Mission and remove its content from your device
-- **Delete from server** — (Owners only) permanently remove the Mission and its content from the server for everyone
+- **Unsubscribe**: leave the Mission; stop receiving updates, but keep the content already on your device
+- **Delete local content**: leave the Mission and remove its content from your device
+- **Delete from server**: (Owners only) permanently remove the Mission and its content from the server for everyone
 
 Both confirmation sliders must be moved to the locked position before a deletion is confirmed, to prevent accidental loss of shared content.
 

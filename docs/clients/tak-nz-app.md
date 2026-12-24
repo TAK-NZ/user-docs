@@ -6,6 +6,9 @@ description: How to install and set up the TAK.NZ app for iPhone, iPad and Andro
 
 The TAK.NZ app is TAK.NZ's own app for phones and tablets. It is the recommended way to use TAK.NZ in the field. You sign in with your TAK.NZ account, so there is no certificate to enrol and nothing to renew.
 
+!!! abstract "In short"
+    Get the app from [app.tak.nz](https://app.tak.nz), choose the TAK.NZ server and tap **Sign in with SSO**. The app keeps sharing your position with the screen off, has a Data saver mode and stores offline maps. New here? Follow [Your first 10 minutes](../getting-started/first-10-minutes.md).
+
 The app looks and works like [CloudTAK](cloudtak.md), TAK.NZ's browser client, with extras that matter on a phone: it keeps sharing your position while the screen is off, it has a Data saver mode for poor connections, and it can store maps on the device.
 
 !!! note "ATAK, TAK Aware and TAKX"

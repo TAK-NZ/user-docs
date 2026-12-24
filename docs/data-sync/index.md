@@ -10,6 +10,15 @@
 
 In the [TAK.NZ app](../clients/tak-nz-app.md), open the main menu and choose **Data Sync**. Under **Subscribed** you see the Data Syncs you've joined. Under **Available** you see the ones you can join. Tap **+** to create a new one, enter a name and description, and pick the channel or channels it belongs to. Only people on those channels can see it. A Data Sync is only listed if its channel is turned on.
 
+## How it works
+
+```mermaid
+flowchart LR
+    A["Create a Data Sync<br/>Name it and pick channels"] --> B["Your team<br/>joins it"]
+    B --> C["Add markers,<br/>shapes, photos, files"]
+    C --> D["Every device syncs<br/>Offline changes follow<br/>when back in coverage"]
+```
+
 ## What a Mission is
 
 A Mission is a shared, named collection of content — map markers, drawings, routes, files, photos, and user logs — that everyone subscribed to it can see and (depending on their role) contribute to. Think of it as a shared folder that lives on the TAK Server and stays in sync across every device subscribed to it, whether that's the TAK.NZ app, CloudTAK, ATAK, or TAK Aware.
@@ -24,10 +33,10 @@ Missions are stored server-side, so:
 
 Individual markers placed directly on the map are visible to everyone on the same channel, but they aren't organised, versioned, or easy to manage as a set. A Mission gives you:
 
-- **Organisation** — a named collection focused on a specific task, incident, or exercise
-- **Roles and permissions** — control over who can view versus edit versus administer
-- **History** — every change is logged, and you can view or restore previous versions of an item
-- **Resilience** — offline changes are queued and synced automatically once reconnected, with conflict resolution if the same item was edited by two people
+- **Organisation**: a named collection focused on a specific task, incident, or exercise
+- **Roles and permissions**: control over who can view versus edit versus administer
+- **History**: every change is logged, and you can view or restore previous versions of an item
+- **Resilience**: offline changes are queued and synced automatically once reconnected, with conflict resolution if the same item was edited by two people
 
 ## Roles within a Mission
 
@@ -43,10 +52,10 @@ All roles can invite others to the Mission. Owners are additionally responsible 
 
 ## Typical use cases
 
-- **Incident coordination** — a Mission scoped to a specific incident, with map items, photos, and files relevant to that response, cleaned up once the incident concludes
-- **Search and rescue operations** — search area boundaries, tasked search patterns, and found-item markers shared live between search teams
-- **Training exercises** — exercise-specific content kept separate from live operational channels
-- **Standing reference data** — a long-lived Mission with reference material (e.g. staging areas, resupply points) that doesn't need to be re-created each time
+- **Incident coordination**: a Mission scoped to a specific incident, with map items, photos, and files relevant to that response, cleaned up once the incident concludes
+- **Search and rescue operations**: search area boundaries, tasked search patterns, and found-item markers shared live between search teams
+- **Training exercises**: exercise-specific content kept separate from live operational channels
+- **Standing reference data**: a long-lived Mission with reference material (e.g. staging areas, resupply points) that doesn't need to be re-created each time
 
 See [Using Missions](using-missions.md) for the step-by-step workflow.
 

@@ -2,6 +2,9 @@
 
 Every user on the TAK.NZ map is shown as a colour-coded dot. **The colour tells you what someone does, not which organisation employs them.**
 
+!!! abstract "In short"
+    Read the colour for the **job** (fire, health, police and so on). Read the [callsign](callsigns.md) for the **organisation**. The letter inside the dot is the **role** for this incident.
+
 ## Why function, not organisation
 
 During a multi-agency response, the question you need answered in the half-second you spend looking at a dot is *what kind of responder is that?* — a fire crew, a paramedic, a police unit. The specific employer matters far less in that moment, and it is already carried by the [callsign](callsigns.md).
@@ -13,6 +16,26 @@ Naming the colours by function has three practical consequences:
 - **The map stays readable as the network grows.** Coastguard and Surf Life Saving both do marine rescue. On a coastal callout, "there is a marine rescue asset here" is the operationally useful fact — not which of the two organisations it belongs to.
 
 ## Colour mapping
+
+The 13 colours in use, at a glance:
+
+<div class="tak-swatches">
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#E53935"></span><span><strong>Red</strong>Fire & Rescue</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#1E88E5"></span><span><strong>Blue</strong>Police, Border & Law Enforcement</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#43A047"></span><span><strong>Green</strong>Health & Ambulance</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#FB8C00"></span><span><strong>Orange</strong>Land Search & Rescue</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#00897B"></span><span><strong>Teal</strong>Marine Search & Rescue</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#D81B60"></span><span><strong>Magenta</strong>Maritime & Aviation Authority</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#8E24AA"></span><span><strong>Purple</strong>Emergency Management & Coordination</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#6D4C41"></span><span><strong>Brown</strong>Military</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#1B5E20"></span><span><strong>Dark Green</strong>Conservation & Land Management</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#FDD835"></span><span><strong>Yellow</strong>Roading & Transport Network</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#1A237E"></span><span><strong>Dark Blue</strong>Lifeline Utilities</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#6A1B1A"></span><span><strong>Maroon</strong>Humanitarian & Welfare</span></div>
+  <div class="tak-swatch"><span class="tak-swatch-dot" style="background:#E0E0E0"></span><span><strong>White</strong>Vendor & Technical Support</span></div>
+</div>
+
+The table below lists who each colour covers.
 
 | Colour | Function | Covers |
 |---|---|---|
@@ -67,6 +90,7 @@ That split matters for CIMS (the Coordinated Incident Management System): a FENZ
 
 ## Related
 
-- [Callsigns](callsigns.md) — the standardised naming schema that identifies each track alongside its colour
-- [Channel Structure](channels.md) — how these functions are grouped for coordination
-- [ATAK](../clients/atak.md) — how colours and role letters are drawn on the map
+- [Callsigns](callsigns.md): the naming schema that identifies each track alongside its colour
+- [Channel Structure](channels.md): how these functions are grouped for coordination
+- [ATAK](../clients/atak.md): how colours and role letters are drawn on the map
+- [Glossary](glossary.md): the terms used in these docs

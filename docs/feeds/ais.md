@@ -31,5 +31,5 @@ The AIS feed is enabled per-deployment by your TAK.NZ administrator, typically a
 
 ## Related
 
-- [ADS-B (Aircraft)](adsb.md) — the equivalent feed for air traffic
-- [Colour Coding](../concepts/colour-coding.md) — how map items are colour-coded by organisation and affiliation
+- [ADS-B (Aircraft)](adsb.md): the equivalent feed for air traffic
+- [Colour Coding](../concepts/colour-coding.md): how map items are colour-coded by organisation and affiliation

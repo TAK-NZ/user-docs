@@ -34,9 +34,9 @@ In practice, the two are often used together: a Data Package might be used to pr
 
 ## Typical use cases
 
-- **Pre-deployment setup** — bundling connection settings and reference overlays so a new device is ready to go without manual configuration
-- **Sharing a pre-plan** — distributing a search sector plan, staging area layout, or hazard assessment to every team ahead of an operation
-- **Working offline** — getting map content onto a device that won't have connectivity in the field, since importing a Data Package doesn't require a live server connection
+- **Pre-deployment setup**: bundling connection settings and reference overlays so a new device is ready to go without manual configuration
+- **Sharing a pre-plan**: distributing a search sector plan, staging area layout, or hazard assessment to every team ahead of an operation
+- **Working offline**: getting map content onto a device that won't have connectivity in the field, since importing a Data Package doesn't require a live server connection
 
 ## Importing a Data Package
 

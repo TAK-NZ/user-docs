@@ -39,13 +39,15 @@ After logging in to Team Manager, your Dashboard shows:
 
 ![The Team Manager Dashboard: TAK profile, devices and channels](../assets/images/team-manager/dashboard.webp)
 
+In the screenshot: **(1)** the menu for Downloads, Enrollment, Orgs & Teams, Tasks and Statistics, **(2)** your TAK profile, **(3)** the button to enrol an advanced client, **(4)** your devices and their certificates.
+
 The screenshots in this guide use made-up names and data.
 
-- **TAK Profile** — your callsign, your TAK role, your team's colour/function, your organisation, and your team (with a lock icon if your team is private). If you don't currently belong to a team, this reads literally "None" rather than being blank.
-- **Get connected** — shown while you have no enrolled devices. It has buttons for the TAK.NZ app and CloudTAK, and a link to the advanced clients.
-- **My Devices** — every TAK client you've connected with, with its name, type, when it was last seen, and its status. Devices connected now come first. From here you can enrol an advanced client or revoke a device you no longer use.
-- **My Channels** — a searchable, expandable folder tree of every TAK channel you have access to, each one marked Read, Write, or Read-Write.
-- **Pending Tasks** — if you're a team admin and there are requests waiting for review, a banner links you straight to the Tasks page.
+- **TAK Profile**: your callsign, your TAK role, your team's colour/function, your organisation, and your team (with a lock icon if your team is private). If you don't currently belong to a team, this reads literally "None" rather than being blank.
+- **Get connected**: shown while you have no enrolled devices. It has buttons for the TAK.NZ app and CloudTAK, and a link to the advanced clients.
+- **My Devices**: every TAK client you've connected with, with its name, type, when it was last seen, and its status. Devices connected now come first. From here you can enrol an advanced client or revoke a device you no longer use.
+- **My Channels**: a searchable, expandable folder tree of every TAK channel you have access to, each one marked Read, Write, or Read-Write.
+- **Pending Tasks**: if you're a team admin and there are requests waiting for review, a banner links you straight to the Tasks page.
 
 ## Enrolling a device
 

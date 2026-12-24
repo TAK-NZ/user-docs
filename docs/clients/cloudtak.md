@@ -4,7 +4,10 @@ description: How to access and use CloudTAK, TAK.NZ's browser-based client, incl
 
 # CloudTAK
 
-CloudTAK is TAK.NZ's browser-based client — the fastest way to get onto the Common Operating Picture with no installation. If you're new to TAK.NZ, start here.
+CloudTAK is TAK.NZ's browser-based client. It is the fastest way onto the Common Operating Picture, with no installation. If you're new to TAK.NZ, start here.
+
+!!! abstract "In short"
+    Go to [map.tak.nz](https://map.tak.nz/), sign in with your TAK.NZ account and allow your location. Then turn on your channels, and use the pencil for drawing tools and the menu for everything else.
 
 !!! tip "On a phone or tablet?"
     The [TAK.NZ app](tak-nz-app.md) is the same CloudTAK interface in a native app. It signs in the same way, and adds background position sharing, a Data saver mode and offline maps. Everything on this page applies to it too.
@@ -21,9 +24,9 @@ CloudTAK works in any modern browser on desktop, tablet, or mobile, though a lar
 
 Your **callsign**, **role**, and **marker colour** are all assigned automatically based on your Team Manager profile — you won't be asked to set these yourself:
 
-1. **Callsign** — follows the TAK.NZ [Callsigns](../concepts/callsigns.md) schema (`[ORG]-[REGION]-[SUFFIX]`), for example `FENZ-AUK-JSmith`. If it needs correcting, ask your team admin to update it in Team Manager — see [Team Administration](../getting-started/team-administration.md).
-2. **Role** — set from your TAK Profile (Team Member, Team Lead, Medic, etc.). If you're not sure this is right, check with your team admin.
-3. **Marker colour** — set automatically based on your organisation. See [Colour Coding](../concepts/colour-coding.md) if you want to understand why your dot is the colour it is.
+1. **Callsign**: follows the TAK.NZ [Callsigns](../concepts/callsigns.md) schema (`[ORG]-[REGION]-[SUFFIX]`), for example `FENZ-AUK-JSmith`. If it needs correcting, ask your team admin to update it in Team Manager — see [Team Administration](../getting-started/team-administration.md).
+2. **Role**: set from your TAK Profile (Team Member, Team Lead, Medic, etc.). If you're not sure this is right, check with your team admin.
+3. **Marker colour**: set automatically based on your organisation. See [Colour Coding](../concepts/colour-coding.md) if you want to understand why your dot is the colour it is.
 4. When prompted, select **Allow** so CloudTAK can access your location. If your device doesn't have GPS (e.g. a desktop browser), you'll need to set your location manually — click the location button in the bottom-left corner and select your position on the map.
 
 ## Moving around the map
@@ -31,12 +34,12 @@ Your **callsign**, **role**, and **marker colour** are all assigned automaticall
 ![CloudTAK on a desktop browser: the map, the map controls on the left, and the menu icons on the right](../assets/images/cloudtak/cloudtak-map.webp)
 
 
-- **Pan** — click and drag.
-- **Recenter on yourself** — click your callsign, or click the location button.
-- **Rotate** — hold Ctrl and drag left or right.
-- **Change perspective (tilt)** — hold Ctrl and drag up or down.
-- **Zoom** — use the mouse wheel, or the **+**/**−** buttons in the map controls on the left.
-- **Search for an address** — click the search icon at the top of the map controls on the left, similar to a normal navigation app. Selecting a result recentres the map on that location.
+- **Pan**: click and drag.
+- **Recenter on yourself**: click your callsign, or click the location button.
+- **Rotate**: hold Ctrl and drag left or right.
+- **Change perspective (tilt)**: hold Ctrl and drag up or down.
+- **Zoom**: use the mouse wheel, or the **+**/**−** buttons in the map controls on the left.
+- **Search for an address**: click the search icon at the top of the map controls on the left, similar to a normal navigation app. Selecting a result recentres the map on that location.
 
 ## The basics
 
@@ -162,7 +165,7 @@ Open **Settings** to change your device preferences and unit type (e.g. metric v
 
 This page covers CloudTAK as configured for TAK.NZ. For the complete upstream CloudTAK user guide (which this page is adapted from), see:
 
-- :material-web: [CloudTAK User Guide](https://docs.cloudtak.io/user/) — official CloudTAK documentation
+- :material-web: [CloudTAK User Guide](https://docs.cloudtak.io/user/): official CloudTAK documentation
 
 ## Next steps
 

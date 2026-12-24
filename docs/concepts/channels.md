@@ -4,44 +4,62 @@
 
 TAK.NZ uses a structured channel hierarchy to balance shared situational awareness across agencies with the operational privacy each organisation needs for internal coordination.
 
+!!! abstract "In short"
+    To see another user, you both need to be on the same channel. Each NZ region has a **Response** channel (Emergency Services only) and a **Coordination** channel (all agencies). Your own organisation has its own channel for internal use.
+
+```mermaid
+flowchart LR
+    subgraph REG["Regional layer: one pair per region"]
+        R["Response - Canterbury<br/>Emergency Services only"] -->|"Declared disaster"| C["Coordination - Canterbury<br/>All agencies"]
+    end
+    C --- N["Coordination - All of New Zealand,<br/>North Island and South Island"]
+    subgraph ORG["Organisation layer"]
+        O["FENZ, NZP, NZDF, AMB and others<br/>One agency only"]
+    end
+```
+
 !!! note "All channels are active by default"
     New users start with every channel active. You're expected to deactivate channels that aren't relevant to your current operational context, to keep your map focused. See [Known limitation](#known-limitation) below for why this is currently manual.
 
 The structure has two layers:
 
-1. **Response and Coordination channels** — the primary coordination layer for emergency events within a geographic area, split by who needs access (see below)
-2. **Organisation and sub-team channels** — for internal coordination within a single agency
+1. **Response and Coordination channels**: the primary coordination layer for emergency events within a geographic area, split by who needs access (see below)
+2. **Organisation and sub-team channels**: for internal coordination within a single agency
 
 ## Response and Coordination channels
 
 Regional coordination is split into two parallel channel families, one channel per NZ region plus Chatham Islands (Coordination also has nationwide and island-wide channels), so that day-to-day multi-agency response and wider disaster coordination each get the right audience:
 
-- **Response channels** (`Response - [Region]`) — restricted to **Emergency Services** agencies. This is where typical multi-agency incident response is coordinated, keeping traffic on a need-to-know basis and respecting each agency's operational privacy. There is no nationwide `Response` channel — Response coordination is always regional.
-- **Coordination channels** (`Coordination - [Region]`, plus `Coordination - All of New Zealand`, `Coordination - All of North Island` and `Coordination - All of South Island`) — open to **all agencies**, including lifeline utilities and welfare organisations that aren't Emergency Services. When an incident escalates into a declared disaster and needs broader participation beyond Emergency Services, coordination moves from the relevant Response channel(s) to the matching Coordination channel(s).
+- **Response channels** (`Response - [Region]`) are restricted to **Emergency Services** agencies. This is where typical multi-agency incident response is coordinated, keeping traffic on a need-to-know basis and respecting each agency's operational privacy. There is no nationwide `Response` channel — Response coordination is always regional.
+- **Coordination channels** (`Coordination - [Region]`, plus `Coordination - All of New Zealand`, `Coordination - All of North Island` and `Coordination - All of South Island`) are open to **all agencies**, including lifeline utilities and welfare organisations that aren't Emergency Services. When an incident escalates into a declared disaster and needs broader participation beyond Emergency Services, coordination moves from the relevant Response channel(s) to the matching Coordination channel(s).
 
 | Channel family | Access | Nationwide channel? |
 |---|---|---|
-| `Response - [Region]` | Emergency Services only | No — regional only |
-| `Coordination - [Region]` | All agencies | Yes — `Coordination - All of New Zealand`, `All of North Island` and `All of South Island` |
+| `Response - [Region]` | Emergency Services only | No, regional only |
+| `Coordination - [Region]` | All agencies | Yes: `Coordination - All of New Zealand`, `All of North Island` and `All of South Island` |
 
 One pair of Response/Coordination channels exists per NZ region, aligned to ISO 3166-2:NZ subdivision boundaries, plus Chatham Islands. Coordination also has three wider channels: `All of New Zealand`, `All of North Island` and `All of South Island`.
 
-`Northland` · `Auckland` · `Waikato` · `Bay of Plenty` · `Gisborne` · `Hawkes Bay` · `Taranaki` · `Manawatu-Whanganui` · `Wellington` · `Tasman` · `Nelson` · `Marlborough` · `West Coast` · `Canterbury` · `Otago` · `Southland` · `Chatham Islands`
+??? note "The 17 regions"
+
+    `Northland` · `Auckland` · `Waikato` · `Bay of Plenty` · `Gisborne` · `Hawkes Bay` · `Taranaki` · `Manawatu-Whanganui` · `Wellington` · `Tasman` · `Nelson` · `Marlborough` · `West Coast` · `Canterbury` · `Otago` · `Southland` · `Chatham Islands`
 
 For example, Canterbury has both `Response - Canterbury` and `Coordination - Canterbury`.
 
 ### Who counts as Emergency Services
 
-| Emergency Services (Response + Coordination) | Coordination only |
-|---|---|
-| Fire and Emergency New Zealand (FENZ) | National Emergency Management Agency (NEMA) |
-| New Zealand Police (NZP) | CDEM Groups |
-| Ambulance (St John / Wellington Free Ambulance) | New Zealand Red Cross |
-| Air Ambulance & Rescue Helicopter | New Zealand Defence Force (NZDF) |
-| Land Search and Rescue (LandSAR) | Department of Conservation (DOC) |
-| Coastguard New Zealand | New Zealand Customs Service |
-| Surf Life Saving New Zealand | Road network operators (NZTA and partners) |
-| Health New Zealand (Te Whatu Ora) | Vendor / technical support |
+??? note "Show the agency list"
+
+    | Emergency Services (Response + Coordination) | Coordination only |
+    |---|---|
+    | Fire and Emergency New Zealand (FENZ) | National Emergency Management Agency (NEMA) |
+    | New Zealand Police (NZP) | CDEM Groups |
+    | Ambulance (St John / Wellington Free Ambulance) | New Zealand Red Cross |
+    | Air Ambulance & Rescue Helicopter | New Zealand Defence Force (NZDF) |
+    | Land Search and Rescue (LandSAR) | Department of Conservation (DOC) |
+    | Coastguard New Zealand | New Zealand Customs Service |
+    | Surf Life Saving New Zealand | Road network operators (NZTA and partners) |
+    | Health New Zealand (Te Whatu Ora) | Vendor / technical support |
 
 NEMA and CDEM Groups coordinate *declared* emergencies and wider disaster response rather than routine incidents, so they sit in Coordination alongside lifeline utilities and welfare organisations — this is the clearest example of the Response-to-Coordination escalation described above. See [Callsigns](callsigns.md) for the full organisation prefix list.
 
@@ -53,18 +71,20 @@ Each organisation has one or more dedicated channels for internal coordination �
 
 **Format:** `[ORG]` for the national org channel, `[ORG]-[REGION]` for regional sub-teams.
 
-| Channel | Organisation |
-|---|---|
-| `FENZ` | Fire and Emergency New Zealand — national |
-| `FENZ-STL` | FENZ — Southland sub-team |
-| `FENZ-AKL` | FENZ — Auckland sub-team |
-| `NZP` | New Zealand Police — national |
-| `NZP-WGN` | NZ Police — Wellington sub-team |
-| `NZDF` | New Zealand Defence Force — national |
-| `NZDF-STL` | NZDF — Southland sub-team |
-| `AMB` | Hato Hone St John / Wellington Free Ambulance / Air Ambulance & Rescue Helicopter — national |
-| `AMB-CAN` | Ambulance / Air Ambulance — Canterbury sub-team |
-| `NEMA` | National Emergency Management Agency |
+??? note "Examples of organisation channels"
+
+    | Channel | Organisation |
+    |---|---|
+    | `FENZ` | Fire and Emergency New Zealand — national |
+    | `FENZ-STL` | FENZ — Southland sub-team |
+    | `FENZ-AKL` | FENZ — Auckland sub-team |
+    | `NZP` | New Zealand Police — national |
+    | `NZP-WGN` | NZ Police — Wellington sub-team |
+    | `NZDF` | New Zealand Defence Force — national |
+    | `NZDF-STL` | NZDF — Southland sub-team |
+    | `AMB` | Hato Hone St John / Wellington Free Ambulance / Air Ambulance & Rescue Helicopter — national |
+    | `AMB-CAN` | Ambulance / Air Ambulance — Canterbury sub-team |
+    | `NEMA` | National Emergency Management Agency |
 
 Not every organisation needs regional sub-team channels — these are only created where there's a genuine operational need (e.g. FENZ, NZ Police, NZDF, LandSAR). Organisations with a smaller field footprint (e.g. Maritime NZ, NZ Red Cross) typically operate on their national channel only.
 
@@ -92,5 +112,6 @@ All channels are currently activated by default for new users, since TAK.NZ does
 
 ## Related
 
-- [Callsigns](callsigns.md) — how individual tracks are named within these channels
-- [Colour Coding](colour-coding.md) — how organisations appear visually on the map
+- [Callsigns](callsigns.md): how individual tracks are named within these channels
+- [Colour Coding](colour-coding.md): how functions appear visually on the map
+- [Glossary](glossary.md): the terms used in these docs
