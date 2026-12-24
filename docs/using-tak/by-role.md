@@ -77,7 +77,6 @@ CIMS function colours (the colours on vests and armbands) are not used on the ma
 
     TAK.NZ has no role for Safety, Welfare or Public Information Management. See the role label note above.
 
-<!-- REVIEW: confirm with an IMT practitioner that HQ is the right suggestion for IMT roles, that one Data Sync per incident matches how agencies run a response, and that each "How it can use TAK.NZ" line is realistic for that function. -->
 
 ## :material-office-building: Coordination centre (EOC, ECC and NCC)
 
@@ -91,7 +90,6 @@ You coordinate from a fixed coordination centre. In CIMS these are the Emergency
     3. Share a [Data Package](../data-packages/index.md) or a [Data Sync](../data-sync/index.md) with lifeline utilities and welfare organisations that are not on the Response channels.
     4. Check the [colour](../concepts/colour-coding.md) of each track, so you can see at a glance which functions are on scene.
 - **Watch out for:** assuming everyone sees what you see. Response channels are Emergency Services only, so a marker placed there does not reach a utility on Coordination. Share it to the Coordination channel as well.
-<!-- REVIEW: confirm how escalation from Response to Coordination is expected to work in practice, whether the centres normally also hold Response access, and which Coordination channel each level (EOC, ECC, NCC) should use. -->
 
 ## :material-account-cog: Team admin
 
