@@ -188,3 +188,85 @@ body,
   vertical-align: middle;
   margin-right: .4rem;
 }
+
+/* Callsign anatomy: boxes with a label under each part of a callsign */
+.md-typeset .tak-anatomy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin: 1rem 0;
+  font-family: var(--md-code-font-family, monospace);
+}
+.md-typeset .tak-anatomy-title {
+  flex-basis: 100%;
+  margin: 0.5rem 0 0.1rem;
+  font-family: "Archivo", -apple-system, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .tak-anatomy-part {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.md-typeset .tak-anatomy-text {
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.3rem;
+  border: 2px solid var(--tak-secondary);
+  background: var(--md-accent-fg-color--transparent);
+  font-size: 1rem;
+  font-weight: 600;
+}
+.md-typeset .tak-anatomy-part.is-foreign .tak-anatomy-text {
+  border-color: #8e24aa;
+}
+.md-typeset .tak-anatomy-label {
+  margin-top: 0.3rem;
+  font-family: "Archivo", -apple-system, sans-serif;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+  text-align: center;
+}
+.md-typeset .tak-anatomy-sep {
+  padding-top: 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Colour coding: one chip per function colour */
+.md-typeset .tak-swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.md-typeset .tak-swatch {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.3rem;
+  font-size: 0.7rem;
+  line-height: 1.3;
+}
+.md-typeset .tak-swatch-dot {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+}
+.md-typeset .tak-swatch strong {
+  display: block;
+  font-size: 0.75rem;
+}
+
+/* Home page hero picture */
+.md-typeset img.tak-hero {
+  border-radius: 1.2rem;
+  box-shadow: var(--md-shadow-z2);
+}
