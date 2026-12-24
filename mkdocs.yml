@@ -97,10 +97,16 @@ nav:
       - Choosing a Client: getting-started/choosing-a-client.md
   - Clients:
       - Overview: clients/index.md
-      - CloudTAK: clients/cloudtak.md
+      - TAK.NZ app (iPhone, iPad, Android): clients/tak-nz-app.md
+      - CloudTAK (browser): clients/cloudtak.md
       - ATAK (Android): clients/atak.md
       - TAK Aware (iPhone/iPad): clients/takaware.md
-      - WinTAK (Windows): clients/wintak.md
+      - TAKX (Windows, Linux): clients/takx.md
+  - Using TAK:
+      - Overview: using-tak/index.md
+      - Place a marker: using-tak/markers.md
+      - Draw lines and shapes: using-tak/shapes.md
+      - Send a message (GeoChat): using-tak/geochat.md
   - Maps:
       - Overview: maps/index.md
   - Data Sync & Missions:
@@ -112,6 +118,8 @@ nav:
       - Overview: feeds/index.md
       - ADS-B (Aircraft): feeds/adsb.md
       - AIS (Vessels): feeds/ais.md
+      - CAP-NZ (Alerts): feeds/cap-nz.md
+      - Avalanche risk: feeds/avalanche.md
   - RELAY Assistant: reference/relay.md
 
 markdown_extensions:
