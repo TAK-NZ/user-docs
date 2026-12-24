@@ -45,6 +45,13 @@ For the field, install the **TAK.NZ app** on your phone. It signs in with the sa
 
 The TAK.NZ app and CloudTAK skip this section. ATAK, TAK Aware and TAKX are enrolled the same way, self-service, through Team Manager's **Enrollment** page (`/enrollment`, also linked from your Dashboard's **Enroll Advanced Client** button). You see a summary of what will be enrolled (your TAK Server address, username, callsign, colour, role, and how many active devices you already have) before anything is created.
 
+<figure class="tak-video" markdown="span">
+  <video controls muted loop playsinline preload="metadata" poster="../../assets/videos/enrol-advanced-client.jpg" aria-label="Screen recording: open Team Manager, click Enroll Advanced Client, then Generate Enrollment Data to show the QR code">
+    <source src="../../assets/videos/enrol-advanced-client.mp4" type="video/mp4">
+  </video>
+  <figcaption>Recording: creating an enrolment code in Team Manager (about 10 seconds, no sound). The data is made up.</figcaption>
+</figure>
+
 ![The Enrollment page, showing the server, username, callsign, colour and role that will be enrolled](../assets/images/team-manager/enroll-review.webp)
 
 In the screenshot: **(1)** a reminder that the TAK.NZ app and CloudTAK need no enrolment, **(2)** the details that will be enrolled, and **(3)** the button that creates the one-time code.

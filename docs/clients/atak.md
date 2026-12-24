@@ -28,6 +28,14 @@ The fastest way to connect ATAK to the TAK.NZ server is by scanning a QR code, r
 4. Select the option to scan a QR code, then scan the code shown in Team Manager.
 5. ATAK will connect to the TAK.NZ server and enrol your device automatically.
 
+<figure class="tak-video" markdown="span">
+  <video controls muted loop playsinline preload="metadata" poster="../../assets/videos/enrol-advanced-client.jpg" aria-label="Screen recording: open Team Manager, click Enroll Advanced Client, then Generate Enrollment Data to show the QR code">
+    <source src="../../assets/videos/enrol-advanced-client.mp4" type="video/mp4">
+  </video>
+  <figcaption>Recording: creating an enrolment code in Team Manager (about 10 seconds, no sound). The data is made up.</figcaption>
+</figure>
+
+
 ![The ATAK tab of Team Manager's Enrollment page, with the QR code to scan](../assets/images/team-manager/enroll-atak.webp)
 
 After enrolling, the server shows in **Settings > Network Preferences > TAK Servers** with a green dot when connected.

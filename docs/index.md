@@ -8,7 +8,7 @@ hide:
 
 # When *Where*{: .tak-highlight } Matters.
 
-![The TAK.NZ app showing a live map with a drawn area, a marker and road cameras](assets/images/app/tak-nz-app-shapes-map.webp){ .tak-hero width=240 align=right }
+![The TAK.NZ app on two phones: a live map of New Zealand with responders and feeds, and the main menu](assets/images/app/tak-nz-app-hero.webp){ width=340 align=right }
 
 **See your team, share information, save lives.**
 
