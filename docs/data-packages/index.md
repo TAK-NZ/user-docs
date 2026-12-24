@@ -4,6 +4,12 @@
 
 A **Data Package** is a portable bundle of content — map markers, overlays, routes, imagery, or configuration — packaged into a single file that can be shared, downloaded, and imported into a TAK client. Where [Missions](../data-sync/index.md) keep content live and synced over the network, Data Packages are a way to move a fixed snapshot of content between devices, including onto devices that are offline.
 
+## Browsing Data Packages in the TAK.NZ app
+
+![The Data Packages list in the TAK.NZ app, showing three iconsets](../assets/images/app/tak-nz-app-data-packages.webp){ width="300" align=right }
+
+In the [TAK.NZ app](../clients/tak-nz-app.md), open the main menu and choose **Data Packages**. The list shows each package with its type, such as **ICONSET**, its age and who uploaded it. Use the filter to find one by name. Tap **+** to upload your own. Packages are only listed if their channel is turned on.
+
 ## What can be in a Data Package
 
 A Data Package can contain a mix of:
@@ -13,7 +19,7 @@ A Data Package can contain a mix of:
 - Imagery and reference files
 - Client configuration, such as server connection details or preference sets
 
-Because a Data Package is just a file, it can be sent by any normal means — email, USB drive, file share, QR code, or a link — and then imported directly into ATAK, TAK Aware, WinTAK, or CloudTAK.
+Because a Data Package is just a file, it can be sent by any normal means — email, USB drive, file share, QR code, or a link — and then imported directly into the TAK.NZ app, CloudTAK, ATAK, or TAK Aware.
 
 ## Data Packages vs. Missions
 
@@ -41,7 +47,7 @@ The exact steps vary slightly by client. In general:
 3. Review what's included before confirming the import — a Data Package can add overlays, markers, and settings to your client
 4. Once imported, the content behaves like anything else on your map — it can be viewed, hidden, or removed like other overlays
 
-See your specific client's guide — [CloudTAK](../clients/cloudtak.md), [ATAK](../clients/atak.md), [TAK Aware](../clients/takaware.md), or [WinTAK](../clients/wintak.md) — for exact menu locations.
+See your specific client's guide — [TAK.NZ app](../clients/tak-nz-app.md), [CloudTAK](../clients/cloudtak.md), [ATAK](../clients/atak.md), or [TAK Aware](../clients/takaware.md) — for exact menu locations.
 
 ## A note on trust
 

@@ -4,9 +4,15 @@
 
 **Data Sync** (also called **Missions**) is how you share map items, files, photos, and updates with your team in real time — across any TAK.NZ client. It's the feature that turns individual situational awareness into genuine team coordination.
 
+## Creating one in the TAK.NZ app
+
+![The New Data Sync form in the TAK.NZ app](../assets/images/app/tak-nz-app-data-sync-create.webp){ width="300" align=right }
+
+In the [TAK.NZ app](../clients/tak-nz-app.md), open the main menu and choose **Data Sync**. Under **Subscribed** you see the Data Syncs you've joined. Under **Available** you see the ones you can join. Tap **+** to create a new one, enter a name and description, and pick the channel or channels it belongs to. Only people on those channels can see it. A Data Sync is only listed if its channel is turned on.
+
 ## What a Mission is
 
-A Mission is a shared, named collection of content — map markers, drawings, routes, files, photos, and user logs — that everyone subscribed to it can see and (depending on their role) contribute to. Think of it as a shared folder that lives on the TAK Server and stays in sync across every device subscribed to it, whether that's ATAK, TAK Aware, WinTAK, or CloudTAK.
+A Mission is a shared, named collection of content — map markers, drawings, routes, files, photos, and user logs — that everyone subscribed to it can see and (depending on their role) contribute to. Think of it as a shared folder that lives on the TAK Server and stays in sync across every device subscribed to it, whether that's the TAK.NZ app, CloudTAK, ATAK, or TAK Aware.
 
 Missions are stored server-side, so:
 

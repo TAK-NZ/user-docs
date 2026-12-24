@@ -1,6 +1,6 @@
 # RELAY Assistant
 
-**RELAY** (Rapid Emergency Liaison and Advisory for You) is TAK.NZ's built-in AI assistant. It's available directly in **GeoChat** on any client that supports it — ATAK, TAK Aware, WinTAK, or CloudTAK — so there's no separate app, no browser, and no new login. You just message it like any other contact.
+**RELAY** (Rapid Emergency Liaison and Advisory for You) is TAK.NZ's built-in AI assistant. It's available directly in **GeoChat** on any client that supports it — the TAK.NZ app, CloudTAK, ATAK, TAK Aware, or TAKX — so there's no separate app, no browser, and no new login. You just message it like any other contact.
 
 ## What RELAY can do
 
@@ -12,7 +12,7 @@
 
 ## Finding RELAY
 
-RELAY is available in the **`Bots - All Users`** channel, accessible to every TAK.NZ user. Open GeoChat, select that channel, and start typing — or use voice-to-text if your device supports it, since RELAY is designed with hands-free field use in mind.
+RELAY is available in the **`Bots - All Users`** channel, accessible to every TAK.NZ user, and in every [Coordination channel](../concepts/channels.md). Open GeoChat, select one of those channels, and start typing — or use voice-to-text if your device supports it, since RELAY is designed with hands-free field use in mind.
 
 Example questions you might ask:
 

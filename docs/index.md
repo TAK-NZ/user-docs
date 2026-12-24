@@ -14,7 +14,7 @@ TAK.NZ is New Zealand's shared situational awareness platform for emergency resp
 
 Think of it as a shared live map where every responding unit, hazard zone, and data layer is visible to everyone who needs it — across agencies, without extra radio traffic or phone calls just to ask "where are you?"
 
-TAK.NZ is built on TAK (Team Awareness Kit), the same technology used by public safety and defence organisations around the world. It runs on your phone (ATAK for Android, TAK Aware for iPhone), on a laptop (WinTAK), or straight in your browser (CloudTAK) — no specialised hardware required.
+TAK.NZ is built on TAK (Team Awareness Kit), the same technology used by public safety and defence organisations around the world. It runs on your phone or tablet (the TAK.NZ app for iPhone, iPad and Android) or straight in your browser (CloudTAK), and you sign in with your TAK.NZ account. ATAK, TAK Aware and TAKX are there if you need more. No specialised hardware is required.
 
 <div class="grid cards" markdown>
 
@@ -38,7 +38,7 @@ TAK.NZ is built on TAK (Team Awareness Kit), the same technology used by public 
 
     ---
 
-    Set up CloudTAK, ATAK, TAK Aware, or WinTAK on your device, including QR-code enrolment for mobile clients.
+    Get the TAK.NZ app for your phone, or open CloudTAK in a browser. Both sign in with your TAK.NZ account. ATAK, TAK Aware and TAKX are available for advanced use.
 
     [:octicons-arrow-right-24: Choose a client](clients/index.md)
 
@@ -86,7 +86,7 @@ TAK.NZ is built on TAK (Team Awareness Kit), the same technology used by public 
 
 ## Why TAK.NZ
 
-- **One shared picture, every agency.** Response and Support channels bring responding agencies onto the same map automatically during an emergency, from need-to-know Emergency Services coordination through to whole-of-response disaster support.
-- **Works on what you already have.** ATAK on Android, TAK Aware on iPhone, WinTAK on a laptop, or CloudTAK in any browser — no proprietary hardware.
+- **One shared picture, every agency.** Response and Coordination channels bring responding agencies onto the same map automatically during an emergency, from need-to-know Emergency Services coordination through to whole-of-response disaster support.
+- **Works on what you already have.** The TAK.NZ app on your iPhone, iPad or Android phone, or CloudTAK in any browser — no proprietary hardware.
 - **Built for New Zealand.** Callsigns, channels, and colour coding are designed around NZ agencies, regions, and how our emergency response actually works, with LINZ basemaps giving you accurate NZ-specific mapping.
 - **Free and open source.** TAK.NZ is built on free and open source software, with no per-seat licensing costs standing in the way of adoption.

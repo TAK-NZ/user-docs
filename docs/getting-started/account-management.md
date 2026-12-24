@@ -7,8 +7,8 @@ Behind the scenes, Team Manager talks to **Authentik**, TAK.NZ's identity provid
 ## Logging in
 
 1. Go to [https://team.tak.nz/](https://team.tak.nz/).
-2. Clicking log in redirects you to Authentik to sign in — with a password, or with a linked Google or Apple account.
-3. You're brought back to your Team Manager **Dashboard** automatically.
+2. Clicking log in redirects you to Authentik to sign in with your password and your passkey, authenticator app or a recovery code.
+3. You're brought back to your Team Manager **Dashboard** automatically. A sign-in lasts up to 16 hours, then you sign in again.
 
 To log out, use the menu in Team Manager's top navigation bar. This also ends your Authentik session, not just your session in Team Manager itself.
 
@@ -21,28 +21,46 @@ To add a passkey:
 1. Go to [https://account.tak.nz/](https://account.tak.nz/) — this is Authentik itself, separate from the Team Manager portal.
 2. Log in, then click the **gear icon** in the top-right corner to open your user settings.
 3. Go to the **Credentials** tab.
-4. Under **MFA Devices**, select the option to enrol a new device and choose **WebAuthn device**.
+4. Under **MFA Devices**, click **Enroll** and choose **Passkey**. The same menu offers **Authenticator app** and **Recovery codes**.
 5. Follow your browser or device's prompt to create the passkey (fingerprint, Face ID, PIN, or security key), then give the device a recognisable name (e.g. "Work laptop" or "Personal phone").
+
+![The Credentials tab in Authentik, with the Enroll menu open and a passkey in the MFA Devices list](../assets/images/team-manager/authentik-mfa-devices.webp)
 
 Repeat this for each device you use to log in. Once a passkey is set up, you can use it to sign in on that device instead of typing your password.
 
 !!! note
-    Authentik also supports TOTP (authenticator app) and static recovery tokens as additional MFA options under the same **Credentials** tab, alongside WebAuthn passkeys. The same page is also where you can change your password directly, and where the **Sessions** tab lets you view and sign out other devices currently logged in, and **Connected services** lets you link or unlink Google/Apple sign-in.
+    Authentik also supports TOTP (authenticator app) and static recovery tokens as additional MFA options under the same **Credentials** tab, alongside WebAuthn passkeys. The same page is also where you can change your password directly, and where the **Sessions** tab lets you view and sign out other devices currently logged in.
 
-Passkeys apply to signing in to Team Manager and CloudTAK through Authentik. Mobile clients (ATAK/TAK Aware/iTAK) don't use your Authentik password at all — they connect using enrolment credentials generated per-device in Team Manager, covered below.
+Passkeys apply to signing in to Team Manager, CloudTAK and the TAK.NZ app through Authentik. The advanced clients (ATAK, TAK Aware, TAKX) don't use your Authentik password at all. They connect using enrolment credentials generated per device in Team Manager, covered below.
 
 ## Your Dashboard
 
 After logging in to Team Manager, your Dashboard shows:
 
+![The Team Manager Dashboard: TAK profile, devices and channels](../assets/images/team-manager/dashboard.webp)
+
+The screenshots in this guide use made-up names and data.
+
 - **TAK Profile** — your callsign, your TAK role, your team's colour/function, your organisation, and your team (with a lock icon if your team is private). If you don't currently belong to a team, this reads literally "None" rather than being blank.
-- **My Devices** — every TAK device you've enrolled, with its name, type, when it was last seen, and its status. From here you can add a new device or revoke one you no longer use.
+- **Get connected** — shown while you have no enrolled devices. It has buttons for the TAK.NZ app and CloudTAK, and a link to the advanced clients.
+- **My Devices** — every TAK client you've connected with, with its name, type, when it was last seen, and its status. Devices connected now come first. From here you can enrol an advanced client or revoke a device you no longer use.
 - **My Channels** — a searchable, expandable folder tree of every TAK channel you have access to, each one marked Read, Write, or Read-Write.
-- **Pending Requests** — if you're a team admin and there are requests waiting for review, a banner links you straight to the Requests page.
+- **Pending Tasks** — if you're a team admin and there are requests waiting for review, a banner links you straight to the Tasks page.
 
 ## Enrolling a device
 
-From your Dashboard, click **Add Device** (or go to the Downloads and Enrollment pages directly) to connect ATAK, TAK Aware, iTAK, or WinTAK to the TAK.NZ server. See [Choosing a Client](choosing-a-client.md) for the full walkthrough, including QR code enrolment.
+The TAK.NZ app and CloudTAK sign in with your TAK.NZ account and need no enrolment.
+
+To connect ATAK, TAK Aware or TAKX, click **Enroll Advanced Client** on your Dashboard (or go to the Downloads and Enrollment pages directly). See [Choosing a Client](choosing-a-client.md) for the full walkthrough, including QR code enrolment.
+
+## Login sessions and lost phones
+
+Under your CloudTAK row in **My Devices**, **Login sessions** lists every app and browser your TAK.NZ account is signed in to in CloudTAK. Each one shows what it is (Android app, iOS app, web browser), when it signed in, and whether it's connected now. Click the bin on a session to sign that app or browser out. Your account and your other sessions aren't affected.
+
+If you lose your phone, use **I lost my phone** in the My Devices toolbar. It signs you out everywhere, on all your devices including the one you're using, so whoever has the phone can't use your account. It can also revoke the certificate of an ATAK or TAK Aware device (a revoked certificate can't be restored, and that device has to enrol again). You confirm by typing your own username. When it finishes, you sign in again with your passkey.
+
+!!! warning
+    If your only passkey is on the lost phone, you won't be able to sign back in. Ask a team admin to reset your MFA. They can also use **Lost device** on you from their Devices list.
 
 ## Team admin functions
 

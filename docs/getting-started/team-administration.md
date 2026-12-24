@@ -12,6 +12,8 @@ You become a team admin either by being promoted by another admin, or by being a
 
 The **Orgs & Teams** page (`/teams`) lists every organisation and team you belong to, with quick counts for Members, Team Devices, Team Admins, and Sub-teams — click any of those counts to jump straight to that tab on the team's own page.
 
+![The Orgs & Teams page, listing an organisation and its teams with member, device, admin and sub-team counts](../assets/images/team-manager/teams.webp)
+
 ## Adding members
 
 From your team's page, click **Add Member**. You have two options:
@@ -22,6 +24,8 @@ From your team's page, click **Add Member**. You have two options:
 ## Managing members
 
 Your team's **Members** tab lists everyone on the team. Each row has a set of actions:
+
+![A team's Members tab, with one row per person and a set of actions on each row](../assets/images/team-manager/team-members.webp)
 
 - **Edit** — correct their name, TAK role, or callsign suffix.
 - **Resend welcome email** — if someone missed or lost their original welcome email, this sends it again. You'll be asked to confirm before it sends.
@@ -41,13 +45,18 @@ The **Team Devices** tab is for devices that belong to the team itself rather th
 
 The **Channels** tab shows your team's TAK channels — its primary channel plus any custom ones — along with each channel's sync status and member count. You can create a new channel from your team's menu, up to 3 per team. See [Channel Structure](../concepts/channels.md) for how TAK.NZ's Response, Support, and organisation channels fit together.
 
+![A team's Channels tab, showing the primary channel and one custom channel](../assets/images/team-manager/team-channels.webp)
+
 ## Managing sub-teams
 
 The **Sub-teams** tab lists any teams nested underneath yours. You can create a new sub-team from here (there's a maximum nesting depth, so the option disables itself once you've reached it), or delete an existing sub-team.
 
 ## Reviewing access requests
 
-If people have requested to join your team, the **Requests** page (`/requests`, visible to any team admin) shows them as cards:
+If people have requested to join your team, the **Tasks** page (`/tasks`, visible to any team admin) shows them as cards:
+
+![The Tasks page, with two pending access requests to approve or deny](../assets/images/team-manager/tasks.webp)
+
 
 - **New account requests** show the person's email, requested team, submission date, and their stated reason for requesting access. You can adjust their name and callsign suffix before approving. Click **Approve** to let them in, or **Deny** (you'll be asked to give a written reason, which gets emailed to them).
 - **Transfer requests** show a member moving from one team to another, who requested it, and a note that approving it will remove their admin rights on their old team if they had any.

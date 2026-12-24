@@ -14,23 +14,40 @@ Every TAK.NZ client ships with a choice of basemap layers, typically including:
 
 You can switch basemaps at any time from the map layers menu in your client. Which basemaps are available, and how far you can zoom in, depends on your client and your internet connectivity at the time.
 
+### Raster and vector maps
+
+Basemaps come in two kinds:
+
+- **Raster maps** are pictures. Your client downloads ready-made image tiles, so what you see is exactly what the map's publisher drew.
+- **Vector maps** are data. Your client draws the map itself from roads, buildings, water and labels, so lines and text stay sharp at any zoom, and the downloads are typically smaller. The LINZ Topographic and Topolite maps and the AWS Standard and Monochrome maps below are vector maps.
+
 ### Available maps
 
-The table below shows the basemaps currently available on TAK.NZ, with an example tile of the same Wellington location so you can compare styles at a glance.
+The table below shows the basemaps currently available on TAK.NZ, with an example tile of the same Wellington location so you can compare styles at a glance. The number is the order they appear in your client's basemap list.
 
 <table class="tak-maps-table" markdown="1">
 | # | Map | Description | Example |
 |---|---|---|---|
-| 01 | LINZ Topographic (Raster) | Full-colour NZ topographic map with contours, terrain shading, roads, and place names. | ![LINZ Topographic (Raster) example tile](../assets/images/maps/01-linz-topographic-raster.png) |
-| 02 | LINZ Topolite (Raster) | The same topographic data as above, in a lighter, muted colour palette so overlays and markers stand out more clearly on top. | ![LINZ Topolite (Raster) example tile](../assets/images/maps/02-linz-topolite-raster.png) |
-| 03 | LINZ Topo Maps | The full-colour topographic style with a reference grid overlaid, similar to a traditional printed topo map. | ![LINZ Topo Maps example tile](../assets/images/maps/03-linz-topo-maps.png) |
-| 04 | LINZ Topo Gridless Maps | The same topographic style as above, without the reference grid. | ![LINZ Topo Gridless Maps example tile](../assets/images/maps/04-linz-topo-gridless.png) |
-| 05 | LINZ Aerial Imagery | Real aerial/satellite photography of New Zealand rather than a drawn map. | ![LINZ Aerial Imagery example tile](../assets/images/maps/05-linz-aerial-imagery.png) |
-| 06 | LINZ Nautical Charts | Maritime chart styling with water depth soundings, navigation hazards, and harbour detail. | ![LINZ Nautical Charts example tile](../assets/images/maps/06-linz-nautical-charts.png) |
+| 01 | LINZ Topographic (Vector) | LINZ's full-colour New Zealand topographic map, drawn on your device from vector data. It has contours, terrain shading, roads, and place names. | ![LINZ Topographic (Vector) example tile](../assets/images/maps/01-linz-topographic-vector.png) |
+| 02 | LINZ Topolite (Vector) | The same topographic data in a lighter, muted colour palette, so overlays and markers stand out more clearly on top. | ![LINZ Topolite (Vector) example tile](../assets/images/maps/02-linz-topolite-vector.png) |
+| 03 | LINZ Topo Gridless | The traditional full-colour topographic style as a raster map, without a reference grid. | ![LINZ Topo Gridless example tile](../assets/images/maps/03-linz-topo-gridless.png) |
+| 04 | LINZ Aerial Imagery | Real aerial photography of New Zealand rather than a drawn map. | ![LINZ Aerial Imagery example tile](../assets/images/maps/04-linz-aerial-imagery.png) |
+| 05 | LINZ Nautical Charts | Maritime chart styling with water depth soundings, navigation hazards, and harbour detail. | ![LINZ Nautical Charts example tile](../assets/images/maps/05-linz-nautical-charts.png) |
+| 21 | AWS Standard (Dark) | A worldwide street map from Amazon Location in a dark palette. It is easy on the eyes at night and makes bright markers stand out. | ![AWS Standard (Dark) example tile](../assets/images/maps/21-aws-standard-dark.png) |
+| 22 | AWS Standard (Light) | The same worldwide street map in a light palette, with roads, buildings, parks, and points of interest. | ![AWS Standard (Light) example tile](../assets/images/maps/22-aws-standard-light.png) |
+| 23 | AWS Monochrome (Dark) | A grey-only version of the AWS map in a dark palette. It has little colour of its own, so coloured data layers, tracks, and markers are easy to read on top. | ![AWS Monochrome (Dark) example tile](../assets/images/maps/23-aws-monochrome-dark.png) |
+| 24 | AWS Monochrome (Light) | The grey-only AWS map in a light palette, for the same purpose. | ![AWS Monochrome (Light) example tile](../assets/images/maps/24-aws-monochrome-light.png) |
+| 25 | AWS Satellite | Satellite imagery from Amazon Location, covering the world. | ![AWS Satellite example tile](../assets/images/maps/25-aws-satellite.png) |
 | 31 | ArcGIS World Topo Map | Esri's general-purpose colour topographic basemap, showing terrain, roads, and labels worldwide. | ![ArcGIS World Topo Map example tile](../assets/images/maps/31-arcgis-world-topo-map.png) |
 | 32 | ArcGIS World Street Map | Esri's street-level basemap, emphasising roads, transport, and points of interest. | ![ArcGIS World Street Map example tile](../assets/images/maps/32-arcgis-world-street-map.png) |
 | 33 | ArcGIS World Imagery | Esri's satellite and aerial imagery basemap, covering areas outside New Zealand where LINZ imagery isn't available. | ![ArcGIS World Imagery example tile](../assets/images/maps/33-arcgis-world-imagery.png) |
 </table>
+
+!!! tip "Which one should I use?"
+    For work in New Zealand, start with **LINZ Topographic (Vector)**. Switch to **LINZ Aerial Imagery** to see what's on the ground, **LINZ Nautical Charts** for the coast and harbours, and an **AWS Monochrome** map when you have many coloured overlays and want them to stand out. The AWS and ArcGIS maps also cover places outside New Zealand.
+
+!!! note "Attribution"
+    LINZ maps are © LINZ, licensed CC BY 4.0. AWS maps are © AWS and HERE. Each map's attribution is shown in the corner of the map while it is in use.
 
 ## Overlays and layers
 
@@ -39,6 +56,7 @@ On top of the basemap, TAK.NZ can display additional overlay layers, such as:
 - Hazard zones, boundaries, and area markers drawn by your team
 - Weather radar or other environmental data, where configured
 - External feeds like [ADS-B (Aircraft)](../feeds/adsb.md) and [AIS (Vessels)](../feeds/ais.md)
+- Live traffic from Amazon Location, drawn along the roads of the map beneath it, in light and dark versions
 - Content shared through [Missions](../data-sync/index.md) or imported [Data Packages](../data-packages/index.md)
 
 Overlays can be toggled on and off independently, so you can keep the map focused on what's relevant to the task at hand rather than showing everything at once.
@@ -47,7 +65,11 @@ Overlays can be toggled on and off independently, so you can keep the map focuse
 
 Field operations don't always have reliable connectivity. Most TAK.NZ clients let you pre-download map tiles for a specific area and zoom range before you deploy, so the basemap keeps working even without a data connection. Positions, GeoChat messages, and Mission updates will still queue and sync once connectivity returns, but the basemap itself needs to already be cached locally to keep displaying while offline.
 
-Check your specific client's guide — [CloudTAK](../clients/cloudtak.md), [ATAK](../clients/atak.md), [TAK Aware](../clients/takaware.md), or [WinTAK](../clients/wintak.md) — for how to download offline map data ahead of a deployment.
+![The Offline Maps screen in the TAK.NZ app, listing North Island, South Island and Chatham Islands downloads](../assets/images/app/tak-nz-app-offline-maps.webp){ width="300" align=right }
+
+The [TAK.NZ app](../clients/tak-nz-app.md#offline-maps) can download the vector LINZ topographic map for the North Island, the South Island and the Chatham Islands. Once downloaded, the map works with no connection. The **Offline maps only** setting makes the app use the downloaded map instead of mobile data.
+
+Check your specific client's guide — [TAK.NZ app](../clients/tak-nz-app.md#offline-maps), [CloudTAK](../clients/cloudtak.md), [ATAK](../clients/atak.md), or [TAK Aware](../clients/takaware.md) — for how to download offline map data ahead of a deployment.
 
 ## Why this matters for public safety
 

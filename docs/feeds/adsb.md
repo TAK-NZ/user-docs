@@ -6,6 +6,15 @@ The ADS-B feed brings live aircraft positions onto your TAK.NZ map, sourced from
 
 Aircraft appear on the map as standard aviation icons, positioned and updated in real time as their transponders broadcast. Selecting an aircraft's icon shows available details in its Remarks field, such as altitude, heading, and identification where available.
 
+Tap an aircraft to open its details.
+
+<div class="tak-shot-row" markdown>
+![A rescue helicopter on the map](../assets/images/feeds/adsb-map.webp){ width="260" }
+![The details of a rescue helicopter from the ADS-B feed](../assets/images/feeds/adsb-details.webp){ width="260" }
+</div>
+
+The Remarks field lists what the transponder reports: the flight and registration, the aircraft type and category, the barometric and geometric altitude, any emergency status and the squawk code. The **Details** tab also shows the position, elevation, speed and course. The bar at the bottom shows when the item was last updated.
+
 ## Firefighting aircraft detection
 
 TAK.NZ's ADS-B feed automatically detects and classifies firefighting aircraft based on their transponder squawk code, using the code reserved for firefighting and reconnaissance duties under NZ Civil Aviation Rule Part 91.247 (squawk code `0111`).

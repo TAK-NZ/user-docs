@@ -135,3 +135,56 @@ body,
     height: 48px;
   }
 }
+
+/* App screenshots: floated to the right of the text. Headings always start
+   below any screenshot above them, and screenshots never stack beside each other.
+   On narrow screens they sit centred between paragraphs instead of floating. */
+.md-typeset img[align="right"] {
+  float: right;
+  clear: right;
+  margin: 0 0 1rem 1.5rem;
+}
+.md-typeset h2,
+.md-typeset h3 {
+  clear: both;
+}
+/* A screenshot shown centred on its own line (used before long lists). */
+.md-typeset img.tak-shot-center {
+  display: block;
+  margin: 1rem auto;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset img[align="right"] {
+    float: none;
+    display: block;
+    margin: 1rem auto;
+  }
+}
+
+/* Two screenshots side by side, centred. The images share one paragraph. */
+.md-typeset .tak-shot-row {
+  clear: both;
+  margin: 1rem 0;
+}
+.md-typeset .tak-shot-row p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 0;
+}
+
+/* Logos of the TAK clients (ATAK, TAKX). */
+.md-typeset img.tak-client-logo {
+  float: right;
+  height: 96px;
+  width: auto;
+  margin: 0 0 .5rem 1rem;
+}
+.md-typeset img.tak-card-logo {
+  height: 2rem;
+  width: auto;
+  vertical-align: middle;
+  margin-right: .4rem;
+}

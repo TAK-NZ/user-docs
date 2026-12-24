@@ -24,7 +24,7 @@ The Common Operating Picture is the shared map itself: everyone's position, plus
 
 ### :material-crosshairs-gps: Cursor on Target (CoT)
 
-Every dot on the map — a person, a vehicle, an aircraft, a marker — is represented internally as a small piece of data called **Cursor on Target (CoT)**. CoT is the common "language" that lets ATAK, TAK Aware, WinTAK, CloudTAK, external sensors (like ADS-B aircraft feeds), and the TAK Server all talk to each other, regardless of which client or device produced the data. You don't need to understand CoT to use TAK.NZ, but it's why data flows so easily between very different types of devices and feeds.
+Every dot on the map — a person, a vehicle, an aircraft, a marker — is represented internally as a small piece of data called **Cursor on Target (CoT)**. CoT is the common "language" that lets the TAK.NZ app, CloudTAK, ATAK, TAK Aware, TAKX, external sensors (like ADS-B aircraft feeds), and the TAK Server all talk to each other, regardless of which client or device produced the data. You don't need to understand CoT to use TAK.NZ, but it's why data flows so easily between very different types of devices and feeds.
 
 ### :material-server-network-outline: TAK Server
 
@@ -32,7 +32,7 @@ The TAK Server is the central hub that all clients connect to. It's what makes t
 
 ### :material-radio-tower: Channels
 
-Channels work like radio channels: to see other users, you both need to be on the same channel. TAK.NZ splits regional coordination into **Response** channels (Emergency Services only) and **Support** channels (all agencies), plus **organisation** channels for internal agency use — designed specifically around how NZ agencies coordinate. See [Channel Structure](channels.md) for the full breakdown.
+Channels work like radio channels: to see other users, you both need to be on the same channel. TAK.NZ splits regional coordination into **Response** channels (Emergency Services only) and **Coordination** channels (all agencies), plus **organisation** channels for internal agency use — designed specifically around how NZ agencies coordinate. See [Channel Structure](channels.md) for the full breakdown.
 
 ### :material-devices: Clients
 
@@ -40,12 +40,13 @@ A client is the app you actually use to view and interact with the Common Operat
 
 | Client | Platform | Best for |
 |---|---|---|
+| **TAK.NZ app** | iPhone, iPad and Android | Field operators. Sign in with your TAK.NZ account |
 | **CloudTAK** | Any web browser | Quick access, no install, desktop dispatch/coordination |
-| **ATAK** | Android phone/tablet | Field operators, most features, most actively developed |
-| **TAK Aware** | iPhone/iPad | Field operators on Apple devices |
-| **WinTAK** | Windows laptop/desktop | Vehicle-mounted or command post displays |
+| **ATAK** | Android phone/tablet | Advanced use: plugins and the fullest toolset |
+| **TAK Aware** | iPhone/iPad | Advanced use on Apple devices |
+| **TAKX** | Windows and Linux | Command post or vehicle-mounted displays |
 
-All four clients connect to the same TAK Server and show the same underlying data — they just present it differently depending on the device. See [Choosing a Client](../clients/index.md) for a full comparison.
+All of these clients connect to the same TAK Server and show the same underlying data — they just present it differently depending on the device. See [Choosing a Client](../clients/index.md) for a full comparison.
 
 ### :material-palette-outline: Callsigns and colour coding
 

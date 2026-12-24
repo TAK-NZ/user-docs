@@ -6,6 +6,9 @@ description: How to access and use CloudTAK, TAK.NZ's browser-based client, incl
 
 CloudTAK is TAK.NZ's browser-based client — the fastest way to get onto the Common Operating Picture with no installation. If you're new to TAK.NZ, start here.
 
+!!! tip "On a phone or tablet?"
+    The [TAK.NZ app](tak-nz-app.md) is the same CloudTAK interface in a native app. It signs in the same way, and adds background position sharing, a Data saver mode and offline maps. Everything on this page applies to it too.
+
 ## Accessing CloudTAK
 
 The quickest way in is to go directly to [https://map.tak.nz/](https://map.tak.nz/) and log in there — no download or install required.
@@ -25,25 +28,31 @@ Your **callsign**, **role**, and **marker colour** are all assigned automaticall
 
 ## Moving around the map
 
+![CloudTAK on a desktop browser: the map, the map controls on the left, and the menu icons on the right](../assets/images/cloudtak/cloudtak-map.webp)
+
+
 - **Pan** — click and drag.
 - **Recenter on yourself** — click your callsign, or click the location button.
 - **Rotate** — hold Ctrl and drag left or right.
 - **Change perspective (tilt)** — hold Ctrl and drag up or down.
-- **Zoom** — use the mouse wheel, or the **+**/**−** buttons in the top-right corner.
-- **Search for an address** — use the search box at the top of the left panel, similar to a normal navigation app. Selecting a result recentres the map on that location.
+- **Zoom** — use the mouse wheel, or the **+**/**−** buttons in the map controls on the left.
+- **Search for an address** — click the search icon at the top of the map controls on the left, similar to a normal navigation app. Selecting a result recentres the map on that location.
 
 ## The basics
 
 ### Channels
 
+![The Channels panel](../assets/images/cloudtak/cloudtak-channels.webp){ align=right width=300 }
+
+
 Click **Channels** to see what's available to your account. Some channels are already enabled for you by default.
 
 - Channels work like radio channels — to see other users, you both need to be on the same channel.
 - **Response channels** (e.g. `Response - Canterbury`) are the primary coordination layer for typical multi-agency incident response, restricted to Emergency Services agencies.
-- **Support channels** (e.g. `Support - Canterbury`, or nationwide `Support - All of New Zealand`) are open to all agencies, including lifeline utilities and welfare organisations. Coordination moves here when an incident escalates into a wider, declared disaster.
+- **Coordination channels** (e.g. `Coordination - Canterbury`, or `Coordination - All of New Zealand`, `Coordination - All of North Island` and `Coordination - All of South Island`) are open to all agencies, including lifeline utilities and welfare organisations. Coordination moves here when an incident escalates into a wider, declared disaster.
 - **Organisation channels** (e.g. `FENZ`, `NZP-WGN`) are for internal agency coordination without broadcasting to everyone else.
 
-See [Channel Structure](../concepts/channels.md) for the full breakdown of who has access to Response versus Support channels.
+See [Channel Structure](../concepts/channels.md) for the full breakdown of who has access to Response versus Coordination channels.
 
 Each channel shows two icons:
 
@@ -57,7 +66,7 @@ Your list of channels is unique to your account — some are created by your age
 
 ### Basemaps
 
-Click **Base Maps** to change the map style. Pick whichever basemap best suits the task at hand — imagery, topographic, or a simplified view.
+Open **BaseMaps** from the menu to change the map style. Pick whichever basemap best suits the task at hand — imagery, topographic, or a simplified view.
 
 ### Map icons
 
@@ -65,13 +74,16 @@ Click on any icon on the map (for example, a flood gauge or a hazard marker) and
 
 ### Draw Tools
 
-Click the pencil icon in the top-right corner to open the drawing tools:
+![The Drawing Tools menu](../assets/images/cloudtak/cloudtak-draw-tools.webp){ align=right width=300 }
+
+Click the pencil icon in the top bar to open the drawing tools:
 
 | Tool | What it does |
 |---|---|
 | **Coordinate Input** | Places a marker at coordinates you type in |
 | **Range & Bearing** | Draws a line at a specified bearing and distance from a chosen point |
 | **Range Rings** | Draws rings at specified distances from a point — useful for evacuation planning, searches, or manhunts |
+| **Quick Pic** | Takes a photo with your device's camera and adds it to the map as a marker |
 | **Draw Point** | Drops a marker from a choice of icons at a location you click |
 | **Draw Line** | Places points to form a straight line; double-click to finish |
 | **Draw Polygon** | Places points to form any shape; double-click the last point to close it |
@@ -79,21 +91,24 @@ Click the pencil icon in the top-right corner to open the drawing tools:
 | **Draw Circle** | First click sets the centre, second sets the radius |
 | **Draw Sector** | First click sets the centre, second sets the perimeter of the sector |
 | **Lasso Select** | Draw a lasso around existing features to select them for sharing, deleting, or adding to a Data Package or Data Sync |
-| **GeoJSON Import** | Imports a smaller GeoJSON file directly as editable features (these appear under **Your Features**, not as a toggleable overlay) |
+| **GeoJSON Import** | Imports a smaller GeoJSON file directly as editable features (these appear under **Features**, not as a toggleable overlay) |
 
 Once a marker or shape is placed, click it to open its **radial menu** with options to edit, drag to reposition, lock (useful for tracked assets like aircraft or GPS trackers), delete, or open the side panel to edit its name, coordinates, icon, notes, attachments, or share it with other users. All shapes share a common radial menu for editing colour, opacity, line style, and centre coordinates.
 
-CloudTAK supports many iconsets, selectable via a feature's **Style → Select Icon** menu. Specialty iconsets may not render correctly on other TAK clients — if unsupported, they typically show as a plain yellow clover icon on ATAK, TAK Aware, or WinTAK instead.
+CloudTAK supports many iconsets, selectable via a feature's **Style → Select Icon** menu. Specialty iconsets may not render correctly on other TAK clients — if unsupported, they typically show as a plain yellow clover icon on ATAK, TAK Aware, or TAKX instead.
 
-### Your Features
+### Features
 
-Open the hamburger menu (three lines, top-right) and select **Your Features** to see everything you've created, or that's been shared with you. Click a feature to snap the map to it. Every feature here is editable, and recently deleted features can be recovered.
+Open **Features** from the menu to see everything you've created, or that's been shared with you. Click a feature to snap the map to it. Every feature here is editable, and recently deleted features can be recovered.
 
 ### Overlays
 
 Open **Overlays** to toggle data layers on or off using the eye icon. Click the **+** button to add pre-existing overlays such as NOAA-style radar, cell coverage maps, or boundary layers, depending on what's configured for TAK.NZ. Files you've imported can also be added here as overlays (see **Imports** below).
 
 ### Contacts
+
+![The Contacts panel](../assets/images/cloudtak/cloudtak-contacts.webp){ align=right width=300 }
+
 
 Open **Contacts** to see everyone online, plus anyone who recently disconnected. Use the filter/search bar to find a specific person. Clicking an online contact recentres the map on their position; clicking the chat bubble next to their name opens a direct chat with them.
 
@@ -131,6 +146,9 @@ Create and save a route between two points — either freehand (**No Snapping**)
 Files you've imported appear under **Uploaded Files**. Selecting one lets you add it to the map as an overlay (toggle it via **Overlays**), download it, add it to a Data Sync or Data Package, or rename/delete it. Use **Imports → New Import** to upload a new file from your device.
 
 ### Settings
+
+![The Settings menu](../assets/images/cloudtak/cloudtak-settings.webp){ align=right width=300 }
+
 
 Open **Settings** to change your device preferences and unit type (e.g. metric vs imperial) at any time. Your callsign, role, and colour are managed centrally in Team Manager, not here — see [First login](#first-login) above.
 

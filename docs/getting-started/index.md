@@ -6,6 +6,8 @@ Before you can use any TAK.NZ client, you need an account. Your account, your te
 
 If you don't already have an account, go to [https://team.tak.nz/request-access](https://team.tak.nz/request-access) in your browser. This page, along with the rest of Team Manager and CloudTAK, works fine in a mobile browser — you don't need a desktop or laptop for any of these steps.
 
+![The Request TAK.NZ Access form, with email address and optional sign-up code fields](../assets/images/team-manager/request-access.webp){ align=right width=300 }
+
 1. **Enter your email address.** If your team gave you a sign-up code (an 8-character code shaped like `XXXX-XXXX`), enter that too — it pre-selects your team so you don't have to find it in a list. You may also need to complete a quick, invisible spam check.
 2. **Check your email.** You'll receive a verification link confirming the address is really yours — you haven't been approved for a team yet at this point.
 3. **Click the link and fill in your details.** You'll land back on the Request Access page with your name fields and a team dropdown (already locked in if you used a sign-up code). Add a short reason for requesting access, and accept the terms of service if shown.
@@ -14,29 +16,42 @@ If you don't already have an account, go to [https://team.tak.nz/request-access]
 !!! note "Email domain doesn't match a team?"
     If your email's domain doesn't match any existing team, you'll be offered an "Organisation Interest" form instead. This tells TAK.NZ that someone from your organisation wants access, even though no team exists for you yet.
 
-If you already have an account, just go to [https://team.tak.nz/](https://team.tak.nz/) and log in directly — see Step 2 below.
+If you already have an account, just go to [https://team.tak.nz/](https://team.tak.nz/) and log in directly — see [Signing in later](#signing-in-later) below.
 
 ## Step 2 — Sign in
 
-Once your account is approved, log in at [https://team.tak.nz/](https://team.tak.nz/). Clicking the login button redirects you to **Authentik** (TAK.NZ's identity provider) to sign in, then brings you back to your Team Manager Dashboard automatically. You have two ways to sign in there:
+### Your first sign-in
 
-- **Create a password** — click **Forgot username or password?** to set a password for your account.
-- **Sign in with an existing account** — use Google or Apple if your work email is linked to one of those providers. This is often the faster option and means one less password to manage.
+When your account is approved, you get a welcome email. It names your team and username, gives the address of the sign-in page, and has a one-time link to set up your sign-in. The link works once and for 24 hours. If it expires, or you're interrupted part way, ask your team admin to resend it.
 
-!!! tip
-    TAK.NZ's account system is designed so you don't need to create yet another password to remember. Where possible, sign in with an existing account (Google, Apple, or RealMe in future) instead of a new TAK.NZ-specific password. You can also set up a passkey for a faster, more secure sign-in — see [Account Management](account-management.md).
+Set aside a few minutes and have your phone with you. Open the link only when you're ready. You'll go through these steps:
 
-## Step 3 — Choose your interface
+1. **Choose a password.** At least 16 characters. A sentence or a few unrelated words works well. There's no need for capitals, numbers or symbols, and very common passwords aren't accepted.
+2. **Add a second step.** Choose a passkey (it uses your fingerprint, face or device PIN) or an authenticator app on your phone.
+3. **Save your recovery codes.** You're shown ten one-time codes. Keep them somewhere safe, such as a password manager. They let you sign in if you lose your phone.
+4. **Sign in.** You land on the sign-in page. Sign in with your password and your passkey, authenticator app or a recovery code.
 
-Once you're logged in, your Team Manager **Dashboard** is home base. From here you have two paths:
+If you already have an account and are approved for another team, you get a shorter email that says to sign in as usual. There's nothing to set up again.
+
+### Signing in later
+
+![The TAK.NZ sign-in page, with password and passkey options](../assets/images/team-manager/login.webp){ align=right width=300 }
+
+Go to [https://team.tak.nz/](https://team.tak.nz/) and click the login button. You're redirected to **Authentik** (TAK.NZ's identity provider) to sign in, then brought back to your Team Manager Dashboard automatically. A Team Manager sign-in lasts up to 16 hours, then you sign in again. To add or change a passkey, see [Account Management](account-management.md).
+
+## Step 3 — Choose your client
+
+Once you're logged in, your Team Manager **Dashboard** is home base. Most people only need one of the two recommended clients. Both sign in with your TAK.NZ account, so there is nothing to enrol.
 
 | Option | What it is | Best for |
 |---|---|---|
-| **Device Enrollment** | Enrols your Android (ATAK), iPhone (TAK Aware/iTAK), or Windows (WinTAK) client | Field operators who need TAK on a device |
+| **TAK.NZ app** | TAK.NZ's own app for iPhone, iPad and Android | Field operators who need TAK on a phone or tablet |
 | **CloudTAK** | Browser-based TAK interface, no install required | Quick exploration, desktop users, evaluators |
 
+If you need ATAK plugins or the full ATAK toolset, use an advanced client (ATAK, TAK Aware or TAKX) instead. Click **Enroll Advanced Client** on your Dashboard to enrol one. See [Choosing a Client](choosing-a-client.md).
+
 !!! tip "New to TAK? Start here"
-    If you're not sure where to start, use **CloudTAK** first. It requires no app installation and runs directly in your browser, so you can get a feel for channels, the map, and the basics before installing a mobile client. Once your account is set up, you can go straight to [https://map.tak.nz/](https://map.tak.nz/) to open it directly, instead of going through Team Manager each time.
+    If you're not sure where to start, use **CloudTAK** first. It requires no app installation and runs directly in your browser, so you can get a feel for channels, the map, and the basics before installing the app. Once your account is set up, you can go straight to [https://map.tak.nz/](https://map.tak.nz/) to open it directly, instead of going through Team Manager each time.
 
 ## Next steps
 
