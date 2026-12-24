@@ -8,6 +8,14 @@ A marker is a single point on the map. Use one for a staging area, a hazard, a c
 
 ## Place it
 
+<figure class="tak-video tak-video-phone" markdown="span">
+  <video controls muted loop playsinline preload="metadata" poster="../../assets/videos/place-a-marker.jpg" aria-label="Screen recording: open Drawing Tools, choose Draw Point, tap the map, then name the marker Staging area">
+    <source src="../../assets/videos/place-a-marker.mp4" type="video/mp4">
+  </video>
+  <figcaption>Recording: placing and naming a marker (about 15 seconds, no sound).</figcaption>
+</figure>
+
+
 1. Tap the **pencil** in the top bar to open **Drawing Tools**.
 2. Choose **Draw Point**.
 3. Tap the map where you want the marker.
