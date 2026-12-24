@@ -8,6 +8,7 @@ These guides show common tasks step by step in the [TAK.NZ app](../clients/tak-n
 
 | I want to... | Guide |
 |---|---|
+| Find where to start for my job | [Usage by role](by-role.md) |
 | Mark a place on the map, such as a staging area or a hazard | [Place a marker](markers.md) |
 | Draw a route, a search area or an exclusion zone | [Draw lines and shapes](shapes.md) |
 | Message a teammate or everyone | [Send a message (GeoChat)](geochat.md) |

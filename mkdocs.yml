@@ -106,6 +106,7 @@ nav:
       - TAKX (Windows, Linux): clients/takx.md
   - Using TAK:
       - Overview: using-tak/index.md
+      - Usage by role: using-tak/by-role.md
       - Place a marker: using-tak/markers.md
       - Draw lines and shapes: using-tak/shapes.md
       - Send a message (GeoChat): using-tak/geochat.md
