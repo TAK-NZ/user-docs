@@ -110,20 +110,22 @@ nav:
       - Place a marker: using-tak/markers.md
       - Draw lines and shapes: using-tak/shapes.md
       - Send a message (GeoChat): using-tak/geochat.md
-  - Maps:
-      - Overview: maps/index.md
-  - Data Sync & Missions:
-      - Overview: data-sync/index.md
-      - Using Missions: data-sync/using-missions.md
-  - Data Packages:
-      - Overview: data-packages/index.md
-  - External Feeds:
-      - Overview: feeds/index.md
-      - ADS-B (Aircraft): feeds/adsb.md
-      - AIS (Vessels): feeds/ais.md
-      - CAP-NZ (Alerts): feeds/cap-nz.md
-      - Avalanche risk: feeds/avalanche.md
-  - Integrations:
+      - Ask RELAY: reference/relay.md
+  - Maps & Data:
+      - Maps:
+          - Overview: maps/index.md
+      - Data Sync & Missions:
+          - Overview: data-sync/index.md
+          - Using Missions: data-sync/using-missions.md
+      - Data Packages:
+          - Overview: data-packages/index.md
+  - Feeds & Integrations:
+      - External Feeds:
+          - Overview: feeds/index.md
+          - ADS-B (Aircraft): feeds/adsb.md
+          - AIS (Vessels): feeds/ais.md
+          - CAP-NZ (Alerts): feeds/cap-nz.md
+          - Avalanche risk: feeds/avalanche.md
       - Video:
           - Overview: integrations/video/index.md
           - Connect a source: integrations/video/connect.md
@@ -131,8 +133,6 @@ nav:
           - Position data (KLV): integrations/video/position-data.md
       - External connections:
           - Overview: integrations/external-connections/index.md
-  - RELAY Assistant: reference/relay.md
-
 markdown_extensions:
   - toc:
       permalink: "🔗"
