@@ -26,7 +26,7 @@ You need to be an agency administrator in CloudTAK.
 
 1. In [CloudTAK](https://map.tak.nz/), open the menu and choose **Connections**, then **New Connection**.
 2. Enter a **Name** and a **Description** that say which system this is.
-3. Select **External Integration**, then your agency under **Agency Owner**.
+3. Select **External Integration**, and check that **Connection Agency** shows your agency. It is filled in for you if you administer only one.
 4. Under **Connection Authentication**, choose **Machine User Creation**.
 5. Select the channels your system should use, and the access for each one:
 
@@ -37,6 +37,10 @@ You need to be an agency administrator in CloudTAK.
     | **Duplex** | Receive and send |
 
 6. Select **Create Machine User**, then **Save Connection**.
+
+The numbers in the screenshot match the steps above.
+
+![The New Connection form with External Integration and Machine User Creation selected, and two channels with their access](../assets/images/integrations/new-connection.webp){ width="680" .tak-shot-center }
 
 Give the system only the channels and access it needs. Everyone on a channel sees what your system sends to it.
 
