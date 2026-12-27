@@ -6,6 +6,10 @@ You can send live video from a drone, camera or encoder to TAK.NZ and share it w
 
 Everyone on the channel can watch the stream. If the video also carries position data, [CloudTAK](../../clients/cloudtak.md) can tie the picture to the map.
 
+![CloudTAK's video window over the map, with numbered call-outs on the four toolbar buttons, a marker drawn over the video, the outline of the camera's view on the map, and the drone](../../assets/images/integrations/cloudtak-video-window.webp)
+
+In the screenshot: **(1)** Show markers, **(2)** Align markers, **(3)** Show on map, **(4)** Push to Video Wall, **(5)** a map marker drawn over the video with its icon and callsign, **(6)** the white outline on the map that shows the ground the camera is looking at, and **(7)** the camera itself, here a drone. The screenshot uses a simulated feed, not a real aircraft.
+
 | Feature in CloudTAK | What it does | Needs position data |
 |---|---|---|
 | Video window | Watch the live stream | No |
@@ -18,6 +22,19 @@ The **Video Wall** needs the CloudTAK map open in the same browser to show marke
 
 !!! note "Markers are an estimate"
     Markers are placed using what the aircraft reports about its own position and camera. Expect them to be somewhat off, more so on steep hillsides. Do not treat a marker on the video as an exact location.
+
+### Show on map
+
+**Show on map** moves the video out of its window and draws it over the ground the camera is looking at.
+
+![A live video picture drawn over the map of Wellington CBD and harbour, with a control bar at the bottom of the map](../../assets/images/integrations/cloudtak-video-on-map.webp)
+
+In the screenshot: **(1)** the live picture, placed on the map, and **(2)** the control bar at the bottom of the map. The bar has:
+
+- a slider that sets how see-through the video is
+- a **Follow** switch, which keeps the map centred on the picture as the camera moves. Dragging the map turns **Follow** off.
+- **Back to window**, which puts the video back in its window
+- **Stop**, which closes the video
 
 ## What your source needs
 
