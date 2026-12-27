@@ -123,6 +123,12 @@ nav:
       - AIS (Vessels): feeds/ais.md
       - CAP-NZ (Alerts): feeds/cap-nz.md
       - Avalanche risk: feeds/avalanche.md
+  - Integrations:
+      - Video:
+          - Overview: integrations/video/index.md
+          - Connect a source: integrations/video/connect.md
+          - Video format: integrations/video/format.md
+          - Position data (KLV): integrations/video/position-data.md
   - RELAY Assistant: reference/relay.md
 
 markdown_extensions:

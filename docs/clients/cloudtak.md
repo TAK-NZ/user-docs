@@ -136,6 +136,8 @@ To import an existing Data Package: make sure the right channel is active, selec
 
 Use the **Streams** tab to view any video feeds currently available on your channels. A "Video Server Error" usually means the stream isn't currently broadcasting, or isn't in a supported format. Use the **Leases** tab to set up a video lease and broadcast your own stream (for example, from a UAS) to other users on your channel.
 
+To connect a drone, camera or encoder, and to show its picture and your markers together, see [Video](../integrations/video/index.md).
+
 ### Chat
 
 Open **Chat** to see all your current conversations, including [RELAY](../reference/relay.md), TAK.NZ's built-in AI assistant. Click the **+** button to start a new chat.
