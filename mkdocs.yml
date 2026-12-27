@@ -129,6 +129,8 @@ nav:
           - Connect a source: integrations/video/connect.md
           - Video format: integrations/video/format.md
           - Position data (KLV): integrations/video/position-data.md
+      - External connections:
+          - Overview: integrations/external-connections/index.md
   - RELAY Assistant: reference/relay.md
 
 markdown_extensions:
