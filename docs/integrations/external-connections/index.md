@@ -5,7 +5,7 @@ Connect your own system to TAK.NZ, such as dispatch software, a sensor gateway o
 !!! abstract "In short"
     1. In [CloudTAK](https://map.tak.nz/), create a connection of type **External Integration**.
     2. Download its certificate and truststore.
-    3. Your system connects to `ops.tak.nz`, port `8089`, using **TLS 1.3**, and exchanges [Cursor on Target](../concepts/index.md#cursor-on-target-cot) (CoT) messages.
+    3. Your system connects to `ops.tak.nz`, port `8089`, using **TLS 1.3**, and exchanges [Cursor on Target](../../concepts/index.md#cursor-on-target-cot) (CoT) messages.
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ You need to be an agency administrator in CloudTAK.
 
 The numbers in the screenshot match the steps above.
 
-![The New Connection form with External Integration and Machine User Creation selected, and two channels with their access](../assets/images/integrations/new-connection.webp){ width="680" .tak-shot-center }
+![The New Connection form with External Integration and Machine User Creation selected, and two channels with their access](../../assets/images/integrations/new-connection.webp){ width="680" .tak-shot-center }
 
 Give the system only the channels and access it needs. Everyone on a channel sees what your system sends to it.
 
