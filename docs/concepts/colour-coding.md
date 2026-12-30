@@ -93,6 +93,7 @@ You set your own role. Change it when you are given a role in a response, and ch
 |---|---|---|
 | [TAK.NZ app](../clients/tak-nz-app.md) and [CloudTAK](../clients/cloudtak.md) | **Settings** > **Callsign & Device Preferences** > **User Role** | The role in your Team Manager profile |
 | [ATAK](../clients/atak.md) | **Settings** > **Callsign and Device Preferences** > **Device Preferences** > **My Role**. The CIMS roles are in the **CIMS** set. | Team Member |
+| [TAKX](../clients/takx.md) | **Settings** > **My Preferences** > **Role**. [Import the CIMS roles](../clients/takx.md#adding-the-cims-roles) first. | Team Member |
 
 The example dots below are blue. Yours has your own [colour](#colour-mapping).
 
