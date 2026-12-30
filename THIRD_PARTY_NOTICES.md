@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Role dots (`docs/assets/images/roles/`)
+
+The role dots on the Colour Coding page are derivatives of the role icons in **ATAK-CIV** 5.5.1.10, `atak/ATAK/app/src/main/assets/icons/roles/` (GPL-3.0-only, with the same authorship caveat as the app icons below). They were scaled up and tinted blue. The CIMS role letters are drawn on the Team Member icon in Roboto Bold, following how ATAK draws custom roles.
+
 ## App icons (`docs/assets/images/app-icons/`)
 
 The icons `channels.png`, `data-sync.png`, `data-packages.png`, and `maps.png` are recolored derivatives of glyphs extracted from **ATAK-CIV**, sourced via [TAK-NZ/CloudTAK](https://github.com/TAK-NZ/CloudTAK/tree/main/branding/atak-icons/primary):

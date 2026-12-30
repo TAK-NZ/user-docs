@@ -22,10 +22,10 @@ CloudTAK works in any modern browser on desktop, tablet, or mobile, though a lar
 
 ## First login
 
-Your **callsign**, **role**, and **marker colour** are all assigned automatically based on your Team Manager profile — you won't be asked to set these yourself:
+Your **callsign**, **role**, and **marker colour** are all set from your Team Manager profile when you first sign in — you won't be asked to set these yourself:
 
 1. **Callsign**: follows the TAK.NZ [Callsigns](../concepts/callsigns.md) schema (`[ORG]-[REGION]-[SUFFIX]`), for example `FENZ-AUK-JSmith`. If it needs correcting, ask your team admin to update it in Team Manager — see [Team Administration](../getting-started/team-administration.md).
-2. **Role**: set from your TAK Profile (Team Member, Team Lead, Medic, etc.). If you're not sure this is right, check with your team admin.
+2. **Role**: starts as the role in your TAK Profile (Team Member, Team Lead, Medic, etc.). Change it yourself when your role changes, for example to a CIMS role. See [Setting your role](../concepts/colour-coding.md#setting-your-role).
 3. **Marker colour**: set automatically based on your organisation. See [Colour Coding](../concepts/colour-coding.md) if you want to understand why your dot is the colour it is.
 4. When prompted, select **Allow** so CloudTAK can access your location. If your device doesn't have GPS (e.g. a desktop browser), you'll need to set your location manually — click the location button in the bottom-left corner and select your position on the map.
 
@@ -155,7 +155,7 @@ Files you've imported appear under **Uploaded Files**. Selecting one lets you ad
 ![The Settings menu](../assets/images/cloudtak/cloudtak-settings.webp){ align=right width=300 }
 
 
-Open **Settings** to change your device preferences and unit type (e.g. metric vs imperial) at any time. Your callsign, role, and colour are managed centrally in Team Manager, not here — see [First login](#first-login) above.
+Open **Settings** to change your device preferences and unit type (e.g. metric vs imperial) at any time. You can change your [role](../concepts/colour-coding.md#setting-your-role) here. Your callsign and colour are managed centrally in Team Manager — see [First login](#first-login) above.
 
 ## Tips for getting comfortable
 

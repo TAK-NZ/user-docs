@@ -38,7 +38,7 @@ You lead a crew and need to keep it organised and in step with the wider respons
 - **Client:** the TAK.NZ app in the field. Add [CloudTAK](../clients/cloudtak.md) on a tablet or laptop if you want a bigger screen, or [ATAK](../clients/atak.md) if your agency depends on its plugins.
 - **Channels:** the same as a field responder. Also turn on any channel your agency uses for the incident.
 - **First things to do:**
-    1. Ask your [team admin](#team-admin) that your TAK role is **Team Lead**, so your dot shows **TL**. See [Colour Coding](../concepts/colour-coding.md#roles-the-other-half-of-your-map-symbol).
+    1. Set your role to **Team Lead**, so your dot shows **TL**. See [Setting your role](../concepts/colour-coding.md#setting-your-role).
     2. [Draw the search area, route or exclusion zone](shapes.md) and share it with your crew.
     3. Ask the person in charge at the Incident Control Point (ICP) which [Data Sync](../data-sync/index.md) the incident is using, and join it. If there isn't one, create a Data Sync for the task. Everyone who joins sees the same markers, shapes and photos, and offline changes sync when they are back in coverage.
     4. Use a [Data Package](../data-packages/index.md) to hand a fixed set of files to someone who is not on the team.
@@ -55,7 +55,7 @@ You work in the incident management team (IMT), under the Controller, in one of 
     2. Turn on the [External Feeds](../feeds/index.md) that matter, such as [CAP-NZ](../feeds/cap-nz.md) alerts, aircraft (ADS-B) and vessels (AIS).
     3. Ask [RELAY](../reference/relay.md), the built-in assistant, for road closures and hazard information.
     4. Plan the handover at shift change. Only an **Owner** can change the default role, password or description, or delete a Data Sync, so check who the owners are before you leave. See [Using Missions](../data-sync/using-missions.md).
-- **Watch out for:** the role label. TAK's role list does not match CIMS, and **Safety**, **Welfare** and **Public Information Management** have no role at all. Pick the closest option (for example **HQ**) and rely on your callsign and the radio for the rest. See [Colour Coding](../concepts/colour-coding.md#roles-the-other-half-of-your-map-symbol).
+- **Set your role** to your CIMS function when you take it on, and change it back at handover. Each [CIMS role](../concepts/colour-coding.md#cims-roles) has its own letters on the map.
 
 CIMS function colours (the colours on vests and armbands) are not used on the map. A TAK dot is coloured by the agency's function, such as fire or health.
 
@@ -71,11 +71,9 @@ CIMS function colours (the colours on vests and armbands) are not used on the ma
     | Planning | Plans activities and resources | Draw search areas and routes. In TAKX, use the terrain and elevation tools. |
     | Operations | Tasks teams and tracks the action plan | Track teams by colour and role letter. Message them in [GeoChat](geochat.md). |
     | Logistics | Provides people, equipment and facilities | Mark staging areas and resupply points. Share files as a [Data Package](../data-packages/index.md). |
-    | Public Information Management | Develops messages to the public | TAK.NZ is not a public channel and has no role for this function. Use the map to check facts before a message goes out. |
+    | Public Information Management | Develops messages to the public | TAK.NZ is not a public channel. Use the map to check facts before a message goes out. |
     | Welfare | Delivers welfare services to affected people | Welfare organisations are on the Coordination channels. Mark welfare centres on the map. |
     | Recovery (in response) | Starts recovery during the response | Keep the incident Data Sync as the record, with its history, for the handover to recovery. |
-
-    TAK.NZ has no role for Safety, Welfare or Public Information Management. See the role label note above.
 
 
 ## :material-office-building: Coordination centre (EOC, ECC and NCC)
