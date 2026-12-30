@@ -41,6 +41,17 @@ Once connected, your position reports to the TAK Server (subject to your active 
 !!! note
     Your enrollment code and password are valid for 30 minutes, and your device certificate for about a year. When it's close to expiring, Team Manager emails you. Come back to the Enrollment page and generate a new one.
 
+## Adding the CIMS roles
+
+TAKX doesn't receive the [CIMS roles](../concepts/colour-coding.md#cims-roles) from the server, so you import them once from a file.
+
+1. Download [cims-roles-takx.json](../assets/downloads/cims-roles-takx.json){ download="cims-roles-takx.json" }.
+2. In TAKX, open **Settings > My Preferences** and click **Role**.
+3. Click **Import Roles** and choose the file you downloaded.
+4. Pick your role in the **CIMS** set and confirm.
+
+Import the file again if TAK.NZ publishes a new version: it replaces the old one. After you restart TAKX, check that your role is still the one you picked.
+
 ## What TAKX can do
 
 TAKX shows the same Common Operating Picture as every other client. Other users appear as colour-coded markers (see [Colour Coding](../concepts/colour-coding.md)), and your channels work the same way (see [Channel Structure](../concepts/channels.md)). From the toolbar you can:
