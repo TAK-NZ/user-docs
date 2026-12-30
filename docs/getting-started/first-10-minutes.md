@@ -30,7 +30,7 @@ flowchart LR
 
     Go to [map.tak.nz](https://map.tak.nz/) and sign in with your TAK.NZ account. You don't install anything. See [CloudTAK](../clients/cloudtak.md#accessing-cloudtak).
 
-You don't pick a callsign, role or colour. They come from your Team Manager profile. See [Callsigns](../concepts/callsigns.md).
+You don't pick a callsign, role or colour. They come from your Team Manager profile, and you can [change your role](../concepts/colour-coding.md#setting-your-role) later. See [Callsigns](../concepts/callsigns.md).
 
 ## 2. Allow your location
 

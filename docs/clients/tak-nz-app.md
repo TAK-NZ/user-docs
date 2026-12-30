@@ -25,7 +25,7 @@ The app isn't in the App Store or Google Play yet. Go to **[app.tak.nz](https://
 3. Sign in with your TAK.NZ account: your password, then your passkey, authenticator app or a recovery code. Haven't set these up yet? See [Create Your Account](../getting-started/index.md).
 4. When asked, allow the app to use your **location** and to send **notifications**. Location is how your team sees you on the map. Notifications are how you receive chat messages and alerts when the app is closed.
 
-Your callsign, role and colour are assigned from your Team Manager profile. You aren't asked to set them. See [Callsigns](../concepts/callsigns.md) and [Colour Coding](../concepts/colour-coding.md).
+Your callsign, role and colour are set from your Team Manager profile. You aren't asked to set them, and you can [change your role](../concepts/colour-coding.md#setting-your-role) at any time. See [Callsigns](../concepts/callsigns.md) and [Colour Coding](../concepts/colour-coding.md).
 
 !!! tip "Using more than one device"
     You can sign in on a phone, a tablet and a browser at the same time. Only one of them shares your position at a time. If a second device has a location, it takes over when you pause sharing on the first.

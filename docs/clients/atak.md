@@ -75,7 +75,7 @@ When the install finishes, Data Sync shows **Status: Loaded**.
 In the screenshot: **(1)** the toolbar, **(2)** the menu, **(3)** your Self-Marker (the blue arrowhead), **(4)** its accuracy circle, **(5)** another user, shown as a coloured circle with a role letter inside, and **(6)** your callsign, position and speed.
 
 
-By default, your position is shown as a blue arrowhead with a white outline. Other users appear as colour-coded circles based on their organisation (see [Colour Coding](../concepts/colour-coding.md)), with a letter inside indicating their role — for example, **TL** for Team Lead, **HQ** for Headquarters, **+** for Medic.
+By default, your position is shown as a blue arrowhead with a white outline. Other users appear as colour-coded circles based on their organisation (see [Colour Coding](../concepts/colour-coding.md)), with letters or a symbol inside indicating their role — for example, **TL** for Team Lead, **HQ** for Headquarters, **+** for Medic.
 
 - A **solid** marker means the user has GPS reception.
 - A marker with a **diagonal line** means GPS location isn't currently available for that user.

@@ -3,7 +3,7 @@
 Every user on the TAK.NZ map is shown as a colour-coded dot. **The colour tells you what someone does, not which organisation employs them.**
 
 !!! abstract "In short"
-    Read the colour for the **job** (fire, health, police and so on). Read the [callsign](callsigns.md) for the **organisation**. The letter inside the dot is the **role** for this incident.
+    Read the colour for the **job** (fire, health, police and so on). Read the [callsign](callsigns.md) for the **organisation**. The letters inside the dot are the **role** for this incident.
 
 ## Why function, not organisation
 
@@ -74,7 +74,7 @@ Personnel who hold roles in more than one organisation use the colour and [calls
 
 ## Roles: the other half of your map symbol
 
-Colour is only half of what your dot conveys. ATAK and TAK Aware also show a **role**, rendered as a letter or symbol inside the dot — for example **TL** for Team Lead, **HQ** for Headquarters, or **+** for Medic.
+Colour is only half of what your dot conveys. The other half is your **role**, shown as letters or a symbol inside the dot: for example **TL** for Team Lead, **HQ** for Headquarters, or **+** for Medic.
 
 The two carry deliberately different information:
 
@@ -85,8 +85,52 @@ The two carry deliberately different information:
 
 That split matters for CIMS (the Coordinated Incident Management System): a FENZ station officer might lead a crew in the morning and sit in the Incident Management Team in the afternoon. Their colour stays Red; their role changes.
 
-!!! warning "Role naming is not yet aligned to CIMS"
-    The role options available in TAK come from the platform's military and US public-safety origins — including Sniper, Forward Observer and RTO — and don't map cleanly onto CIMS functions. Several CIMS functions, notably **Safety**, **Welfare** and **Public Information Management**, have no corresponding role at all. A revised role mapping is planned. Until then, choose the closest available option and rely on your callsign and radio for anything the role can't express.
+### Setting your role
+
+You set your own role. Change it when you are given a role in a response, and change it back at handover or stand-down. Your role is a label: it does not change what you can see or do.
+
+| Client | Where to change it | Role you start with |
+|---|---|---|
+| [TAK.NZ app](../clients/tak-nz-app.md) and [CloudTAK](../clients/cloudtak.md) | **Settings** > **Callsign & Device Preferences** > **User Role** | The role in your Team Manager profile |
+| [ATAK](../clients/atak.md) | **Settings** > **Callsign and Device Preferences** > **Device Preferences** > **My Role**. The CIMS roles are in the **CIMS** set. | Team Member |
+
+The example dots below are blue. Yours has your own [colour](#colour-mapping).
+
+### CIMS roles
+
+Use these when you hold a CIMS function or command role in an incident. They follow the [Coordinated Incident Management System, 3rd edition](https://www.civildefence.govt.nz/strategy-capability/cims). The letters are TAK.NZ's own.
+
+| Dot | Role | What you do |
+|:---:|---|---|
+| ![Controller dot](../assets/images/roles/controller.png){ width=40 .off-glb } | **Controller** | Control and coordinate the response, as Incident, Local or Regional Controller. |
+| ![Response Manager dot](../assets/images/roles/response-manager.png){ width=40 .off-glb } | **Response Manager** | Help the Controller manage tasks and run the coordination centre. |
+| ![Safety dot](../assets/images/roles/safety.png){ width=40 .off-glb } | **Safety** | Advise on risks to response personnel, as Safety Manager or Safety Advisor. |
+| ![Intelligence dot](../assets/images/roles/intelligence.png){ width=40 .off-glb } | **Intelligence** | Collect and analyse information. |
+| ![Planning dot](../assets/images/roles/planning.png){ width=40 .off-glb } | **Planning** | Plan response activities and resource needs. |
+| ![Operations dot](../assets/images/roles/operations.png){ width=40 .off-glb } | **Operations** | Task, coordinate and track the Action Plan. |
+| ![Logistics dot](../assets/images/roles/logistics.png){ width=40 .off-glb } | **Logistics** | Provide people, equipment, supplies and facilities. |
+| ![Public Information Management dot](../assets/images/roles/public-information.png){ width=40 .off-glb } | **Public Information Management** | Develop and deliver messages to the public. |
+| ![Welfare dot](../assets/images/roles/welfare.png){ width=40 .off-glb } | **Welfare** | Coordinate welfare services for affected people and animals. |
+| ![Recovery dot](../assets/images/roles/recovery.png){ width=40 .off-glb } | **Recovery** | Start recovery management during the response. |
+| ![Liaison Officer dot](../assets/images/roles/liaison-officer.png){ width=40 .off-glb } | **Liaison Officer** | Link a support agency with the response. |
+| ![Iwi/Māori Representative dot](../assets/images/roles/iwi-maori-representative.png){ width=40 .off-glb } | **Iwi/Māori Representative** | Represent iwi and Māori interests and advise the Controller. |
+
+Pick the function you work in, whether or not you lead it. Apps that cannot show CIMS roles show **HQ** instead.
+
+CIMS vest colours are not used on the map: your dot keeps your agency's colour.
+
+### Field and general roles
+
+| Dot | Role | Choose it when |
+|:---:|---|---|
+| ![Team Member dot](../assets/images/roles/team-member.png){ width=40 .off-glb } | **Team Member** | You are part of a team and have no other role below. This is the usual starting role. |
+| ![Team Lead dot](../assets/images/roles/team-lead.png){ width=40 .off-glb } | **Team Lead** | You lead a team in the field. |
+| ![Medic dot](../assets/images/roles/medic.png){ width=40 .off-glb } | **Medic** | You provide medical care. |
+| ![RTO dot](../assets/images/roles/rto.png){ width=40 .off-glb } | **RTO** | You are the radio operator. |
+| ![K9 dot](../assets/images/roles/k9.png){ width=40 .off-glb } | **K9** | You work with a search or detection dog. |
+| ![HQ dot](../assets/images/roles/hq.png){ width=40 .off-glb } | **HQ** | You work at a command post or coordination centre and no CIMS role fits. |
+| ![Sniper dot](../assets/images/roles/sniper.png){ width=40 .off-glb } | **Sniper** | Only if your agency uses it. It comes with TAK and is not part of CIMS. |
+| ![Forward Observer dot](../assets/images/roles/forward-observer.png){ width=40 .off-glb } | **Forward Observer** | Only if your agency uses it. It comes with TAK and is not part of CIMS. |
 
 ## Related
 
