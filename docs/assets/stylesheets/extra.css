@@ -310,3 +310,75 @@ body,
     padding-left: 0.5rem;
   }
 }
+
+/* Role tables: the collapsed QR code under each "Open in ATAK" link.
+   Overrides Material's boxed style for <details>. */
+.md-typeset details.tak-qr {
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-size: inherit;
+}
+.md-typeset details.tak-qr > summary {
+  display: inline-block;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0 1.1rem 0 0;
+  min-height: 0;
+  font-weight: 400;
+  color: var(--md-typeset-a-color);
+  cursor: pointer;
+}
+/* No admonition icon, and the chevron right after the text. */
+.md-typeset details.tak-qr > summary::before {
+  content: none;
+}
+.md-typeset details.tak-qr > summary::after {
+  height: .9rem;
+  width: .9rem;
+  right: 0;
+  top: .15rem;
+}
+.md-typeset details.tak-qr img {
+  display: block;
+  width: 11rem;
+  /* Keep the code square: table cells would otherwise squeeze it. */
+  min-width: 11rem;
+  height: 11rem;
+  margin: .4rem 0;
+}
+
+/* Phones: stack each role row, so the link and QR code stay on screen. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .md-typeset__table:has(.tak-qr) {
+    display: block;
+  }
+  .md-typeset table:not([class]):has(.tak-qr),
+  .md-typeset table:not([class]):has(.tak-qr) tbody {
+    display: block;
+  }
+  .md-typeset table:has(.tak-qr) thead {
+    display: none;
+  }
+  .md-typeset table:not([class]):has(.tak-qr) tr {
+    display: grid;
+    grid-template-columns: 4rem 1fr;
+  }
+  .md-typeset table:not([class]):has(.tak-qr) td {
+    display: block;
+    min-width: 0;
+  }
+  .md-typeset table:not([class]):has(.tak-qr) td:first-child {
+    grid-row: span 2;
+  }
+  .md-typeset table:not([class]):has(.tak-qr) td:nth-child(n+2) {
+    grid-column: 2;
+  }
+  .md-typeset table:not([class]):has(.tak-qr) td:nth-child(3) {
+    border-top: 0;
+    padding-top: 0;
+  }
+}

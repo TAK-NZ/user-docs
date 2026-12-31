@@ -48,6 +48,9 @@ hooks:
 extra_css:
   - assets/stylesheets/extra.css
 
+extra_javascript:
+  - assets/javascripts/tak-links.js
+
 extra:
   social:
     - icon: fontawesome/brands/github
