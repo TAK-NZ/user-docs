@@ -92,7 +92,7 @@ def update_page():
         url = preference_url(name)
         roles.append({"slug": slug, "name": name, "text": text, "url": url})
         controls = (
-            f"{CONTROLS}Open in ATAK (Android)]({url})"
+            f"{CONTROLS}Open in ATAK]({url})"
             '<details class="tak-qr"><summary>Show QR code</summary>'
             f"![QR code that sets the {name} role in ATAK]"
             f"(../assets/images/role-qr/{slug}.svg){{ .off-glb }}</details>"

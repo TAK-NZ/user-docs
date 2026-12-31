@@ -382,3 +382,11 @@ body,
     padding-top: 0;
   }
 }
+
+/* "Open in ATAK" links: Android only, see javascripts/tak-links.js */
+.md-typeset a[href^="tak://"] {
+  display: none;
+}
+html.tak-android .md-typeset a[href^="tak://"] {
+  display: inline;
+}
