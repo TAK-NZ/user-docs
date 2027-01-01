@@ -66,14 +66,14 @@ If people have requested to join your team, the **Tasks** page (`/tasks`, visibl
 ![The Tasks page, with two pending access requests to approve or deny](../assets/images/team-manager/tasks.webp)
 
 
-- **New account requests** show the person's email, requested team, submission date, and their stated reason for requesting access. You can adjust their name and callsign suffix before approving. Click **Approve** to let them in, or **Deny** (you'll be asked to give a written reason, which gets emailed to them).
+- **New account requests** show the person's email, requested team, submission date, and their stated reason for requesting access. You can adjust their name and callsign suffix before approving. Click **Approve** to let them in, or **Deny** (you'll be asked to give a written reason, which is recorded and not sent to them).
 - **Transfer requests** show a member moving from one team to another, who requested it, and a note that approving it will remove their admin rights on their old team if they had any.
 
 ## Notifications your members might receive
 
 - **Email verification**: when they first request access, confirming their email address.
 - **Welcome/approval email**: sent once their access request is approved, with their account details.
-- **Denial email**: sent if their request is denied, including your stated reason.
+- **Denial email**: sent if their request is denied. It doesn't include your reason.
 - **Resend welcome email**: you can trigger this again if they missed the original.
 
 ## Related
