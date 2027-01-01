@@ -12,24 +12,22 @@ Behind the scenes, Team Manager talks to **Authentik**, TAK.NZ's identity provid
 
 To log out, use the menu in Team Manager's top navigation bar. This also ends your Authentik session, not just your session in Team Manager itself.
 
-## Setting up a passkey (recommended)
+## Your sign-in methods
 
-Remembering a password and keeping it in sync across devices is a hassle. TAK.NZ supports **passkeys** via Authentik's built-in WebAuthn support — a modern sign-in method tied to your device's fingerprint, Face ID, PIN, or a hardware security key, instead of a typed password.
+Besides your password, you sign in with a passkey, an authenticator app or a recovery code. You need at least two of these, and one of them must be a passkey or an authenticator app. Administrators of the identity provider need a passkey.
 
-To add a passkey:
+The **Sign-in methods** card on your Dashboard lists what you have, when you added each one and when you last used it.
 
-1. Go to [https://account.tak.nz/](https://account.tak.nz/) — this is Authentik itself, separate from the Team Manager portal.
-2. Log in, then click the **gear icon** in the top-right corner to open your user settings.
-3. Go to the **Credentials** tab.
-4. Under **MFA Devices**, click **Enroll** and choose **Passkey**. The same menu offers **Authenticator app** and **Recovery codes**.
-5. Follow your browser or device's prompt to create the passkey (fingerprint, Face ID, PIN, or security key), then give the device a recognisable name (e.g. "Work laptop" or "Personal phone").
+![The Sign-in methods card: a passkey, an authenticator app and recovery codes, with buttons to add more](../assets/images/team-manager/sign-in-methods.webp)
 
-![The Credentials tab in Authentik, with the Enroll menu open and a passkey in the MFA Devices list](../assets/images/team-manager/authentik-mfa-devices.webp)
+A **passkey** uses your device's fingerprint, face or PIN, or a hardware security key, and once set up you can sign in with it instead of typing your password. We recommend one for each device you use.
 
-Repeat this for each device you use to log in. Once a passkey is set up, you can use it to sign in on that device instead of typing your password.
+- **Add passkey**, **Add authenticator app** and **Get recovery codes** take you to the set-up page. You may first be asked to confirm it is you with a method you already have. When you finish, you come back to your Dashboard.
+- **Rename or remove a method** opens your settings on [https://account.tak.nz/](https://account.tak.nz/), under **Credentials**.
+- A device or password manager that already holds one of your passkeys won't make another, so use a different one for a second passkey.
+- Getting new recovery codes adds a set. Your old codes keep working until you remove them. The card shows that you have a set, not how many codes are left in it.
 
-!!! note
-    Authentik also supports TOTP (authenticator app) and static recovery tokens as additional MFA options under the same **Credentials** tab, alongside WebAuthn passkeys. The same page is also where you can change your password directly, and where the **Sessions** tab lets you view and sign out other devices currently logged in.
+On [https://account.tak.nz/](https://account.tak.nz/) you can also change your password, and view and sign out your other sessions.
 
 Passkeys apply to signing in to Team Manager, CloudTAK and the TAK.NZ app through Authentik. The advanced clients (ATAK, TAK Aware, TAKX) don't use your Authentik password at all. They connect using enrolment credentials generated per device in Team Manager, covered below.
 
@@ -46,6 +44,7 @@ The screenshots in this guide use made-up names and data.
 - **TAK Profile**: your callsign, your TAK role, your team's colour/function, your organisation, and your team (with a lock icon if your team is private). If you don't currently belong to a team, this reads literally "None" rather than being blank.
 - **Get connected**: shown while you have no enrolled devices. It has buttons for the TAK.NZ app and CloudTAK, and a link to the advanced clients.
 - **My Devices**: every TAK client you've connected with, with its name, type, when it was last seen, and its status. Devices connected now come first. From here you can enrol an advanced client or revoke a device you no longer use.
+- **Sign-in methods**: your passkeys, authenticator apps and recovery codes. See [Your sign-in methods](#your-sign-in-methods).
 - **My Channels**: a searchable, expandable folder tree of every TAK channel you have access to, each one marked Read, Write, or Read-Write.
 - **Pending Tasks**: if you're a team admin and there are requests waiting for review, a banner links you straight to the Tasks page.
 
