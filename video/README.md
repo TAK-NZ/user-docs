@@ -1,0 +1,45 @@
+# Training videos
+
+Narrated vertical videos (1080x1920, YouTube Shorts) built from still screenshots of TAK.NZ.
+This folder is not part of the docs site.
+
+## Build
+
+```bash
+node video/capture.mjs place-a-marker   # screenshots (name several folders to share one app load)
+node video/build.mjs place-a-marker     # narration, video, captions
+```
+
+Videos: `get-started`, `read-the-map`, `channels`, `place-a-marker`, `draw-lines-and-areas`, `send-a-message`, `data-sync`, `live-feeds`, `offline-maps`, `lost-phone`, `team-admin`.
+
+Where the screens come from:
+
+| Videos | Source | Demo session key |
+|---|---|---|
+| `lost-phone`, `team-admin` | The real Team Manager web client, with every API call answered by made-up data (`lib/teammanager.mjs`) | No |
+| `get-started` | The Demo app, public pages (app.tak.nz edited to show the apps as in the stores) and text cards (`lib/cards.mjs`) | Yes |
+| `offline-maps` | The Demo app, plus the native Offline Maps screenshot from `docs/` (`lib/appshots.mjs`) | Yes |
+| All others | The Demo app, driven in a phone-sized browser | Yes |
+
+Output is in `video/out/<name>/` (not in git): the MP4, an `.srt` caption file and a `.txt` with the YouTube title and description.
+
+Needs Node, Playwright (`npm install -g playwright`), ffmpeg, and the AWS CLI with Amazon Polly access.
+Polly defaults: voice Aria (en-NZ), generative engine, profile `tak-nz-demo`, region `ap-southeast-2`. Override with `AWS_PROFILE`, `POLLY_REGION` or `POLLY_ENGINE=neural`.
+
+## Example identity
+The user in every video is `DMO-A.Responder` (`a.responder@example.com`). Their own position is drawn as a light blue arrow (`lib/app.mjs`), which differs from the app's own marker. Other people are `FENZ-WGN-T.Tui`, `AMB-WGN-K.Kea` and `NZP-WGN-W.Weka`, and exist only in the capture browser.
+
+## Demo session key
+
+Sign in to https://map.demo.tak.nz in a private window, run this in the browser console, and save the clipboard to `~/.cloudtak/demo-session.json`. Then close the window without reloading.
+
+```js
+copy(JSON.stringify({token: localStorage['CapacitorStorage.token'], refresh: localStorage['CapacitorStorage.refresh'], serverUrl: location.origin}))
+```
+
+## A video folder
+
+- `capture.mjs` drives the app and saves each screen with the position of the button to tap. It must delete anything it creates on Demo, and never send anything to other people (`send-a-message` asks the RELAY bot one question). Set `export const standalone = true` if it needs no session key.
+- `script.mjs` holds the narration, the zoom for each screen, and `speak`, which spells out words the voice gets wrong. Where a respelling does not work, give the sounds: `{ ipa: 'laɪv' }`.
+
+Use the GEMA NZEM Symbology Set for example markers where it has a suitable icon.
