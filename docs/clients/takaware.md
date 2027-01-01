@@ -22,10 +22,16 @@ Like ATAK, TAK Aware supports QR code enrolment, which is the fastest way to con
 
 ![The TAK Aware tab of Team Manager's Enrollment page, with the QR code to scan](../assets/images/team-manager/enroll-takaware.webp)
 
-Once enrolled, your position reports to the TAK Server (subject to your active channels), and you'll see other users, markers, and overlays on the map. Your device's certificate is valid for about a year — when it's getting close to expiring, return to the Enrollment page and generate a new one.
+Once enrolled, your position reports to the TAK Server (subject to your active channels), and you'll see other users, markers, and overlays on the map.
 
 !!! tip "Enrolling directly from your iPhone or iPad"
     Team Manager also works in Safari on iOS. If you open the Enrollment page directly on the device you're enrolling, you'll see a direct "Enroll this device now" link instead of a QR code — you can skip scanning entirely. The QR code is only needed when enrolling from a separate device (you can't scan your own screen).
+
+## Renewing your certificate
+
+Your device's certificate is valid for one year. Team Manager emails you as it gets close to expiring. Once it expires, TAK Aware can no longer connect to TAK.NZ.
+
+To renew, before or after the certificate expires, [enrol your device](#enrolling-your-device) again with a new QR code from the Enrollment page.
 
 ## The basics
 

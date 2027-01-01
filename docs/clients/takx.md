@@ -39,7 +39,13 @@ TAKX can't scan a QR code, so you type the connection details in. Connecting is 
 Once connected, your position reports to the TAK Server (subject to your active channels) and you see other users and map data.
 
 !!! note
-    Your enrollment code and password are valid for 30 minutes, and your device certificate for about a year. When it's close to expiring, Team Manager emails you. Come back to the Enrollment page and generate a new one.
+    Your enrollment code and password are valid for 30 minutes.
+
+## Renewing your certificate
+
+Your device's certificate is valid for one year. Team Manager emails you as it gets close to expiring. Once it expires, TAKX can no longer connect to TAK.NZ.
+
+To renew, before or after the certificate expires, generate new enrollment data on the Enrollment page and [connect to the server](#connecting-to-the-taknz-server) again with the new password.
 
 ## Adding the CIMS roles
 
