@@ -1,0 +1,132 @@
+{
+  "playlists": {
+    "phone": "PLcGgQJrPd0aQ",
+    "desktop": "PLPkVogo24iUI"
+  },
+  "videos": {
+    "get-started": {
+      "videoId": "s_XL-pRr990",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "read-the-map": {
+      "videoId": "GafhMEoeWwA",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "channels": {
+      "videoId": "bsWrxc-yCks",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "place-a-marker": {
+      "videoId": "CKCZ3jFl59U",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "draw-lines-and-areas": {
+      "videoId": "Rv0KucC5llU",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "send-a-message": {
+      "videoId": "KfRCl2tdc-s",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "data-sync": {
+      "videoId": "l24Iu3vRuNg",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "live-feeds": {
+      "videoId": "OL_wYcxwAkc",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "offline-maps": {
+      "videoId": "vA_gmWBS-Qc",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "lost-phone": {
+      "videoId": "Kv01VRo0sBQ",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "team-admin": {
+      "videoId": "bWrpR6tzJA0",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "place-a-marker-desktop": {
+      "videoId": "SIB761bZne8",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "get-started-desktop": {
+      "videoId": "-WWlIK9OT1g",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "read-the-map-desktop": {
+      "videoId": "3tvoHJdfYRc",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "channels-desktop": {
+      "videoId": "ShEHeBBV6tM",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "send-a-message-desktop": {
+      "videoId": "fWqfElEqPE0",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "data-sync-desktop": {
+      "videoId": "nARd5iodMUg",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "live-feeds-desktop": {
+      "videoId": "eR-tbU9HsrE",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "lost-phone-desktop": {
+      "videoId": "KhlZ6SrhjO8",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "team-admin-desktop": {
+      "videoId": "oOd64H63cmY",
+      "privacy": "unlisted",
+      "captions": true,
+      "playlist": true
+    },
+    "draw-lines-and-areas-desktop": {
+      "videoId": "6SutlitgZXk",
+      "privacy": "unlisted"
+    }
+  }
+}

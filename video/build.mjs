@@ -42,5 +42,13 @@ fs.writeFileSync(`${out}/${id}.srt`, lines.map((l, i) => `${i + 1}\n${stamp(l.st
 fs.writeFileSync(`${out}/${id}.txt`, `${title} | TAK.NZ\n\n${description}\n`);
 
 const meta = JSON.parse(fs.readFileSync(`${out}/shots/meta.json`, 'utf8'));
-await render({ scenes, meta, shotsDir: `${out}/shots`, assets: `${here}assets`, title, subtitle, total: t, audio, output: `${out}/${id}.mp4`, desktop });
-console.log(`${out}/${id}.mp4`);
+// Render beside the final name, so an upload never picks up a half-written video.
+const video = `${out}/${id}.mp4`;
+const partial = `${out}/${id}.partial.mp4`;
+await render({ scenes, meta, shotsDir: `${out}/shots`, assets: `${here}assets`, title, subtitle, total: t, audio, output: partial, desktop });
+fs.renameSync(partial, video);
+// out/all/ holds every finished video in one place.
+fs.mkdirSync(`${here}out/all`, { recursive: true });
+fs.rmSync(`${here}out/all/${id}.mp4`, { force: true });
+fs.linkSync(video, `${here}out/all/${id}.mp4`);
+console.log(video);

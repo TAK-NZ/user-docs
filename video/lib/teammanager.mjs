@@ -1,6 +1,6 @@
 // Loads the real Team Manager web client with every API call answered by made-up data,
 // so no account is needed and no real person appears. Nothing reaches the server's API.
-import { playwright, VIEWPORT, SCALE } from './session.mjs';
+import { playwright, VIEWPORT, SCALE, DESKTOP } from './session.mjs';
 
 const SITE = 'https://team.demo.tak.nz';
 const team = { id: 1, name: 'Demo Response Team', display_name: 'Demo Response Team', path: 'DMO - Demo Response Team', team_path: 'DMO - Demo Response Team', color: 'Red', callsign_prefix: 'DMO', callsign_name_format: 'first_initial_dot_last', organisation_name: 'Demo Organisation', can_join: true, description: 'Example team for this video' };
@@ -10,7 +10,7 @@ const pending = [{
     created_at: new Date(Date.now() - 2 * 3600e3).toISOString(), status: 'pending'
 }];
 
-export async function openTeamManager({ admin = false } = {}) {
+export async function openTeamManager({ admin = false, desktop = false } = {}) {
     const user = {
         id: 1, userId: 1, username: 'a.responder@example.com', email: 'a.responder@example.com', firstName: 'Ana', lastName: 'Responder', name: 'Ana Responder',
         takCallsign: 'DMO-A.Responder', takColor: 'Red', takRole: 'Team Member', isAdmin: false, isTeamAdmin: admin,
@@ -54,7 +54,9 @@ export async function openTeamManager({ admin = false } = {}) {
     };
 
     const browser = await playwright().chromium.launch();
-    const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: SCALE, isMobile: true, hasTouch: true, colorScheme: 'light' });
+    const context = await browser.newContext(desktop
+        ? { viewport: DESKTOP.viewport, deviceScaleFactor: DESKTOP.scale, colorScheme: 'light' }
+        : { viewport: VIEWPORT, deviceScaleFactor: SCALE, isMobile: true, hasTouch: true, colorScheme: 'light' });
     const page = await context.newPage();
     const unknown = new Set();
     await page.route('**/api/**', async (route) => {

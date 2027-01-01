@@ -1,5 +1,5 @@
 // Captures the screens for "Join an incident with Data Sync". Joins a Demo sync and leaves it again.
-import { prepare, recorder, go, menuButton } from '../lib/app.mjs';
+import { prepare, recorder, go, menuButton, isDesktop, sidebar } from '../lib/app.mjs';
 
 const NAME = 'West Melton Fire';
 
@@ -15,11 +15,17 @@ export default async function capture(page, dir) {
     let guid;
 
     try {
-        await shot('map', { menu: menuButton });
-        await go(page, '/menu', 2000);
-        const entry = page.getByText('Real-Time Datasets', { exact: true });
-        await shot('menu', { entry });
-        await entry.click();
+        if (isDesktop(page)) {
+            const entry = sidebar(page, 'Data Sync');
+            await shot('map', { entry });
+            await entry.click();
+        } else {
+            await shot('map', { menu: menuButton });
+            await go(page, '/menu', 2000);
+            const entry = page.getByText('Real-Time Datasets', { exact: true });
+            await shot('menu', { entry });
+            await entry.click();
+        }
         await page.waitForTimeout(5000);
         const available = page.getByText('Available', { exact: true });
         await shot('subscribed', { available });

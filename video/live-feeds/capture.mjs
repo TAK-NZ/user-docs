@@ -1,7 +1,7 @@
 // Captures the screens for "Live feeds". Only looks; nothing on Demo is changed.
-import { prepare, recorder, go, hideLive, store, menuButton } from '../lib/app.mjs';
+import { prepare, recorder, go, hideLive, store, menuButton, isDesktop, sidebar } from '../lib/app.mjs';
 
-const BUSY = ['Sign:', 'TrafficCamera', '@@@'];
+const BUSY = ['Sign:', 'TrafficCamera', '@@@', 'Test Operator'];
 const ALERTS = ['Warning', 'Watch', 'Road Hazard', 'Flood Gauge', 'Avalanche', 'Level:'];
 
 export default async function capture(page, dir) {
@@ -66,16 +66,25 @@ export default async function capture(page, dir) {
 
     // Find each item from a wide view first, so its tiles are loaded.
     await look([174.80, -41.31], 11, BUSY);
-    await item('vessel', '^KAITAKI$', 12, [...BUSY, ...ALERTS]);
+    // A Cook Strait ferry: whichever of these is on the map at the time.
+    await item('vessel', '^(KAITAKI|KAIARAHI)$', 12, [...BUSY, ...ALERTS]);
     await look([175.5, -39.0], 6, BUSY);
-    await item('aircraft', '^ANZ\\d', 11.5, [...BUSY, ...ALERTS], undefined, 'Registration: ZK');
+    await item('aircraft', '^ANZ\\d', 11.5, [...BUSY, ...ALERTS], undefined, 'Registration: ZK[^]*Alt Baro: \\d{4}'); // well in the air, not parked or landing
     await look([174.5, -40.8], 6.5, BUSY);
     await item('alert', '^Heavy Rain', 7.5, [...BUSY, 'Road Hazard', 'Flood Gauge']);
     await look([171.5, -43.6], 6, BUSY);
     await item('avalanche', 'Avalanche Risk: Aoraki', 8, [...BUSY, 'Warning', 'Watch', 'Road Hazard', 'Flood Gauge'], 'Danger by elevation');
 
     await hideLive(page, []);
-    await go(page, '/menu/channels', 4000);
+    if (isDesktop(page)) {
+        // Show where the Channels button is first.
+        const channels = sidebar(page, 'Channels');
+        await shot('sidebar', { channels });
+        await channels.click();
+        await page.waitForTimeout(4000);
+    } else {
+        await go(page, '/menu/channels', 4000);
+    }
     const folder = page.getByText('Broadcast', { exact: true });
     await shot('channels', { folder });
     await folder.click();

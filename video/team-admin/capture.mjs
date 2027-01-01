@@ -2,15 +2,16 @@
 import fs from 'node:fs';
 import { openTeamManager } from '../lib/teammanager.mjs';
 import { renderCards } from '../lib/cards.mjs';
+import { DESKTOP } from '../lib/session.mjs';
 
 export const standalone = true;
 
-export default async function capture(dir) {
+export default async function capture(dir, { desktop = false } = {}) {
     const meta = await renderCards({
         welcome: { icon: 'mail', heading: 'They get a welcome email', lines: ['It has a one-time link to set up their sign-in', 'The link works for 24 hours', 'You can resend it'] }
-    }, dir);
+    }, dir, desktop ? DESKTOP : {});
 
-    const tm = await openTeamManager({ admin: true });
+    const tm = await openTeamManager({ admin: true, desktop });
     const { page } = tm;
     const shot = async (name, targets) => {
         await page.waitForTimeout(900);
@@ -40,7 +41,8 @@ export default async function capture(dir) {
     await shot('approve', { approve, suffix });
 
     await tm.open('/teams/1', 4000);
-    // Seven icons in one row run off a phone screen: show them as two rows (a change the app is due to get).
+    // Seven icons in one row run off a phone screen, and off a 1280 px wide window: show them as
+    // two rows (a change the app is due to get).
     await page.locator('button[title="Resend welcome email"]:visible').first().waitFor();
     await page.locator('button[title="Resend welcome email"]').evaluateAll((buttons) => {
         for (const row of buttons.map((b) => b.parentElement)) {

@@ -10,7 +10,7 @@ node video/capture.mjs place-a-marker   # screenshots (name several folders to s
 node video/build.mjs place-a-marker     # narration, video, captions
 ```
 
-Add `--desktop` to either command for the landscape version (1920x1080, CloudTAK in a desktop browser). It needs a `script-desktop.mjs` with mouse wording, and a `capture.mjs` that handles `{ desktop: true }`. So far only `place-a-marker` has one.
+Add `--desktop` to either command for the landscape version (1920x1080, CloudTAK in a desktop browser). It needs a `script-desktop.mjs` with mouse wording, and a `capture.mjs` that handles `{ desktop: true }`. Every video except `offline-maps` has one.
 Videos: `get-started`, `read-the-map`, `channels`, `place-a-marker`, `draw-lines-and-areas`, `send-a-message`, `data-sync`, `live-feeds`, `offline-maps`, `lost-phone`, `team-admin`.
 
 Where the screens come from:
@@ -22,7 +22,7 @@ Where the screens come from:
 | `offline-maps` | The Demo app, plus the native Offline Maps screenshot from `docs/` (`lib/appshots.mjs`) | Yes |
 | All others | The Demo app, driven in a phone-sized browser | Yes |
 
-Output is in `video/out/<name>/` (not in git): the MP4, an `.srt` caption file and a `.txt` with the YouTube title and description.
+Output is in `video/out/<name>/` (not in git): the MP4, an `.srt` caption file and a `.txt` with the YouTube title and description. Finished videos are also linked in `video/out/all/`.
 
 Needs Node, Playwright (`npm install -g playwright`), ffmpeg, and the AWS CLI with Amazon Polly access.
 Polly defaults: voice Aria (en-NZ), generative engine, profile `tak-nz-demo`, region `ap-southeast-2`. Override with `AWS_PROFILE`, `POLLY_REGION` or `POLLY_ENGINE=neural`.

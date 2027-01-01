@@ -21,6 +21,12 @@ const SELF_STYLE = `.cloudtak-geolocate-heading{display:none!important}
 /* The example callsign is a few pixels too wide for the position card. */
 .gps-panel-callsign{font-size:13px!important}`;
 
+export const isDesktop = (page) => page.viewportSize().width > 800;
+// Positions are written for the phone screen. On desktop, spread them around the window's centre.
+export const onScreen = (page, [x, y]) => (isDesktop(page) ? [640 + (x - 195) * 1.7, 360 + (y - 345) * 1.5] : [x, y]);
+// The desktop window has a sidebar button for most menu entries.
+export const sidebar = (page, title) => page.getByTitle(title, { exact: true }).first();
+
 // Replace text everywhere in the DOM, including later re-renders.
 export async function swapText(page, swaps) {
     await page.evaluate((swaps) => {
@@ -40,6 +46,7 @@ export async function swapText(page, swaps) {
 
 // Put made-up people on the map and in Contacts. They exist only in this browser and are never sent.
 export async function addPeople(page, people = PEOPLE) {
+    people = people.map((p) => ({ ...p, at: onScreen(page, p.at) }));
     await page.evaluate(async ([s, people]) => {
         const { map, worker } = eval(s);
         const now = new Date();
@@ -101,6 +108,7 @@ export async function go(page, path, wait = 3000) {
     await page.waitForTimeout(wait);
 }
 
+// The main menu button, whose position is used as a resting point for the camera.
 export const menuButton = { x: 338, y: 26, width: 28, height: 24 };
 
 // Hide live feed items whose name contains one of these words (screen only, nothing is changed on the server).

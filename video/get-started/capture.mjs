@@ -1,11 +1,12 @@
 // Captures the screens for "Get started": the signed-in map from the Demo app, public pages,
 // and text cards for the email and passkey steps.
 import fs from 'node:fs';
-import { playwright, VIEWPORT, SCALE } from '../lib/session.mjs';
+import { playwright, VIEWPORT, SCALE, DESKTOP } from '../lib/session.mjs';
 import { renderCards } from '../lib/cards.mjs';
-import { prepare, recorder, go, SELF } from '../lib/app.mjs';
+import { prepare, recorder, go, isDesktop, SELF } from '../lib/app.mjs';
 
 export default async function capture(app, dir) {
+    const desktop = isDesktop(app);
     await prepare(app, {
         location: { latitude: -41.3177, longitude: 174.7945 },
         center: [174.7938, -41.3170],
@@ -19,10 +20,12 @@ export default async function capture(app, dir) {
         verify: { icon: 'mail', heading: 'Check your email', lines: ['Open the link we send you', 'Enter your name and choose your team', 'Say why you need access'] },
         approval: { icon: 'clock', heading: 'Wait for approval', lines: ['A team admin reviews your request', 'Then you get a welcome email'] },
         signin: { icon: 'key', heading: 'Set up your sign-in', lines: ['A password of at least 16 characters', 'A passkey or an authenticator app', 'Keep your recovery codes somewhere safe'] }
-    }, dir));
+    }, dir, desktop ? DESKTOP : {}));
 
     const browser = await playwright().chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-    const page = await browser.newPage({ viewport: VIEWPORT, deviceScaleFactor: SCALE, isMobile: true, hasTouch: true, colorScheme: 'light' });
+    const page = await browser.newPage(desktop
+        ? { viewport: DESKTOP.viewport, deviceScaleFactor: DESKTOP.scale, colorScheme: 'light' }
+        : { viewport: VIEWPORT, deviceScaleFactor: SCALE, isMobile: true, hasTouch: true, colorScheme: 'light' });
     const shot = async (name, targets) => {
         const boxes = {};
         for (const [key, target] of Object.entries(targets)) boxes[key] = await target.boundingBox({ timeout: 10000 });
@@ -34,17 +37,19 @@ export default async function capture(app, dir) {
     await page.waitForTimeout(5000);
     await shot('request', { email: page.getByPlaceholder('you@organisation.nz'), go: page.getByRole('button', { name: 'Continue' }) });
 
-    await page.goto('https://app.tak.nz/', { waitUntil: 'load' });
-    await page.waitForTimeout(4000);
-    // The video is made for when the apps are in the stores: drop the "not yet" notes, and the
-    // promo picture, which shows another example callsign.
-    await page.evaluate(() => {
-        document.querySelectorAll('.download-images, .download-note, .download-preview').forEach((e) => e.remove());
-        document.querySelectorAll('.store-badge-link--soon').forEach((e) => e.classList.remove('store-badge-link--soon'));
-        document.querySelector('.store-badges').scrollIntoView({ block: 'center' });
-    });
-    await page.waitForTimeout(800);
-    await shot('app', { play: page.getByAltText('Get it on Google Play') });
+    if (!desktop) {
+        await page.goto('https://app.tak.nz/', { waitUntil: 'load' });
+        await page.waitForTimeout(4000);
+        // The video is made for when the apps are in the stores: drop the "not yet" notes, and the
+        // promo picture, which shows another example callsign.
+        await page.evaluate(() => {
+            document.querySelectorAll('.download-images, .download-note, .download-preview').forEach((e) => e.remove());
+            document.querySelectorAll('.store-badge-link--soon').forEach((e) => e.classList.remove('store-badge-link--soon'));
+            document.querySelector('.store-badges').scrollIntoView({ block: 'center' });
+        });
+        await page.waitForTimeout(800);
+        await shot('app', { play: page.getByAltText('Get it on Google Play') });
+    }
 
     await page.goto('https://map.demo.tak.nz/', { waitUntil: 'load' });
     await page.waitForTimeout(8000);

@@ -1,6 +1,6 @@
 // Captures the screens for "Send a message". Sends one question to the RELAY bot, no person.
 // Earlier messages in the chat are hidden on screen and never photographed.
-import { prepare, recorder, go, menuButton, addPeople, removePeople } from '../lib/app.mjs';
+import { prepare, recorder, go, menuButton, addPeople, removePeople, isDesktop, sidebar } from '../lib/app.mjs';
 
 export const QUESTION = 'Where is the nearest fire station?';
 const BOT = 'RELAY First Responder Bot';
@@ -15,11 +15,17 @@ export default async function capture(page, dir) {
     await addPeople(page);
     const shot = recorder(page, dir);
 
-    await shot('map', { menu: menuButton });
-    await go(page, '/menu', 2000);
-    const contacts = page.getByText('Manage and search for contacts', { exact: true });
-    await shot('menu', { contacts });
-    await contacts.click();
+    if (isDesktop(page)) {
+        const contacts = sidebar(page, 'Contacts');
+        await shot('map', { contacts });
+        await contacts.click();
+    } else {
+        await shot('map', { menu: menuButton });
+        await go(page, '/menu', 2000);
+        const contacts = page.getByText('Manage and search for contacts', { exact: true });
+        await shot('menu', { contacts });
+        await contacts.click();
+    }
     await page.waitForTimeout(4000);
     // The chat button on RELAY's own row, so no made-up contact is ever picked.
     const start = page.getByText(BOT, { exact: true }).first().locator('xpath=ancestor::*[.//*[@title="Start Chat"]][1]').getByTitle('Start Chat');

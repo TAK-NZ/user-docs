@@ -2,16 +2,17 @@
 import fs from 'node:fs';
 import { openTeamManager } from '../lib/teammanager.mjs';
 import { renderCards } from '../lib/cards.mjs';
+import { DESKTOP } from '../lib/session.mjs';
 
 export const standalone = true;
 
-export default async function capture(dir) {
+export default async function capture(dir, { desktop = false } = {}) {
     const meta = await renderCards({
         other: { icon: 'globe', heading: 'Use another device', lines: ['Any web browser will do', 'Go to <b>team.tak.nz</b> and sign in'] },
         again: { icon: 'key', heading: 'Sign in again', lines: ['Use your passkey, authenticator app or a recovery code', 'If they were only on the lost phone, ask your team admin to reset your sign-in'] }
-    }, dir);
+    }, dir, desktop ? DESKTOP : {});
 
-    const tm = await openTeamManager();
+    const tm = await openTeamManager({ desktop });
     const { page } = tm;
     const shot = async (name, targets) => {
         await page.waitForTimeout(900);
