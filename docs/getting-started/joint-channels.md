@@ -21,9 +21,6 @@ A joint channel exists only for:
 
 There is no list of joint channels to browse, and you cannot ask to join one.
 
-!!! warning "Private, but not for classified information"
-    TAK.NZ and the administrators of its servers can see every joint channel. Do not treat a joint channel as a classified system.
-
 **Joint Channels** appears in the menu when you are on a joint channel, or when you are an admin of a New Zealand organisation. Admins of a foreign partner organisation see it once their organisation is on a channel.
 
 ## Seeing your joint channels
