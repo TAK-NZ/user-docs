@@ -30,9 +30,9 @@ If your organisation is on a deployment that you are not, click **Ask to join**.
 
 ### Leaving a deployment
 
-You can leave a channel that you asked to join: click **Leave** beside it. To come back, ask to join again.
+You can leave a channel that you asked to join, or that you added yourself to: click **Leave** beside it. To come back, ask to join again.
 
-If your organisation put you on the channel, by adding you, your team or the whole organisation, there is no **Leave** button. The ⓘ in its place says which, and only your organisation's admin can take you off. You can still switch the channel off in your TAK app.
+If someone else added you, or your team or whole organisation was added, there is no **Leave** button. The ⓘ in its place says which, and only an administrator can take you off. You can still switch the channel off in your TAK app.
 
 A channel you have just been added to is not available on your device immediately, so allow some time before you need it.
 
@@ -61,7 +61,7 @@ Open a deployment with **Manage** or **Add people**. Being invited adds nobody, 
 - **Add team**: everyone in a team and its sub-teams. People who join the team later get the channel, and people who leave it lose it.
 - **Add whole organisation**: everyone, including people who join later.
 
-People you add cannot take themselves off. Those who asked to join can, and are marked **asked to join** in the list; adding one of them by name yourself makes it your decision, so they can no longer leave. Anyone who leaves your organisation loses the channel. You see names for your own organisation's people, and only a count for other organisations.
+People you add cannot take themselves off, but you can leave if you add yourself by name. Those who asked to join can too, and are marked **asked to join** in the list; adding one of them by name yourself makes it your decision, so they can no longer leave. Anyone who leaves your organisation loses the channel. You see names for your own organisation's people, and only a count for other organisations.
 
 ![A deployment's page, with two requests to join, the organisations taking part and the people added](../assets/images/team-manager/deployment-page.webp)
 
