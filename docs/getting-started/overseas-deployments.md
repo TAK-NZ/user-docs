@@ -16,11 +16,13 @@ There are two kinds of deployment:
 | Kind | Countries | Ends | Created by |
 |---|---|---|---|
 | **Standing** | Cook Islands, Fiji, Kiribati, Niue, Papua New Guinea, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu | Never | TAK.NZ |
-| **Temporary** | Any other country | On its end date | An organisation admin, or TAK.NZ |
+| **Temporary** | Any other country | When the last organisation leaves | An organisation admin, or TAK.NZ |
+
+There is one channel per country, shared by every organisation working there. To coordinate only your own people, use your organisation's or team's channels, which also work from overseas.
 
 ## Seeing your deployments
 
-**Your deployments** lists the overseas channels you are on and how long you have each one.
+**Your deployments** lists the overseas channels you are on and how long you have each one. The date is your organisation's, so people from other organisations may have the channel for longer or shorter.
 
 ![The Deployments page for a member, with their two channels and one more their organisation is on](../assets/images/team-manager/deployments-member.webp)
 
@@ -37,15 +39,13 @@ These tasks are for admins of the organisation itself. Admins of a sub-team see 
 ### Creating a deployment
 
 1. Click **Create deployment**.
-2. Choose the country and an end date, and add a short description.
+2. Choose the country and your organisation's end date, and add a short description.
 3. Optionally, invite other organisations.
 4. Click **Create**.
 
-Your organisation owns the deployment. There is one channel per country, so if another organisation already has one for that country, ask to join it instead.
+Your organisation owns the deployment. If there is already one for that country, even for a different operation, ask to join it instead.
 
 You can invite organisations that are public in Team Manager. A private organisation can ask to join, or TAK.NZ can invite it.
-
-Leave **List it for other organisations** ticked if other organisations may ask to join. Untick it to keep the deployment off their list.
 
 ### Adding your people
 
@@ -70,17 +70,25 @@ Approving shows them the position of everyone active on the channel, so check th
 
 To join another organisation's deployment, find it under **Other active deployments** and click **Ask to join**. The owner decides.
 
+### Your end date and leaving
+
+On a temporary deployment, each organisation has its own end date. An organisation that joins starts with the deployment's current end date.
+
+- **Change**, beside your organisation, sets your end date.
+- **Leave** takes your organisation off straight away.
+
+Your people have the channel until the end of your end date, then lose it. Other organisations keep it until their own dates. Your admins get an email 14 days and 3 days before. The channel closes when the last organisation has gone, and creating a deployment for that country again starts with nobody on it.
+
 ### Running a deployment you own
 
 - **Invite organisation** adds another organisation, and **Remove** takes one off.
-- **Edit** changes the end date, the description and whether the deployment is listed.
-- **End deployment** removes everyone straight away.
+- **Edit** changes the description.
 
-A temporary channel works until the end of its end date, then everyone is removed. The owner's admins get an email 14 days and 3 days before. If the deployment is continuing, extend the end date. Creating a deployment for the same country again starts with nobody on it.
+If you leave a temporary deployment, the New Zealand organisation staying longest becomes the owner. If there is none, TAK.NZ looks after it. Only TAK.NZ can end a deployment for everyone at once.
 
 ## Standing Pacific channels
 
-Standing channels have no end date. TAK.NZ manages them, and any organisation admin can ask for their organisation to join one.
+Standing channels have no end date. TAK.NZ manages them, and any organisation admin can ask for their organisation to join one, or leave it again.
 
 Once a year, each organisation's admins get an email listing their people on the channel. Remove anyone who no longer needs it. Nobody is removed automatically.
 

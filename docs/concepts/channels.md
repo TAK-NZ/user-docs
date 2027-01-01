@@ -94,11 +94,11 @@ Foreign partner personnel (e.g. Australian fire crews supporting FENZ during a w
 
 ## Overseas deployment channels
 
-When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ serves as the operational Common Operating Picture where no local TAK instance exists. These channels use an `Overseas -` prefix (e.g. `Overseas - Tonga`) to distinguish them from domestic `Response -`/`Coordination -` channels, with one channel per country.
+When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ serves as the operational Common Operating Picture where no local TAK instance exists. These channels use an `Overseas -` prefix (e.g. `Overseas - Tonga`) to distinguish them from domestic `Response -`/`Coordination -` channels, with one channel per country. Every organisation working in that country shares it; an organisation that only needs to coordinate its own people uses its own channels.
 
 **Standing Pacific channels** are maintained permanently, reflecting NZ's ongoing regional leadership role: `Overseas - Cook Islands` · `Overseas - Fiji` · `Overseas - Kiribati` · `Overseas - Niue` · `Overseas - Papua New Guinea` · `Overseas - Samoa` · `Overseas - Solomon Islands` · `Overseas - Tokelau` · `Overseas - Tonga` · `Overseas - Tuvalu` · `Overseas - Vanuatu`.
 
-**Temporary channels** cover other deployments (e.g. a NZ USAR team responding to an earthquake elsewhere). An organisation admin creates the channel in TAK Team Manager with an end date, and everyone is removed after that date.
+**Temporary channels** cover other deployments (e.g. a NZ USAR team responding to an earthquake elsewhere). An organisation admin creates the channel in TAK Team Manager. Each organisation on it has its own end date, and the channel closes when the last one has gone.
 
 **Nobody is on an overseas channel by default**, standing or temporary. The organisations taking part add the people who are deploying, and anyone else asks to join and needs approval. See [Overseas Deployments](../getting-started/overseas-deployments.md).
 
