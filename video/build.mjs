@@ -1,13 +1,16 @@
-// Usage: node video/build.mjs <video-folder>   (needs the screens from capture.mjs)
+// Usage: node video/build.mjs <video-folder> [--desktop]   (needs the screens from capture.mjs)
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { synthesize } from './lib/narrate.mjs';
 import { render } from './lib/render.mjs';
 
 const name = process.argv[2];
+// The landscape version has its own narration and screens.
+const desktop = process.argv.includes('--desktop');
+const id = desktop ? `${name}-desktop` : name;
 const here = new URL('.', import.meta.url).pathname;
-const { title, subtitle, scenes, speak, description } = await import(`./${name}/script.mjs`);
-const out = `${here}out/${name}`;
+const { title, subtitle, scenes, speak, description } = await import(`./${name}/${desktop ? 'script-desktop' : 'script'}.mjs`);
+const out = `${here}out/${id}`;
 const audioDir = `${out}/audio`;
 fs.mkdirSync(audioDir, { recursive: true });
 
@@ -35,9 +38,9 @@ const mix = `${delays};${lines.map((_, i) => `[a${i}]`).join('')}amix=inputs=${l
 execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', mix, '-ar', '48000', audio]);
 
 const stamp = (s) => new Date(Math.round(s * 1000)).toISOString().slice(11, 23).replace('.', ',');
-fs.writeFileSync(`${out}/${name}.srt`, lines.map((l, i) => `${i + 1}\n${stamp(l.start)} --> ${stamp(l.start + l.seconds)}\n${l.text}\n`).join('\n'));
-fs.writeFileSync(`${out}/${name}.txt`, `${title} | TAK.NZ\n\n${description}\n`);
+fs.writeFileSync(`${out}/${id}.srt`, lines.map((l, i) => `${i + 1}\n${stamp(l.start)} --> ${stamp(l.start + l.seconds)}\n${l.text}\n`).join('\n'));
+fs.writeFileSync(`${out}/${id}.txt`, `${title} | TAK.NZ\n\n${description}\n`);
 
 const meta = JSON.parse(fs.readFileSync(`${out}/shots/meta.json`, 'utf8'));
-await render({ scenes, meta, shotsDir: `${out}/shots`, assets: `${here}assets`, title, subtitle, total: t, audio, output: `${out}/${name}.mp4` });
-console.log(`${out}/${name}.mp4`);
+await render({ scenes, meta, shotsDir: `${out}/shots`, assets: `${here}assets`, title, subtitle, total: t, audio, output: `${out}/${id}.mp4`, desktop });
+console.log(`${out}/${id}.mp4`);

@@ -1,6 +1,6 @@
 # Training videos
 
-Narrated vertical videos (1080x1920, YouTube Shorts) built from still screenshots of TAK.NZ.
+Narrated videos built from still screenshots of TAK.NZ: vertical (1080x1920, YouTube Shorts) and, for desktop, landscape.
 This folder is not part of the docs site.
 
 ## Build
@@ -10,6 +10,7 @@ node video/capture.mjs place-a-marker   # screenshots (name several folders to s
 node video/build.mjs place-a-marker     # narration, video, captions
 ```
 
+Add `--desktop` to either command for the landscape version (1920x1080, CloudTAK in a desktop browser). It needs a `script-desktop.mjs` with mouse wording, and a `capture.mjs` that handles `{ desktop: true }`. So far only `place-a-marker` has one.
 Videos: `get-started`, `read-the-map`, `channels`, `place-a-marker`, `draw-lines-and-areas`, `send-a-message`, `data-sync`, `live-feeds`, `offline-maps`, `lost-phone`, `team-admin`.
 
 Where the screens come from:

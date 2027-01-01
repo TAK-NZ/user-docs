@@ -17,6 +17,8 @@ const GIVEN = path.join(DIR, 'demo-session.json');
 const LIVE = path.join(DIR, 'demo-session.live.json');
 export const VIEWPORT = { width: 390, height: 690 };
 export const SCALE = 3;
+// A desktop browser window for the landscape videos.
+export const DESKTOP = { viewport: { width: 1280, height: 720 }, scale: 1.5 };
 
 function loadKey() {
     const files = [GIVEN, LIVE].filter((f) => fs.existsSync(f))
@@ -24,13 +26,13 @@ function loadKey() {
     return JSON.parse(fs.readFileSync(files[0], 'utf8'));
 }
 
-export async function openApp() {
+export async function openApp({ viewport = VIEWPORT, scale = SCALE } = {}) {
     const key = loadKey();
     const browser = await playwright().chromium.launch({
         args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
     });
     // The capture helpers reach the app's map from inside the page, which its security policy blocks.
-    const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: SCALE, colorScheme: 'light', bypassCSP: true });
+    const context = await browser.newContext({ viewport, deviceScaleFactor: scale, colorScheme: 'light', bypassCSP: true });
     await context.addInitScript((k) => {
         if (sessionStorage.getItem('seeded')) return;
         localStorage.setItem('CapacitorStorage.token', k.token);

@@ -1,16 +1,16 @@
-// Captures the screens for "Place a marker". Run: node video/capture.mjs place-a-marker
+// Captures the screens for "Place a marker". Run: node video/capture.mjs [--desktop] place-a-marker
 import { prepare, recorder, shareToSync } from '../lib/app.mjs';
 
 export const NAME = 'Staging area';
 
-export default async function capture(page, dir) {
+export default async function capture(page, dir, { desktop = false } = {}) {
     await prepare(page, {
         location: { latitude: -41.3177, longitude: 174.7945 },
         center: [174.7938, -41.3170],
         zoom: 15.4
     });
     const shot = recorder(page, dir);
-    const spot = { x: 285, y: 452, width: 0, height: 0 };
+    const spot = { x: desktop ? 520 : 285, y: desktop ? 300 : 452, width: 0, height: 0 };
 
     const pencil = page.getByTitle('Geometry Editing');
     await shot('map', { pencil });
@@ -22,7 +22,8 @@ export default async function capture(page, dir) {
     await page.mouse.click(spot.x, spot.y);
     const title = page.getByText('New Feature', { exact: true }).first();
     await shot('panel', { title }, 4000);
-    await title.click();
+    // With a mouse the pencil appears on hover; on a phone it takes a tap.
+    await (desktop ? title.hover() : title.click());
     const edit = page.getByTitle('Edit', { exact: true }).first();
     await shot('name', { edit });
     await edit.click();
