@@ -60,6 +60,9 @@ Short definitions of the words you will meet in the TAK.NZ documentation. Terms 
 **GeoChat**
 :   The chat built into TAK. See [Send a message](../using-tak/geochat.md).
 
+**Joint channel**
+:   A private, time-limited channel shared between organisations, named `Joint - [Name]`. See [Joint Channels](../getting-started/joint-channels.md).
+
 **Mission**
 :   See **Data Sync**.
 

@@ -68,6 +68,10 @@ If you lose your phone, use **I lost my phone** in the My Devices toolbar. It si
 
 If you or your organisation are on an overseas deployment, the **Deployments** page shows your channels and lets you ask to join others your organisation is on. See [Overseas Deployments](overseas-deployments.md).
 
+## Joint channels
+
+If you have been added to a channel shared with other organisations, the **Joint Channels** page lists it and shows how long you have it. See [Joint Channels](joint-channels.md).
+
 ## Team admin functions
 
 If you're a team admin — either promoted by another admin, or an admin of a team above yours in the hierarchy — you'll see additional pages and actions in Team Manager for managing your team's members, sub-teams, devices, and channels, and for reviewing access requests. See [Team Administration](team-administration.md) for the full guide.

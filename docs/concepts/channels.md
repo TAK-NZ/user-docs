@@ -104,6 +104,10 @@ When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ 
 
 NZ personnel use their standard domestic callsign prefix while deployed (no schema change needed). Foreign partners use the standard `[COUNTRY]-[FUNCTION]-[SUFFIX]` schema and their organisation is invited to the same `Overseas -` channel. Pacific partner agencies may retain access to their country's standing channel beyond a deployment, to support ongoing familiarity and joint preparedness.
 
+## Joint channels
+
+A joint channel, such as `Joint - Kauri`, is a private channel that chosen people from two or more organisations share. Other organisations cannot see that it exists, and it has an end date. Incidents are still coordinated on the regional Response and Coordination channels. See [Joint Channels](../getting-started/joint-channels.md).
+
 ## Why this structure
 
 The hierarchy is intentionally limited in depth: **regional Response/Coordination channels** are the natural coordination unit during an emergency (a Southland flood involves every agency's Southland team, not their national HQs), **organisation** channels let agencies coordinate internally without broadcasting to every other responder, and a further level (e.g. `FENZ-STL-Station12`) would fragment awareness rather than support it. Splitting regional coordination into Response and Coordination tiers lets Emergency Services coordinate on a need-to-know basis for routine incidents, while still giving a clear escalation path to bring in lifeline utilities, welfare organisations, and other non-Emergency-Services agencies once an incident becomes a declared disaster. Foreign partners join the regional channel(s) matching their function rather than a country-specific one, since geography — not nationality — is the right coordination boundary; their callsign prefix already handles identity.
