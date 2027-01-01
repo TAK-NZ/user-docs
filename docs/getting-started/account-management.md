@@ -64,6 +64,10 @@ If you lose your phone, use **I lost my phone** in the My Devices toolbar. It si
 !!! warning
     If your only passkey is on the lost phone, you won't be able to sign back in. Ask a team admin to reset your MFA. They can also use **Lost device** on you from their Devices list.
 
+## Overseas deployments
+
+If you or your organisation are on an overseas deployment, the **Deployments** page shows your channels and lets you ask to join others your organisation is on. See [Overseas Deployments](overseas-deployments.md).
+
 ## Team admin functions
 
 If you're a team admin — either promoted by another admin, or an admin of a team above yours in the hierarchy — you'll see additional pages and actions in Team Manager for managing your team's members, sub-teams, devices, and channels, and for reviewing access requests. See [Team Administration](team-administration.md) for the full guide.
