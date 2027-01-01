@@ -126,7 +126,8 @@
     },
     "draw-lines-and-areas-desktop": {
       "videoId": "6SutlitgZXk",
-      "privacy": "unlisted"
+      "privacy": "unlisted",
+      "playlist": true
     }
   }
 }
