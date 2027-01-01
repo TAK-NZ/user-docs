@@ -66,6 +66,9 @@ Short definitions of the words you will meet in the TAK.NZ documentation. Terms 
 **Organisation prefix**
 :   The first part of a callsign, such as `FENZ` or `NZP`. See [Callsigns](callsigns.md#organisation-prefixes-domestic).
 
+**Overseas channel (deployment)**
+:   A channel for people deployed outside New Zealand, named `Overseas - [Country]`. See [Overseas Deployments](../getting-started/overseas-deployments.md).
+
 **RELAY**
 :   TAK.NZ's built-in AI assistant. You message it in GeoChat. See [RELAY](../reference/relay.md).
 

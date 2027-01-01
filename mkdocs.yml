@@ -99,6 +99,7 @@ nav:
       - Your first 10 minutes: getting-started/first-10-minutes.md
       - Account Management: getting-started/account-management.md
       - Team Administration: getting-started/team-administration.md
+      - Overseas Deployments: getting-started/overseas-deployments.md
       - Choosing a Client: getting-started/choosing-a-client.md
   - Clients:
       - Overview: clients/index.md

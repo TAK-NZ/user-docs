@@ -107,7 +107,7 @@ You support a response from another agency or from overseas, or you are a New Ze
 
 - **Client:** the [TAK.NZ app](../clients/tak-nz-app.md) or [CloudTAK](../clients/cloudtak.md). Both sign in with your TAK.NZ account.
 - **Callsign:** foreign partners use `[COUNTRY]-[FUNCTION]-[SUFFIX]`, for example `AUS-FIRE-NSWRFS-Unit1`. See [Callsigns](../concepts/callsigns.md).
-- **Channels:** you join the Response or Coordination channel for the incident, not a country channel. Which tier depends on your function code. See [Foreign partner channels](../concepts/channels.md#foreign-partner-channels). New Zealand personnel deployed overseas use the `Overseas - [Country]` channel instead.
+- **Channels:** you join the Response or Coordination channel for the incident, not a country channel. Which tier depends on your function code. See [Foreign partner channels](../concepts/channels.md#foreign-partner-channels). New Zealand personnel deployed overseas use the `Overseas - [Country]` channel instead. See [Overseas Deployments](../getting-started/overseas-deployments.md) for how to get it.
 - **First things to do:**
     1. Ask your TAK.NZ contact to set up your account and function code.
     2. Check that your dot shows the colour of your function, such as Red for fire. See [Colour Coding](../concepts/colour-coding.md).

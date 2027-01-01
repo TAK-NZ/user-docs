@@ -98,9 +98,11 @@ When NZ personnel deploy overseas — primarily in the South Pacific — TAK.NZ 
 
 **Standing Pacific channels** are maintained permanently, reflecting NZ's ongoing regional leadership role: `Overseas - Cook Islands` · `Overseas - Fiji` · `Overseas - Kiribati` · `Overseas - Niue` · `Overseas - Papua New Guinea` · `Overseas - Samoa` · `Overseas - Solomon Islands` · `Overseas - Tokelau` · `Overseas - Tonga` · `Overseas - Tuvalu` · `Overseas - Vanuatu`.
 
-**Temporary channels** are created on demand for other deployments (e.g. a NZ USAR team responding to an earthquake elsewhere): a deployment coordinator requests the channel via TAK Team Manager, personnel subscribe (automatically or self-service), and the channel is deactivated after the deployment ends.
+**Temporary channels** cover other deployments (e.g. a NZ USAR team responding to an earthquake elsewhere). An organisation admin creates the channel in TAK Team Manager with an end date, and everyone is removed after that date.
 
-NZ personnel use their standard domestic callsign prefix while deployed (no schema change needed). Foreign partners use the standard `[COUNTRY]-[FUNCTION]-[SUFFIX]` schema and join the same `Overseas -` channel. Pacific partner agencies may retain access to their country's standing channel beyond a deployment, to support ongoing familiarity and joint preparedness.
+**Nobody is on an overseas channel by default**, standing or temporary. The organisations taking part add the people who are deploying, and anyone else asks to join and needs approval. See [Overseas Deployments](../getting-started/overseas-deployments.md).
+
+NZ personnel use their standard domestic callsign prefix while deployed (no schema change needed). Foreign partners use the standard `[COUNTRY]-[FUNCTION]-[SUFFIX]` schema and their organisation is invited to the same `Overseas -` channel. Pacific partner agencies may retain access to their country's standing channel beyond a deployment, to support ongoing familiarity and joint preparedness.
 
 ## Why this structure
 
