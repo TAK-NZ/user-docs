@@ -42,6 +42,18 @@ If you add a new page, update the `nav` section in `mkdocs.yml` so it appears in
 - `docs/assets/` - images, logos, and custom stylesheets
 - `.github/workflows/` - CI build check and GitHub Pages deployment
 
+## ATAK role QR codes
+
+The "Open in ATAK" links, QR codes and printable role cards on the Colour Coding page are generated from its role tables. After changing a role there, run:
+
+```bash
+pip install -r scripts/requirements.txt
+playwright install chromium
+python3 scripts/make_role_qr.py
+```
+
+Commit the changed files. The CIMS role names and abbreviations must match `cims-roles.json` in [TAK-NZ/tak-infra](https://github.com/TAK-NZ/tak-infra), so update `CIMS_ABBREVIATIONS` in the script when they change.
+
 ## Building the Site
 
 To generate the static HTML files for deployment:

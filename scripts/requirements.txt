@@ -1,0 +1,3 @@
+# Only for scripts/make_role_qr.py. The site build does not need these.
+segno==1.6.6
+playwright==1.66.1
