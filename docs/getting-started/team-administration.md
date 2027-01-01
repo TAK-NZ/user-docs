@@ -51,6 +51,10 @@ The **Channels** tab shows your team's TAK channels — its primary channel plus
 
 Admins of an organisation can also create overseas deployment channels, invite other organisations and add their own people on the **Deployments** page. See [Overseas Deployments](overseas-deployments.md).
 
+## Joint channels
+
+Admins of an organisation can share a private, time-limited channel with other organisations on the **Joint Channels** page. See [Joint Channels](joint-channels.md).
+
 ## Managing sub-teams
 
 The **Sub-teams** tab lists any teams nested underneath yours. You can create a new sub-team from here (there's a maximum nesting depth, so the option disables itself once you've reached it), or delete an existing sub-team.
