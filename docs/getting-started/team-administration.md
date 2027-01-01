@@ -8,6 +8,8 @@ This page is for **team admins** — members who additionally manage a team, or 
 
 You become a team admin either by being promoted by another admin, or by being an admin of an ancestor team above yours in the hierarchy — admin rights flow downward through sub-teams automatically.
 
+<!-- video: team-admin -->
+
 ## Finding your team
 
 The **Orgs & Teams** page (`/teams`) lists every organisation and team you belong to, with quick counts for Members, Team Devices, Team Admins, and Sub-teams — click any of those counts to jump straight to that tab on the team's own page.

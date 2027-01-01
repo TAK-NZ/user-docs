@@ -26,6 +26,8 @@ The structure has two layers:
 1. **Response and Coordination channels**: the primary coordination layer for emergency events within a geographic area, split by who needs access (see below)
 2. **Organisation and sub-team channels**: for internal coordination within a single agency
 
+<!-- video: channels -->
+
 ## Response and Coordination channels
 
 Regional coordination is split into two parallel channel families, one channel per NZ region plus Chatham Islands (Coordination also has nationwide and island-wide channels), so that day-to-day multi-agency response and wider disaster coordination each get the right audience:

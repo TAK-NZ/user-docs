@@ -390,3 +390,35 @@ body,
 html.tak-android .md-typeset a[href^="tak://"] {
   display: inline;
 }
+
+/* Training videos (hooks/training_videos.py, assets/javascripts/tak-videos.js) */
+.md-typeset .tak-vswitch { display: inline-flex; border: 1px solid var(--md-default-fg-color--lighter); border-radius: 2rem; overflow: hidden; margin: 0 0 .4rem; }
+.md-typeset .tak-vswitch[hidden], .md-typeset .tak-videos [hidden], .md-typeset h2[hidden], .md-typeset .tak-videos[hidden] { display: none !important; }
+.tak-vswitch button { font: inherit; font-size: .7rem; padding: .35rem .9rem; border: 0; background: none; color: var(--md-default-fg-color); cursor: pointer; }
+.tak-vswitch button[aria-pressed="true"] { background: var(--md-default-fg-color); color: var(--md-default-bg-color); font-weight: 700; }
+.md-typeset .tak-vgrid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(min(10rem, 100%), 1fr)); }
+.md-typeset .tak-vgrid:has(.tak-vshape-portrait:not([hidden])) { grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr)); }
+.md-typeset a.tak-vcard { display: flex; flex-direction: column; gap: .15rem; color: var(--md-default-fg-color); font-size: .68rem; line-height: 1.35; }
+.md-typeset a.tak-vcard > span:not(.tak-vthumb) { color: var(--md-default-fg-color--light); }
+.tak-vthumb { position: relative; display: block; border-radius: .4rem; overflow: hidden; background: #101418; margin-bottom: .2rem; }
+.md-typeset .tak-vthumb img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0; }
+.tak-vshape-portrait .tak-vthumb { aspect-ratio: 9 / 16; }
+.tak-vshape-landscape .tak-vthumb { aspect-ratio: 16 / 9; }
+.tak-vplay { position: absolute; inset: 0; margin: auto; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: rgba(0,0,0,.65); }
+.tak-vplay::after { content: ""; position: absolute; left: .85rem; top: .6rem; border-left: .75rem solid #fff; border-top: .5rem solid transparent; border-bottom: .5rem solid transparent; }
+a.tak-vcard:hover .tak-vplay { background: #e8590c; }
+.tak-vlen { position: absolute; right: .25rem; bottom: .25rem; background: rgba(0,0,0,.8); color: #fff; border-radius: .2rem; padding: 0 .25rem; font-size: .6rem; }
+.md-typeset .tak-vsingle { margin: 0 0 1rem; max-width: 24rem; }
+.md-typeset .tak-vsingle:has(.tak-vshape-portrait:not([hidden])) { float: right; clear: right; width: 10rem; margin-left: 1.2rem; }
+/* A heading clears floats, so floating directly above one would only leave a gap. */
+.md-typeset .tak-vsingle:has(+ h2):has(.tak-vshape-portrait:not([hidden])) { float: none; margin-left: 0; }
+.md-typeset .tak-vsingle .tak-vswitch { margin-top: .3rem; }
+.tak-vsingle .tak-vswitch button { padding: .25rem .6rem; font-size: .62rem; }
+@media screen and (max-width: 44.9375em) { .md-typeset .tak-vsingle:has(.tak-vshape-portrait:not([hidden])) { float: none; margin: 0 auto 1rem; } }
+.tak-vdialog { padding: 0; border: 0; background: #000; overflow: visible; }
+.tak-vdialog::backdrop { background: rgba(0,0,0,.8); }
+.tak-vdialog video { display: block; width: 100%; height: 100%; }
+.tak-vdialog.tak-vshape-portrait { height: min(85vh, 160vw); aspect-ratio: 9 / 16; }
+.tak-vdialog.tak-vshape-landscape { width: min(92vw, 150vh); aspect-ratio: 16 / 9; }
+.tak-vdialog button { position: absolute; right: -.2rem; top: -1.8rem; border: 0; background: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
+.md-sidebar--secondary .md-nav__item[hidden] { display: none; }

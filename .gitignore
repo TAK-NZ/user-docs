@@ -1,3 +1,6 @@
+# Training videos, downloaded from the "training-videos" release
+docs/assets/videos/training/
+
 # MkDocs build output
 site/
 dist/

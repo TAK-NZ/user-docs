@@ -12,6 +12,8 @@ flowchart LR
     C --> D["4. Choose a client<br/>App, browser or<br/>advanced client"]
 ```
 
+<!-- video: get-started -->
+
 ## Step 1: Request access
 
 If you don't already have an account, go to [https://team.tak.nz/request-access](https://team.tak.nz/request-access) in your browser. This page, along with the rest of Team Manager and CloudTAK, works fine in a mobile browser — you don't need a desktop or laptop for any of these steps.

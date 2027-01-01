@@ -43,6 +43,11 @@ jobs:
       - name: Install MkDocs
         run: pip install -r requirements.txt
 
+      - name: Download training videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download training-videos --dir docs/assets/videos/training
+
       - name: Build MkDocs site
         env:
           # Enables the htmlproofer plugin (checks internal links, anchors and

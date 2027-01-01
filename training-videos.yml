@@ -1,0 +1,70 @@
+# The narrated training videos shown on docs.tak.nz (hooks/training_videos.py).
+# The files are attached to the "training-videos" GitHub release: see video/README.md.
+# A client only gets a button once at least one video lists it.
+clients:
+  app: { label: TAK.NZ app, shape: portrait }
+  computer: { label: Computer, shape: landscape }
+  atak: { label: ATAK, shape: landscape }
+groups:
+  - group: Getting started
+    videos:
+      - id: get-started
+        title: "Get started"
+        summary: "Request access and sign in"
+        app: { file: get-started, length: "1:28" }
+        computer: { file: get-started-desktop, length: "1:15" }
+      - id: read-the-map
+        title: "Read the map"
+        summary: "Positions, callsigns and colours"
+        app: { file: read-the-map, length: "1:06" }
+        computer: { file: read-the-map-desktop, length: "1:06" }
+      - id: channels
+        title: "Channels"
+        summary: "Who sees you, and who you see"
+        app: { file: channels, length: "1:03" }
+        computer: { file: channels-desktop, length: "1:00" }
+  - group: Using the map
+    videos:
+      - id: place-a-marker
+        title: "Place a marker"
+        summary: "Add a point, pick its icon, share it"
+        app: { file: place-a-marker, length: "1:32" }
+        computer: { file: place-a-marker-desktop, length: "1:33" }
+      - id: draw-lines-and-areas
+        title: "Draw lines and areas"
+        summary: "Routes, boundaries and search areas"
+        app: { file: draw-lines-and-areas, length: "1:45" }
+        computer: { file: draw-lines-and-areas-desktop, length: "1:46" }
+      - id: live-feeds
+        title: "Live feeds"
+        summary: "Vessels, aircraft and alerts"
+        app: { file: live-feeds, length: "1:13" }
+        computer: { file: live-feeds-desktop, length: "1:15" }
+      - id: offline-maps
+        title: "Offline maps"
+        summary: "Keep the map without coverage"
+        app: { file: offline-maps, length: "1:15" }
+  - group: Working together
+    videos:
+      - id: send-a-message
+        title: "Send a message"
+        summary: "Chat, and ask RELAY"
+        app: { file: send-a-message, length: "0:58" }
+        computer: { file: send-a-message-desktop, length: "0:56" }
+      - id: data-sync
+        title: "Join an incident"
+        summary: "Join an incident with Data Sync"
+        app: { file: data-sync, length: "1:14" }
+        computer: { file: data-sync-desktop, length: "1:13" }
+  - group: Accounts and teams
+    videos:
+      - id: lost-phone
+        title: "Lost your phone?"
+        summary: "Lock a lost phone out of your account"
+        app: { file: lost-phone, length: "0:58" }
+        computer: { file: lost-phone-desktop, length: "0:57" }
+      - id: team-admin
+        title: "Team admins"
+        summary: "Approve and manage members"
+        app: { file: team-admin, length: "1:11" }
+        computer: { file: team-admin-desktop, length: "1:11" }
