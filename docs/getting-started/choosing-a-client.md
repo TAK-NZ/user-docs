@@ -70,7 +70,7 @@ Click **Generate Enrollment Data** to create a one-time enrollment code, valid f
 
     ![The TAKX / Manual tab, listing the details to type into the client](../assets/images/team-manager/enroll-manual.webp)
 
-Your enrolled device's certificate is valid for about a year. Team Manager emails you as it gets close to expiring, and you generate a new one on the same page. Full steps for each client are on its own page:
+Your enrolled device's certificate is valid for one year, and the client can no longer connect once it expires. Team Manager emails you as it gets close to expiring, and you generate a new one on the same page. Full steps for each client are on its own page:
 
 - [ATAK enrolment](../clients/atak.md#enrolling-your-device)
 - [TAK Aware enrolment](../clients/takaware.md#enrolling-your-device)

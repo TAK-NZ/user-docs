@@ -42,10 +42,20 @@ After enrolling, the server shows in **Settings > Network Preferences > TAK Serv
 
 ![ATAK's TAK Servers list with the TAK.NZ server connected](../assets/images/atak/atak-server-connected.webp)
 
-Once enrolled, your position will start reporting to the TAK Server (subject to your active channels) and you'll be able to see other users, markers, and overlays on the map. Your device's certificate is valid for about a year — when it's getting close to expiring, return to the Enrollment page and generate a new one.
+Once enrolled, your position will start reporting to the TAK Server (subject to your active channels) and you'll be able to see other users, markers, and overlays on the map.
 
 !!! tip "Enrolling directly from your Android device"
     Team Manager works fine in a mobile browser too. If you open the Enrollment page directly on the Android phone or tablet you're enrolling, you'll see a direct "Enroll this device now" link instead of a QR code — you can skip scanning entirely. The QR code is only needed when enrolling from a separate device (you can't scan your own screen).
+
+## Renewing your certificate
+
+Your device's certificate is valid for one year. Team Manager emails you as it gets close to expiring. Once it expires, ATAK can no longer connect to TAK.NZ, and the small TAK icon above your callsign, at the bottom right of the map, shows a red dot instead of a green one.
+
+![The bottom right of the ATAK map, with an arrow pointing at the TAK icon and its red dot above the callsign](../assets/images/atak/atak-server-disconnected.webp){ width=260 }
+
+To renew, before or after the certificate expires, [enrol your device](#enrolling-your-device) again with a new QR code from the Enrollment page.
+
+A red dot means ATAK is not connected, whatever the cause. Check that your device has internet access before you renew.
 
 ## Installing the Data Sync plugin
 
