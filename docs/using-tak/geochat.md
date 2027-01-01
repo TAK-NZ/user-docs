@@ -6,6 +6,8 @@ description: How to send a message to a teammate or to everyone in the TAK.NZ ap
 
 GeoChat is the chat built into TAK. You can message one person, or send a message that everyone you can see receives.
 
+<!-- video: send-a-message -->
+
 ## Open your chats
 
 Open the main menu and choose **Chats**.

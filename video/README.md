@@ -1,7 +1,20 @@
 # Training videos
 
 Narrated videos built from still screenshots of TAK.NZ: vertical (1080x1920, YouTube Shorts) and, for desktop, landscape.
-This folder is not part of the docs site.
+This folder is not part of the docs site; the site gets the finished videos from a GitHub release.
+
+## On docs.tak.nz
+
+The Training videos page and the videos on the how-to pages come from `training-videos.yml`. The MP4s and thumbnails are not in git: they are attached to the `training-videos` release, and the docs build downloads them.
+
+```bash
+node video/release.mjs place-a-marker   # upload a new or re-recorded video (no name: all of them)
+gh workflow run deploy.yml              # deploy, if you have no change to merge
+```
+
+- **A new video:** add it to `training-videos.yml` first. Put `<!-- video: id -->` on the how-to page it belongs to.
+- **An ATAK version:** add `atak: { file: <name>, length: "0:00" }` to the topic, build `video/out/all/<name>.mp4` and run `release.mjs <name>`. The ATAK button appears by itself.
+- **Local preview:** `gh release download training-videos --dir docs/assets/videos/training --clobber`, then `mkdocs serve`.
 
 ## Build
 

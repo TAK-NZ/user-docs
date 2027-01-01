@@ -63,6 +63,8 @@ Overlays can be toggled on and off independently, so you can keep the map focuse
 
 ## Offline maps
 
+<!-- video: offline-maps -->
+
 Field operations don't always have reliable connectivity. Most TAK.NZ clients let you pre-download map tiles for a specific area and zoom range before you deploy, so the basemap keeps working even without a data connection. Positions, GeoChat messages, and Mission updates will still queue and sync once connectivity returns, but the basemap itself needs to already be cached locally to keep displaying while offline.
 
 ![The Offline Maps screen in the TAK.NZ app, listing North Island, South Island and Chatham Islands downloads](../assets/images/app/tak-nz-app-offline-maps.webp){ width="300" align=right }

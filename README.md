@@ -28,6 +28,14 @@ mkdocs serve
 
 This spins up a server at `http://127.0.0.1:8000`. The server supports hot-reloading, so any changes you save to the markdown files automatically refresh the page in your browser.
 
+The training videos are not in git. To see them locally, download them once with the [GitHub CLI](https://cli.github.com/):
+
+```bash
+gh release download training-videos --dir docs/assets/videos/training --clobber
+```
+
+To add or replace a video, see [video/README.md](video/README.md).
+
 ## Editing Documentation
 
 All documentation content is located in the `docs/` directory as standard Markdown files.

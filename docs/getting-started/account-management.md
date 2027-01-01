@@ -56,6 +56,8 @@ To connect ATAK, TAK Aware or TAKX, click **Enroll Advanced Client** on your Das
 
 ## Login sessions and lost phones
 
+<!-- video: lost-phone -->
+
 Under your CloudTAK row in **My Devices**, **Login sessions** lists every app and browser your TAK.NZ account is signed in to in CloudTAK. Each one shows what it is (Android app, iOS app, web browser), when it signed in, and whether it's connected now. Click the bin on a session to sign that app or browser out. Your account and your other sessions aren't affected.
 
 If you lose your phone, use **I lost my phone** in the My Devices toolbar. It signs you out everywhere, on all your devices including the one you're using, so whoever has the phone can't use your account. It can also revoke the certificate of an ATAK or TAK Aware device (a revoked certificate can't be restored, and that device has to enrol again). You confirm by typing your own username. When it finishes, you sign in again with your passkey.

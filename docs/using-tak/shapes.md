@@ -6,6 +6,8 @@ description: How to draw lines, polygons, rectangles, circles and sectors in the
 
 Use lines for routes and boundaries, and shapes for areas such as a search sector, a cordon or an exclusion zone.
 
+<!-- video: draw-lines-and-areas -->
+
 ## Draw a line
 
 1. Tap the **pencil** in the top bar to open **Drawing Tools**.

@@ -44,12 +44,16 @@ theme:
 
 hooks:
   - hooks/copyright_year.py
+  - hooks/training_videos.py
+watch:
+  - training-videos.yml
 
 extra_css:
   - assets/stylesheets/extra.css
 
 extra_javascript:
   - assets/javascripts/tak-links.js
+  - assets/javascripts/tak-videos.js
 
 extra:
   social:
@@ -138,6 +142,7 @@ nav:
           - Position data (KLV): integrations/video/position-data.md
       - External connections:
           - Overview: integrations/external-connections/index.md
+  - Training Videos: training-videos/index.md
 markdown_extensions:
   - toc:
       permalink: "🔗"

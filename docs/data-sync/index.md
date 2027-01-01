@@ -4,6 +4,8 @@
 
 **Data Sync** (also called **Missions**) is how you share map items, files, photos, and updates with your team in real time — across any TAK.NZ client. It's the feature that turns individual situational awareness into genuine team coordination.
 
+<!-- video: data-sync -->
+
 ## Creating one in the TAK.NZ app
 
 ![The New Data Sync form in the TAK.NZ app](../assets/images/app/tak-nz-app-data-sync-create.webp){ width="300" align=right }

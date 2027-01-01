@@ -5,6 +5,8 @@ Every user on the TAK.NZ map is shown as a colour-coded dot. **The colour tells 
 !!! abstract "In short"
     Read the colour for the **job** (fire, health, police and so on). Read the [callsign](callsigns.md) for the **organisation**. The letters inside the dot are the **role** for this incident.
 
+<!-- video: read-the-map -->
+
 ## Why function, not organisation
 
 During a multi-agency response, the question you need answered in the half-second you spend looking at a dot is *what kind of responder is that?* — a fire crew, a paramedic, a police unit. The specific employer matters far less in that moment, and it is already carried by the [callsign](callsigns.md).

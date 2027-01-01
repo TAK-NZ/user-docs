@@ -35,6 +35,11 @@ jobs:
       - name: Install MkDocs
         run: pip install -r requirements.txt
 
+      - name: Download training videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download training-videos --dir docs/assets/videos/training
+
       - name: Build MkDocs site
         run: mkdocs build --site-dir ./dist --config-file ./mkdocs.yml
 
