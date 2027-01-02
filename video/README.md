@@ -59,7 +59,9 @@ Output is in `video/out/promo-sar/` (not in git). The build needs two things tha
 
 `capture.mjs` has no command that takes all the screens in one go. Its steps depend on what is already on the map, so they are run one at a time in a page that stays open: `node video/lib/driver.mjs <work-folder> video/promo/search-and-rescue/mock.mjs`.
 
-To publish a new version, compress it and upload it to the website's release (see the TAK-NZ.github.io README):
+For YouTube, run `node video/upload.mjs upload search-and-rescue` (see `YOUTUBE.md`).
+
+To publish a new version on tak.nz, compress it and upload it to the website's release (see the TAK-NZ.github.io README):
 
 ```bash
 ffmpeg -i video/out/promo-sar/search-and-rescue.mp4 -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart search-and-rescue.mp4

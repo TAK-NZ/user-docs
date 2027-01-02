@@ -66,6 +66,8 @@ node video/upload.mjs order     # sort the playlists (upload does this too)
 
 A name, such as `place-a-marker` or `place-a-marker-desktop`, limits `upload` and `publish` to that video.
 
+The promo videos are uploaded the same way, by name (`search-and-rescue`). They go in the "TAK.NZ use cases" playlist and get a custom thumbnail, which YouTube allows only on a channel verified by phone.
+
 `youtube-videos.json` records the video IDs; commit it. A finished step is never repeated. If you hit a daily limit, run the command again the next day.
 
 Replacing the file of an uploaded video is not possible. For a new recording, delete the entry from `youtube-videos.json`, upload again (new link), and delete or hide the old video in Studio.
