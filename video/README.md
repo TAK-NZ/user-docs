@@ -43,6 +43,28 @@ Polly defaults: voice Aria (en-NZ), generative engine, profile `tak-nz-demo`, re
 ## Example identity
 The user in every video is `DMO-A.Responder` (`a.responder@example.com`). Their own position is drawn as a light blue arrow (`lib/app.mjs`), which differs from the app's own marker. Other people are `FENZ-WGN-T.Tui`, `AMB-WGN-K.Kea` and `NZP-WGN-W.Weka`, and exist only in the capture browser.
 
+## Promo videos
+
+Landscape videos for tak.nz, one folder per story in `promo/`. The first is `promo/search-and-rescue/`, published on https://tak.nz/use-cases/.
+
+```bash
+node video/promo/search-and-rescue/build.mjs         # full video, captions and poster
+node video/promo/search-and-rescue/build.mjs short   # 60-second cut
+```
+
+Output is in `video/out/promo-sar/` (not in git). The build needs two things that are not in git either:
+
+- `promo/search-and-rescue/sources/`: the AI pictures and clips, made from `scene-prompts.md`.
+- `out/promo-sar/screens/`: the app screens.
+
+`capture.mjs` has no command that takes all the screens in one go. Its steps depend on what is already on the map, so they are run one at a time in a page that stays open: `node video/lib/driver.mjs <work-folder> video/promo/search-and-rescue/mock.mjs`.
+
+To publish a new version, compress it and upload it to the website's release (see the TAK-NZ.github.io README):
+
+```bash
+ffmpeg -i video/out/promo-sar/search-and-rescue.mp4 -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart search-and-rescue.mp4
+```
+
 ## Demo session key
 
 Sign in to https://map.demo.tak.nz in a private window, run this in the browser console, and save the clipboard to `~/.cloudtak/demo-session.json`. Then close the window without reloading.

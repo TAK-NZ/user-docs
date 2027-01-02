@@ -26,13 +26,15 @@ function loadKey() {
     return JSON.parse(fs.readFileSync(files[0], 'utf8'));
 }
 
-export async function openApp({ viewport = VIEWPORT, scale = SCALE } = {}) {
+// setup(context) runs before the app loads, for example to intercept requests.
+export async function openApp({ viewport = VIEWPORT, scale = SCALE, setup } = {}) {
     const key = loadKey();
     const browser = await playwright().chromium.launch({
         args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
     });
     // The capture helpers reach the app's map from inside the page, which its security policy blocks.
-    const context = await browser.newContext({ viewport, deviceScaleFactor: scale, colorScheme: 'light', bypassCSP: true });
+    const context = await browser.newContext({ viewport, deviceScaleFactor: scale, colorScheme: 'light', bypassCSP: true, ...(setup && { serviceWorkers: 'block' }) });
+    await setup?.(context);
     await context.addInitScript((k) => {
         if (sessionStorage.getItem('seeded')) return;
         localStorage.setItem('CapacitorStorage.token', k.token);
