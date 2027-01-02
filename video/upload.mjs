@@ -6,6 +6,8 @@
 //   node video/upload.mjs publish [name ...] make uploaded videos Public
 //   node video/upload.mjs order              sort the playlists (upload does this too)
 //
+// The how-to videos (VIDEOS) and the promo videos (PROMOS) are both listed here.
+//
 // youtube-videos.json records what has been uploaded, so a re-run carries on where it stopped.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -30,9 +32,13 @@ const VIDEOS = [
     'get-started', 'read-the-map', 'channels', 'place-a-marker', 'draw-lines-and-areas',
     'send-a-message', 'data-sync', 'live-feeds', 'offline-maps', 'lost-phone', 'team-admin'
 ];
+// Promo videos, and the folder under out/ that their build writes to. Title, description and tags
+// are in promo/<name>/youtube.mjs.
+const PROMOS = { 'search-and-rescue': 'promo-sar' };
 const PLAYLISTS = {
     phone: { title: 'TAK.NZ how-to: phone', description: 'Short guides to TAK.NZ on your phone. More at https://docs.tak.nz' },
-    desktop: { title: 'TAK.NZ how-to: computer', description: 'Short guides to TAK.NZ in a web browser on your computer. More at https://docs.tak.nz' }
+    desktop: { title: 'TAK.NZ how-to: computer', description: 'Short guides to TAK.NZ in a web browser on your computer. More at https://docs.tak.nz' },
+    'use-cases': { title: 'TAK.NZ use cases', description: "How New Zealand's emergency responders can use TAK.NZ. More at https://tak.nz/use-cases/" }
 };
 const TAGS = ['TAK.NZ', 'TAK', 'CloudTAK', 'Team Awareness Kit', 'New Zealand', 'emergency services', 'how to'];
 const CATEGORY = '28'; // Science & Technology
@@ -55,6 +61,17 @@ async function planned(names) {
                 captions: `${dir}/${id}.srt`
             });
         }
+    }
+    for (const [id, folder] of Object.entries(PROMOS)) {
+        if (names.length && !names.includes(id)) continue;
+        const { title, description, tags } = await import(`${HERE}promo/${id}/youtube.mjs`);
+        const dir = `${HERE}out/${folder}`;
+        list.push({
+            id, format: 'use-cases', title, description, tags,
+            file: `${dir}/${id}.mp4`,
+            captions: `${dir}/${id}.srt`,
+            thumbnail: `${dir}/${id}-poster.jpg`
+        });
     }
     return list;
 }
@@ -160,7 +177,7 @@ async function login() {
 const statusFor = (privacyStatus) => ({
     privacyStatus,
     selfDeclaredMadeForKids: false,
-    // "Altered or synthetic content": the intro photos are AI-generated and the voice is synthetic.
+    // "Altered or synthetic content": the intro photos and promo scenes are AI-generated and the voice is synthetic.
     containsSyntheticMedia: true,
     embeddable: true,
     publicStatsViewable: true,
@@ -169,7 +186,7 @@ const statusFor = (privacyStatus) => ({
 
 async function insertVideo(v) {
     const meta = {
-        snippet: { title: v.title, description: v.description, tags: TAGS, categoryId: CATEGORY, defaultLanguage: 'en', defaultAudioLanguage: 'en-NZ' },
+        snippet: { title: v.title, description: v.description, tags: v.tags ?? TAGS, categoryId: CATEGORY, defaultLanguage: 'en', defaultAudioLanguage: 'en-NZ' },
         status: statusFor('unlisted'),
         paidProductPlacementDetails: { hasPaidProductPlacement: false }
     };
@@ -188,6 +205,11 @@ async function insertCaptions(videoId, file) {
     const meta = JSON.stringify({ snippet: { videoId, language: 'en', name: '' } });
     const body = `--${boundary}\r\nContent-Type: application/json\r\n\r\n${meta}\r\n--${boundary}\r\nContent-Type: application/octet-stream\r\n\r\n${fs.readFileSync(file, 'utf8')}\r\n--${boundary}--`;
     await call(`${UPLOAD}/captions?uploadType=multipart&part=snippet`, { method: 'POST', body, headers: { 'Content-Type': `multipart/related; boundary=${boundary}` } });
+}
+
+// Needs a channel that is allowed custom thumbnails (verified by phone).
+async function setThumbnail(videoId, file) {
+    await call(`${UPLOAD}/thumbnails/set?videoId=${videoId}&uploadType=media`, { method: 'POST', body: fs.readFileSync(file), headers: { 'Content-Type': 'image/jpeg' } });
 }
 
 async function playlistId(format, state) {
@@ -212,7 +234,7 @@ async function addToPlaylist(playlist, videoId) {
 }
 async function upload(names) {
     const list = await planned(names);
-    const missing = list.filter((v) => !fs.existsSync(v.file) || !fs.existsSync(v.captions));
+    const missing = list.filter((v) => [v.file, v.captions, v.thumbnail].some((f) => f && !fs.existsSync(f)));
     if (missing.length) throw new Error(`Not built: ${missing.map((v) => v.id).join(', ')}`);
     await checkChannel();
     const state = readJson(STATE, { playlists: {}, videos: {} });
@@ -231,6 +253,12 @@ async function upload(names) {
         if (!done.playlist) {
             await addToPlaylist(await playlistId(v.format, state), done.videoId);
             done.playlist = true;
+            saveState(state);
+        }
+        // Last, so that a channel without custom thumbnails still gets everything else.
+        if (v.thumbnail && !done.thumbnail) {
+            await setThumbnail(done.videoId, v.thumbnail);
+            done.thumbnail = true;
             saveState(state);
         }
         console.log(`${v.id}: https://youtu.be/${done.videoId} (${done.privacy})`);
@@ -285,7 +313,7 @@ async function plan(names) {
     for (const v of await planned(names)) {
         console.log(`\n${v.id}${fs.existsSync(v.file) ? '' : ' (NOT BUILT)'}\n  ${v.title}\n  ${v.description.replaceAll('\n', '\n  ')}`);
     }
-    console.log(`\nAll: Unlisted first, not made for kids, synthetic content declared, no paid promotion.\nTags: ${TAGS.join(', ')}`);
+    console.log(`\nAll: Unlisted first, not made for kids, synthetic content declared, no paid promotion.\nHow-to tags: ${TAGS.join(', ')}`);
 }
 
 const [command, ...names] = process.argv.slice(2);
